@@ -803,6 +803,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [News Search Engine](https://cse.google.com/cse?cx=013991603413798772546:fvmtax6anhd) - Custom search engine for news articles.
 - [Mailing List Archives Search Engine](https://cse.google.com/cse/publicurl?cx=013991603413798772546:sipriovnbxq) - Searches mailing list archives.
 - [Google News](https://news.google.com/) - Aggregates news articles from various sources.
+- [GDELT Project](https://www.gdeltproject.org/) - Global database of news media events, entities and themes, updated continuously.
 - [News Search](https://upstract.com/search) - Comprehensive search for news articles.
 - [Correct Search](http://correctsearch.com/) - Search engine focusing on reliable news sources.
 - [Beautiful News](https://informationisbeautiful.net/beautifulnews/) - Visualizes news and data beautifully.
@@ -923,6 +924,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Images Search Engine](https://cse.google.com/cse?cx=281566d4e61dcc05d) - Custom search engine for images.
 - [miniPaint](https://viliusle.github.io/miniPaint/) - Online image editor.
 - [PimEyes](https://pimeyes.com/en/) - Facial recognition search engine.
+- [Lenso.ai](https://lenso.ai/) - AI-powered reverse image search across faces, places and objects.
 - [TinEye](https://tineye.com/) - Reverse image search engine.
 - [Findclone](https://findclone.ru/) - Facial recognition search in VKontakte.
 - [Image Raider](https://infringement.report/api/raider-reverse-image-search/) - Reverse image search for finding image copies online.
@@ -1068,7 +1070,11 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [GreyNoise Intelligence](https://www.greynoise.io/viz/) - Contextualizes internet scanning activity.
 - [zoomeye](https://www.zoomeye.org/) - Search engine for cyberspace.
 - [Censys](https://search.censys.io/) - Provides internet-wide scanning data.
+- [FOFA](https://fofa.info/) - Cyberspace search engine for internet-connected assets.
+- [Netlas](https://netlas.io/) - Search engine and API for internet assets, domains and certificates.
 - [ViewDNS.info](https://viewdns.info/) - DNS and domain tools.
+- [IPinfo](https://ipinfo.io/) - IP address geolocation, ASN, and company data.
+- [Hurricane Electric BGP Toolkit](https://bgp.he.net/) - BGP, ASN and prefix exploration toolkit.
 - [Internet Census 2012](http://census2012.sourceforge.net/paper.html) - Analysis of the 2012 internet census.
 - [ONYPHE](https://www.onyphe.io/) - Search engine for open source and cyber threat intelligence data.
 - [IPLeak](https://ipleak.net/) - Checks for IP leaks and security issues.
@@ -1087,6 +1093,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [CRT](https://crt.sh/) - Certificate transparency log search.
 - [LeakIX](https://leakix.net/) - Monitors and searches for leaked data.
 - [URL and website scanner](https://urlscan.io/) - Scans and analyzes websites.
+- [urlquery](https://urlquery.net/) - Analyzes suspicious URLs and provides detailed request and detection reports.
 - [dnsdumpster](https://dnsdumpster.com/) - DNS recon and research tool.
 - [SimilarWeb](https://www.similarweb.com/) - Analyzes website traffic and performance.
 - [Alexa](https://www.alexa.com/siteinfo) - Provides website traffic statistics.
@@ -1112,6 +1119,9 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) - Comprehensive repository of malware.
 - [Interactive Online Malware Analysis Sandbox](https://app.any.run/) - Online sandbox for malware analysis.
 - [Free Automated Malware Analysis Service](https://hybrid-analysis.com/) - Automated malware analysis.
+- [ThreatFox](https://threatfox.abuse.ch/) - abuse.ch IOC database for malware indicators.
+- [URLhaus](https://urlhaus.abuse.ch/) - abuse.ch database of malicious URLs used for malware distribution.
+- [MalwareBazaar](https://bazaar.abuse.ch/) - abuse.ch malware sample database and repository.
 - [VirusTotal](https://www.virustotal.com/gui/) - Analyzes files and URLs for viruses.
 - [Maltiverse](https://maltiverse.com/search) - Platform for malware threat intelligence.
 - [Malware News Search](https://cse.google.com/cse?cx=003248445720253387346:turlh5vi4xc) - Custom search engine for malware news.
@@ -1255,6 +1265,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## GEO
 
 - [GEOINT](https://start.me/p/W1kDAj/geoint) - Resources for geospatial intelligence.
+- [SunCalc](https://www.suncalc.org/) - Sun and shadow calculator, used to estimate time and location from photos.
 - [GeoNames](https://www.geonames.org/) - Geographical database with various information.
 - [Geoseer.net](https://www.geoseer.net/) - Search engine for geospatial data.
 - [GeoINT Search](https://cse.google.com/cse?cx=015328649639895072395:sbv3zyxzmji#gsc.tab=0) - Custom search engine for geospatial intelligence.
@@ -1437,6 +1448,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## PUBLIC RECORDS
 
 - [JudyRecords](https://www.judyrecords.com/) - Free public court records search.
+- [OCCRP Aleph](https://aleph.occrp.org/) - Searchable archive of millions of public records and documents from investigative journalism.
 - [CourtListener](https://www.courtlistener.com/) - Free legal research database.
 - [Public Access to Court Electronic Records](https://pacer.uscourts.gov/) - Access to federal court records.
 - [Canadian Legal Information Institute](https://www.canlii.org/en/) - Access to Canadian legal information.
