@@ -2,7 +2,7 @@
 
 ![OSINT Banner](https://user-images.githubusercontent.com/24913656/242844072-9d76c50d-b656-44de-a1ff-9cdcd7a3fbd0.png)
 
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-October%2013%2C%202024-brightgreen.svg)](https://github.com/joe-shenouda)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2015%2C%202026-brightgreen.svg)](https://github.com/joe-shenouda)
 [![Maintained by](https://img.shields.io/badge/Maintained%20by-Joe%20Shenouda-blue.svg)](https://github.com/joe-shenouda)
 [![Forked from](https://img.shields.io/badge/Forked%20from-Astrosp-orange.svg)](https://github.com/astrosp/osint-tools)
 
@@ -142,7 +142,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [bioRxiv.org](https://www.biorxiv.org/) - The preprint server for biology
 - [Project Gutenberg](https://www.gutenberg.org/) - Gutenberg is a library of over 60,000 free eBooks
 - [Shadowlibraries.github.io](https://shadowlibraries.github.io/) - A Pirate Library Archive 
-- [Editor.typely.com](https://editor.typely.com/) - Free online proofreading and essay editor
 - [Notion](https://www.notion.so/) - All-in-one workspace for notes, tasks, wikis, and databases
 - [Trello](https://trello.com/) - Collaborative project management tool
 - [Airtable](https://airtable.com/) - Part spreadsheet, part database, and entirely flexible
@@ -190,7 +189,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [HTML editor](https://onlinehtmleditor.dev/) - Online HTML editor
 - [Online Color Picker](https://colorpicker.me/) - Online color picker in HSL, Hex code, RGB, HSV
 - [Convert text to image file](https://text2image.com/en/) - Generate online free an image from text (words) you supply. Then download your image file or link to it on our system. You can have text up to 500 characters; size (width/height): between 10 and 1500 pixels; format: one of several popular formats - GIF, JPEG or PNG; font: the size of your letters in a range from 6pt to 54pt (6 point to 54 point); colors: the forecolor (color of the letters in your text) and backcolor (background color behind the letters)
-- [relational algebra calculator](https://dbis-uibk.github.io/relax/calc/local/uibk/local/0) - If you want to learn SQL you take a database system and try some queries. But if you want to learn relational algebra what do you use? Pen and paper? The relational algebra calculator helps you learn relational algebra (RelAlg) by executing it.
 - [Data Structure : Infix Postfix Prefix - Converter & Evaluator](https://raj457036.github.io/Simple-Tools/prefixAndPostfixConvertor.html) - This is a simple infix to prefix or postfix Converter.
 - [RSA encryption, decryption and prime calculator](https://canihavesomecoffee.github.io/js-rsa-tool/) - RSA encryption, decryption and prime calculator
 - [Tools.digitalmethods.net](https://tools.digitalmethods.net/beta/searchEngineScraper/) - The Search Engine Scraper allows you to scrape the search results for a given search query, and has as output a list of results the search engine returned for the query
@@ -326,7 +324,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## PRIVACY / SECURITY
     
-- [The Hitchhiker's Guide to Online Anonymity](https://anonymousplanet.org/guide.html) - The Hitchhiker's Guide to Online Anonymity
 - [Privacy Guides](https://privacyguides.org/) - The guide to restoring your online privacy
 - [Surveillance Self-Defense](https://ssd.eff.org/) - Surveillance Self-Defense Tips, Tools and How-tos for Safer Online Communications
 - [Consumer Reports Security Planner](https://securityplanner.consumerreports.org/) - Keep Your Data Secure With a Personalized Plan
@@ -511,7 +508,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 - [Email Lookup](https://tools.epieos.com/email.php) - Searches for information associated with an email.
 - [holehe](https://github.com/megadose/holehe) - Checks if an email is used on various sites.
-- [Infoga](https://github.com/m4ll0k/Infoga) - Scans email addresses for information.
 - [Trumail](https://trumail.io/) - Verifies email deliverability.
 - [Email Verifier](https://hunter.io/email-verifier) - Checks email validity and deliverability.
 - [Verify Email](https://verify-email.org/) - Verifies if an email address is valid.
@@ -602,7 +598,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## TWITTER
 
 - [BirdHunt](https://birdhunt.co/) - Search for Twitter users and tweets.
-- [Nitter Instances](https://xnaas.github.io/nitter-instances/) - Alternative front-end for Twitter.
 - [Twitter Search Engine](https://cse.google.com/cse?cx=5857bab69c8b8e37e) - Custom search engine for Twitter content.
 - [Tweet Finder](https://cse.google.com/cse/publicurl?cx=016621447308871563343:u4r_fupvs-e) - Finds tweets by keyword and user.
 - [Twitter Photo Search](https://cse.google.com/cse/publicurl?cx=006290531980334157382:_ltcjq0robu) - Searches for photos on Twitter.
@@ -618,7 +613,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Twitter Search](https://one-plus.github.io/Twitter) - Tools for investigating Twitter profiles and tweets.
 - [Twitter Monitoring](https://one-plus.github.io/TwitterMonitor) - Monitors Twitter activity in real-time.
 - [Thread Reader](https://threadreaderapp.com/) - Unrolls Twitter threads into readable formats.
-- [Search Twitter Users](https://pushshift.io/twitter-user-search/) - Searches for Twitter user profiles.
 - [Getdewey.co](https://getdewey.co/) - Analyzes and visualizes Twitter data.
 - [geosocial footprint](http://geosocialfootprint.com/) - Analyzes geolocation data from tweets.
 - [tweetmap](https://www.omnisci.com/demos/tweetmap) - Interactive map of Twitter activity.
@@ -630,7 +624,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Socialbearing](https://socialbearing.com/) - Analyzes Twitter accounts, tweets, and hashtags.
 - [Twiangulate: analyzing the connections between friends and followers](http://twiangulate.com/search/) - Analyzes connections between Twitter users.
 - [Twittertrails.com](http://twittertrails.com/) - Investigates the spread of rumors on Twitter.
-- [Download and Export Twitter Followers into Excel for Free](https://www.vicinitas.io/free-tools/download-twitter-followers) - Exports Twitter followers to Excel.
 
     
 ## YOUTUBE
@@ -751,7 +744,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Telegram Group: Find Telegram Channels, Bots & Groups](https://www.telegram-group.com/en/) - Directory of Telegram channels, bots, and groups.
 - [TelegramDB.org](https://telegramdb.org/) - Database of Telegram channels and groups.
 - [Global Telegram Database](https://t.me/s/privatelinks) - Telegram channel sharing database of links.
-- [Nekogram X](https://f-droid.org/packages/nekox.messenger/) - Unofficial Telegram client with additional features.
 
     
 ## SNAPCHAT
@@ -791,7 +783,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 - [SEO Resources Search Engine](https://cse.google.com/cse/publicurl?cx=005797772976587943970:i7q6z1kjm1w) - Custom search engine for SEO resources.
 - [Hashatit](https://www.hashatit.com/) - Search and analyze hashtags across social media platforms.
-- [Social Mentions](https://www.social-searcher.com/media-monitoring/) - Monitors and analyzes social media mentions.
 - [Social Trends](https://www.social-searcher.com/social-trends/) - Tracks trending topics across social media.
 - [Anonymous Ad Preview Tool](https://ads.google.com/anon/AdPreview) - Preview Google ads in various locations and languages.
 - [Semrush](https://www.semrush.com/) - Comprehensive tool for SEO, PPC, and content marketing.
@@ -819,7 +810,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Newsnow](https://www.newsnow.co.uk/) - Real-time news updating service.
 - [Mereku.com](https://mereku.com/) - News search and aggregation.
 - [Newspapers.com](https://www.newspapers.com/) - Archive of historical newspapers.
-- [Newspaper Archive](https://www.gastearsivi.com/en/) - Global newspaper archive.
 - [Talkwalker](https://www.talkwalker.com/alerts) - Custom alerts for news mentions.
 - [Google Alerts](https://www.google.com/alerts) - Sets alerts for specific topics or keywords.
 - [Paperball.news](https://paperball.news/) - Aggregates and searches for news articles.
@@ -942,7 +932,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Free Music Search](http://musgle.com/) - Search for free music tracks.
 - [Yahoo Image Search](https://images.search.yahoo.com/images) - Search for images on Yahoo.
 - [Photo Album Finder](https://cse.google.com/cse/publicurl?cx=013991603413798772546:bldnx392j6u) - Custom search engine for photo albums.
-- [Image Metadata Viewer](http://exif.regex.info/exif.cgi) - View EXIF metadata of images.
 - [Search for Music Using Your Voice](https://www.midomi.com/) - Search for music by singing or humming.
 - [MyHeritage Photo Enhancer](https://www.myheritage.com/photo-enhancer) - Enhance old photos with AI.
 - [Neural network image super-resolution and enhancement](https://letsenhance.io/) - Enhance images using AI.
@@ -977,7 +966,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Autogespot](https://www.autogespot.us/spots) - Spotting and photographing of exotic cars.
 - [Nomerogram.ru](https://www.nomerogram.ru/) - Searches for Russian license plates.
 - [COSINT – OSINT on Cars](https://osintcurio.us/2021/02/17/cosint-osint-on-cars/) - Guide on OSINT techniques for vehicles.
-- [🚗License Plates in Canada 🇨🇦](https://www.google.com/maps/d/viewer?mid=1zXYL2BF2MByEduLzYN5brVnli9J3cIlv) - Map of Canadian license plates.
 - [Vehical Info](https://www.vehicleinfo.in/) - Provides vehicle registration details in India.
 
 ## FLIGHT TRACKER
@@ -1003,7 +991,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## OPEN DIRECTORY
 
-- [FilePhish](https://cartographia.github.io/FilePhish/) - Finds open directories and files.
 - [Open Directory Finder](https://odfinder.github.io/) - Tool to locate open directories.
 - [Filetype search tool](https://www.aware-online.com/en/osint-tools/filetype-search-tool/) - Searches for specific file types in open directories.
 - [Opendirsearch.abifog.com](https://opendirsearch.abifog.com/) - Search engine for open directories.
@@ -1036,7 +1023,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [BigQuery public datasets](https://cloud.google.com/bigquery/public-data/) - Google's public datasets for BigQuery.
 - [DSC Data Science Search Engine](https://www.datasciencecentral.com/page/search) - Search engine for data science resources.
 - [Datasetlist.com](https://www.datasetlist.com/) - Lists of datasets for various fields.
-- [Search Datasets](https://datahub.io/search) - Open data search on DataHub.
 - [OpenData by Socrata](https://opendata.socrata.com/) - Open data portal by Socrata.
 - [Opensanctions.org](https://opensanctions.org/) - Datasets on global sanctions.
 - [FiveThirtyEight](https://fivethirtyeight.com/?s=) - Datasets used in FiveThirtyEight articles.
@@ -1075,7 +1061,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## DOMAIN / IP / DNS
 
-- [Domain Codex](https://www.domaincodex.com/search.php) - Domain search tool.
 - [dnslytics](https://dnslytics.com/) - Provides DNS and domain information.
 - [SecurityTrails](https://securitytrails.com/) - Comprehensive domain and IP intelligence.
 - [Shodan](https://shodan.io/) - Search engine for internet-connected devices.
@@ -1248,7 +1233,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Windy](https://www.windy.com/-Webcams/webcams) - Weather and webcam map.
 - [Gpx File Editor](https://gpx.studio/) - Online GPX file editor.
 - [OALLEY](https://www.oalley.net/app/) - Isochrone map tool.
-- [fgdc_gp_demos’s public fiddles](https://jsfiddle.net/user/fgdc_gp_demos/fiddles/) - GIS and mapping demos.
 - [KartaView](https://kartaview.org/map/) - Street-level imagery platform.
 - [Google Map Search Engine](https://cse.google.com/cse?cx=013991603413798772546:mofb1uoaebi) - Custom Google Maps search engine.
 - [Power Plants in the United States](https://www.arcgis.com/apps/dashboards/201fc98c0d74482d8b3acb0c4cc47f16) - Map of US power plants.
@@ -1260,7 +1244,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Earth](https://earth.nullschool.net/#current) - Visualization of global weather conditions.
 - [US Labor Strike Map](https://www.google.com/maps/d/viewer?mid=1hE1nDR-Ff_sVgOS67IteJSxGZlvqIP3k) - Map of US labor strikes.
 - [Active Agency Map](https://www.google.com/maps/d/viewer?mid=1eYVDPh5itXq5acDT9b0BVeQwmESBa4cB) - Map of active agencies.
-- [Ontario GiveSendGo Donors](https://www.google.com/maps/d/viewer?mid=1heAgrb9bDuk287yqseyvhZ7-U_kz64hM) - Map of Ontario donors.
 - [Допомога](https://dopomoha.pl/) - Aid map for Ukraine.
 - [Ukraine Live Cams](https://nagix.github.io/ukraine-livecams) - Live cameras in Ukraine.
 - [Ukraine War Map/Heatmap](https://ruarq.github.io/ukraine-war-heatmap) - Heatmap of the Ukraine war.
@@ -1331,7 +1314,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Snusbase](https://www.snusbase.com/) - Search engine for breached data.
 - [Leaked.site](https://www.leaked.site/) - Database of leaked information.
 - [Ashley Madison hacked email checker](https://ashley.cynic.al/) - Checks if an email was part of the Ashley Madison leak.
-- [Search Ashley Madison Leaked Data](http://checkashleymadison.com/) - Search the Ashley Madison leak.
 - [Sony Archives](https://wikileaks.org/sony/emails/) - Archive of the Sony email leaks.
 
 
@@ -1348,7 +1330,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Extremist Groups](https://www.splcenter.org/fighting-hate/extremist-files/groups) - Information on extremist groups.
 - [Database of suspected terrorists](https://www.nsatt.org/) - Database of suspected terrorists.
 - [TSA No-Fly List](https://www.no-fly-list.com/) - Information about the TSA no-fly list.
-- [Global Terrorism Database](https://www.start.umd.edu/gtd/access/) - Database of global terrorism incidents.
+- [Global Terrorism Database](https://www.start.umd.edu/gtd/) - Database of global terrorism incidents.
 - [Sanctions List Search](https://sanctionssearch.ofac.treas.gov/) - Search for individuals and entities on U.S. sanctions lists.
 - [Trump Twitter Archive](https://www.thetrumparchive.com/) - Archive of Donald Trump's tweets.
 - [OFAC Sanctioned Search Engine](https://cse.google.com/cse?cx=e96467889fb82b9b0) - Custom search engine for OFAC sanctions.
@@ -1402,7 +1384,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Openoversight](https://openoversight.com/) - Database of law enforcement officers and their misconduct.
 - [Criminal Cop Database Lookup](https://extras.mercurynews.com/criminalcops/database/) - Database of criminal charges against police officers.
 - [The Philadelphia Police Misconduct Database](https://datawrapper.dwcdn.net/3GbVI/1/) - Misconduct complaints against Philadelphia police.
-- [NYPD Misconduct Complaint Database](https://nyclu.shinyapps.io/CCRB_combo/) - NYPD misconduct complaints.
 - [NYPD Officer Profile](https://nypdonline.org/link/2) - Profile information for NYPD officers.
 - [Maine County Law Enforcement Discipline Chart](https://public.flourish.studio/visualisation/4443849/?utm_source=showcase&utm_campaign=visualisation/4443849) - Discipline records of Maine law enforcement.
 - [Arizona LE Database - ABC15](https://datawrapper.dwcdn.net/kkg90/6/) - Database of Arizona law enforcement.
@@ -1458,7 +1439,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [JudyRecords](https://www.judyrecords.com/) - Free public court records search.
 - [CourtListener](https://www.courtlistener.com/) - Free legal research database.
 - [Public Access to Court Electronic Records](https://pacer.uscourts.gov/) - Access to federal court records.
-- [Parallelsearch case law](https://parallelsearch.casetext.com/) - Search case law.
 - [Canadian Legal Information Institute](https://www.canlii.org/en/) - Access to Canadian legal information.
 - [Supreme Court of Canada - Cases](https://www.scc-csc.ca/case-dossier/index-eng.aspx) - Supreme Court of Canada cases.
 - [Offender Tracking Information System (OTIS)](https://mdocweb.state.mi.us/OTIS2/otis2.aspx) - Michigan offender tracking system.
