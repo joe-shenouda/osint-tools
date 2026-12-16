@@ -710,6 +710,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [TIKTOK Search Engine](https://cse.google.com/cse?cx=011444696387487602669:aqf7d9w73om) - Custom search engine for TikTok content.
 - [Urlebird](https://urlebird.com/) - Anonymous TikTok viewer for browsing public profiles, videos and hashtags without an account.
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en) - Free trend discovery hub with popular hashtags, songs, creators and videos by region.
+- [TikTokApi](https://github.com/davidteather/TikTok-Api) - Unofficial Python API for collecting public TikTok data on users, videos and hashtags.
 
 ## STEAM
 
