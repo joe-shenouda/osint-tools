@@ -1,0 +1,23 @@
+name: Dead or outdated link
+description: Report a tool entry whose link no longer works.
+title: "Dead link: "
+labels: [link-report]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name and URL from the README
+    validations:
+      required: true
+  - type: input
+    id: result
+    attributes:
+      label: What happens when you open it?
+      placeholder: e.g. HTTP 404, domain expired, redirects elsewhere
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested replacement URL (optional)
+      required: false
