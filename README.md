@@ -1,5 +1,7 @@
 # 🌐 OSINT Tools for Everyone
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/joe-shenouda/osint-tools/badge)](https://securityscorecards.dev/viewer/?uri=github.com/joe-shenouda/osint-tools)
+
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 [![CI](https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml) [![Live catalogue](https://img.shields.io/badge/Live%20catalogue-online-2ea44f?style=flat-square)](https://joe-shenouda.github.io/osint-tools/)

@@ -16,7 +16,10 @@
     <script>try { var t = localStorage.getItem("osint-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
     <link rel="icon" type="image/png" href="img/search.png" />
     <link rel="stylesheet" href="style.css" />
-  </head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https:; worker-src 'self' blob:; media-src 'self' blob: https:; font-src 'self' data:; object-src 'none'; base-uri 'self'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OSINT Tools Catalogue", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "url": "https://joe-shenouda.github.io/osint-tools/", "description": "Searchable catalogue of 1,100+ OSINT tools and resources across 72 categories.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Joe Shenouda", "url": "https://joe-shenouda.github.io/"}}</script>
+</head>
   <body>
     <header class="hero">
       <div class="wrap">
@@ -85,6 +88,7 @@
     <footer class="site-footer">
       <div class="wrap">
         <p>
+          <a href="https://joe-shenouda.github.io/">Portfolio</a> &middot;
           Maintained by <a href="https://www.shenouda.nl">Joe Shenouda</a>. Original fork from
           <a href="https://github.com/astrosp/osint-tools">Astrosp's OSINT Tools</a>.
           Catalogue generated from <a href="https://github.com/joe-shenouda/osint-tools">README.md</a>.

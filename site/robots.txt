@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joe-shenouda.github.io/osint-tools/sitemap.xml
