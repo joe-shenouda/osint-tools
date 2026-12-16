@@ -13,6 +13,7 @@
     <meta property="og:image" content="https://raw.githubusercontent.com/joe-shenouda/osint-tools/main/social-preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://raw.githubusercontent.com/joe-shenouda/osint-tools/main/social-preview.png" />
+    <script>try { var t = localStorage.getItem("osint-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
     <link rel="icon" type="image/png" href="img/search.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -29,6 +30,7 @@
         <p class="hero-links">
           <a href="https://github.com/joe-shenouda/osint-tools">View on GitHub</a>
           <a href="https://github.com/joe-shenouda/osint-tools/blob/main/README.md">Browse README</a>
+          <button type="button" id="theme-toggle" aria-label="Switch colour theme">Light mode</button>
         </p>
       </div>
     </header>
@@ -37,13 +39,20 @@
       <form class="search-panel" id="search-form" role="search" aria-label="Search OSINT tools">
         <div class="search-field">
           <label class="sr-only" for="search">Search tools</label>
-          <input
-            type="search"
-            id="search"
-            placeholder="Search tools, descriptions, categories or domains..."
-            autocomplete="off"
-            spellcheck="false"
-          />
+          <div class="search-input-wrap">
+            <input
+              type="search"
+              id="search"
+              placeholder="Search tools, descriptions, categories or domains..."
+              autocomplete="off"
+              spellcheck="false"
+              role="combobox"
+              aria-expanded="false"
+              aria-controls="suggestions"
+              aria-autocomplete="list"
+            />
+            <div id="suggestions" class="suggestions" role="listbox" aria-label="Search suggestions" hidden></div>
+          </div>
         </div>
         <div class="filter-field">
           <label class="sr-only" for="category">Category</label>
@@ -55,7 +64,12 @@
         <button type="button" id="clear" class="ghost">Clear</button>
       </form>
 
-      <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+      <div class="meta-row">
+        <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+        <p class="shortcuts"><kbd>/</kbd> search <kbd>T</kbd> theme <kbd>Up</kbd><kbd>Down</kbd> results <kbd>Esc</kbd> clear</p>
+      </div>
+
+      <nav class="alpha" id="alpha-jump" aria-label="Jump to tools by first letter"></nav>
 
       <section id="results" class="results" aria-label="Search results"></section>
 

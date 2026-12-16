@@ -18,19 +18,44 @@
 
   var form = document.getElementById("search-form");
   var searchInput = document.getElementById("search");
+  var suggestionsEl = document.getElementById("suggestions");
   var categorySelect = document.getElementById("category");
   var clearButton = document.getElementById("clear");
   var resultsEl = document.getElementById("results");
   var countEl = document.getElementById("result-count");
   var statsEl = document.getElementById("stats");
   var loadMoreBtn = document.getElementById("load-more");
+  var alphaNav = document.getElementById("alpha-jump");
+  var themeButton = document.getElementById("theme-toggle");
 
   var PAGE_SIZE = 60;
-  var state = { query: "", category: "", limit: PAGE_SIZE };
+  var state = { query: "", category: "", letter: "", limit: PAGE_SIZE };
   var filtered = tools;
 
   statsEl.textContent = tools.length + " tools across " + data.categories.length + " categories";
 
+  // ---------- theme toggle ----------
+  function currentTheme() {
+    return document.documentElement.dataset.theme === "light" ? "light" : "dark";
+  }
+  function applyTheme(theme, persist) {
+    document.documentElement.dataset.theme = theme;
+    if (persist) {
+      try { localStorage.setItem("osint-theme", theme); } catch (e) { /* storage unavailable */ }
+    }
+    if (themeButton) {
+      themeButton.textContent = theme === "light" ? "Dark mode" : "Light mode";
+      themeButton.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+    }
+  }
+  applyTheme(currentTheme(), false);
+  if (themeButton) {
+    themeButton.addEventListener("click", function () {
+      applyTheme(currentTheme() === "light" ? "dark" : "light", true);
+    });
+  }
+
+  // ---------- category select ----------
   data.categories.forEach(function (cat) {
     var option = document.createElement("option");
     option.value = cat.name;
@@ -38,13 +63,125 @@
     categorySelect.appendChild(option);
   });
 
+  // ---------- A-Z jump ----------
+  var letterCounts = {};
+  tools.forEach(function (tool) {
+    var ch = (tool.name.trim()[0] || "#").toUpperCase();
+    if (!/[A-Z]/.test(ch)) ch = "#";
+    letterCounts[ch] = (letterCounts[ch] || 0) + 1;
+  });
+  var letters = ["#"].concat("ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""));
+  letters.forEach(function (ch) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "alpha-btn";
+    btn.textContent = ch;
+    btn.dataset.letter = ch;
+    btn.setAttribute("aria-pressed", "false");
+    var n = letterCounts[ch] || 0;
+    btn.title = n + (n === 1 ? " tool" : " tools") + " starting with " + ch;
+    if (n === 0) {
+      btn.disabled = true;
+    } else {
+      btn.addEventListener("click", function () {
+        state.letter = state.letter === ch ? "" : ch;
+        applyFilters(true);
+      });
+    }
+    alphaNav.appendChild(btn);
+  });
+  alphaNav.hidden = false;
+
+  // ---------- search suggestions ----------
+  var suggestionIndex = [];
+  var seenNames = {};
+  tools.forEach(function (tool) {
+    var key = tool.name.toLowerCase();
+    if (!seenNames[key]) {
+      seenNames[key] = true;
+      suggestionIndex.push({ name: tool.name, category: tool.category });
+    }
+  });
+
+  function hideSuggestions() {
+    suggestionsEl.hidden = true;
+    suggestionsEl.textContent = "";
+    searchInput.setAttribute("aria-expanded", "false");
+  }
+
+  function applySuggestion(name) {
+    searchInput.value = name;
+    hideSuggestions();
+    applyFilters(true);
+    searchInput.focus();
+  }
+
+  function renderSuggestions() {
+    var q = searchInput.value.trim().toLowerCase();
+    if (!q) {
+      hideSuggestions();
+      return;
+    }
+    var matches = [];
+    for (var i = 0; i < suggestionIndex.length && matches.length < 8; i++) {
+      var item = suggestionIndex[i];
+      if (item.name.toLowerCase().indexOf(q) !== -1 || item.category.toLowerCase().indexOf(q) !== -1) {
+        if (item.name.toLowerCase() !== q) matches.push(item);
+      }
+    }
+    suggestionsEl.textContent = "";
+    if (matches.length === 0) {
+      hideSuggestions();
+      return;
+    }
+    matches.forEach(function (item) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "suggestion";
+      btn.setAttribute("role", "option");
+      var name = document.createElement("span");
+      name.className = "suggestion-name";
+      name.textContent = item.name;
+      var cat = document.createElement("span");
+      cat.className = "suggestion-cat";
+      cat.textContent = item.category;
+      btn.appendChild(name);
+      btn.appendChild(cat);
+      btn.addEventListener("mousedown", function (event) {
+        event.preventDefault();
+        applySuggestion(item.name);
+      });
+      btn.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowDown") {
+          event.preventDefault();
+          if (btn.nextElementSibling) btn.nextElementSibling.focus();
+        } else if (event.key === "ArrowUp") {
+          event.preventDefault();
+          if (btn.previousElementSibling) btn.previousElementSibling.focus();
+          else searchInput.focus();
+        } else if (event.key === "Escape") {
+          hideSuggestions();
+          searchInput.focus();
+        } else if (event.key === "Enter") {
+          event.preventDefault();
+          applySuggestion(item.name);
+        }
+      });
+      suggestionsEl.appendChild(btn);
+    });
+    suggestionsEl.hidden = false;
+    searchInput.setAttribute("aria-expanded", "true");
+  }
+
+  // ---------- filtering and rendering ----------
   function matches(tool) {
-    if (state.category && tool.category !== state.category) {
-      return false;
+    if (state.category && tool.category !== state.category) return false;
+    if (state.letter) {
+      var ch = (tool.name.trim()[0] || "#").toUpperCase();
+      if (!/[A-Z]/.test(ch)) ch = "#";
+      if (ch !== state.letter) return false;
     }
-    if (!state.query) {
-      return true;
-    }
+    if (!state.query) return true;
     var terms = state.query.split(/\s+/).filter(Boolean);
     return terms.every(function (term) {
       return tool.haystack.indexOf(term) !== -1;
@@ -54,7 +191,6 @@
   function createCard(tool) {
     var card = document.createElement("article");
     card.className = "card";
-
     var title = document.createElement("h2");
     title.className = "card-title";
     var link = document.createElement("a");
@@ -64,14 +200,12 @@
     link.rel = "noopener noreferrer";
     title.appendChild(link);
     card.appendChild(title);
-
     if (tool.desc) {
       var desc = document.createElement("p");
       desc.className = "card-desc";
       desc.textContent = tool.desc;
       card.appendChild(desc);
     }
-
     var meta = document.createElement("p");
     meta.className = "card-meta";
     var badge = document.createElement("span");
@@ -89,12 +223,11 @@
   }
 
   function render() {
-    var fragment = document.createDocumentFragment();
     var shown = filtered.slice(0, state.limit);
+    var fragment = document.createDocumentFragment();
     shown.forEach(function (tool) {
       fragment.appendChild(createCard(tool));
     });
-
     resultsEl.textContent = "";
     if (filtered.length === 0) {
       var empty = document.createElement("div");
@@ -103,7 +236,7 @@
       heading.className = "empty-title";
       heading.textContent = "No tools match your search.";
       var hint = document.createElement("p");
-      hint.textContent = "Try a broader keyword or choose All categories.";
+      hint.textContent = "Try a broader keyword, another letter or All categories.";
       empty.appendChild(heading);
       empty.appendChild(hint);
       resultsEl.appendChild(empty);
@@ -112,27 +245,46 @@
       resultsEl.appendChild(fragment);
       countEl.textContent = "Showing " + shown.length + " of " + filtered.length + " tools";
     }
-
     loadMoreBtn.hidden = state.limit >= filtered.length;
     loadMoreBtn.textContent = "Load more (" + Math.max(0, filtered.length - state.limit) + " remaining)";
+    var buttons = alphaNav.querySelectorAll(".alpha-btn");
+    buttons.forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.letter === state.letter ? "true" : "false");
+    });
   }
 
   function applyFilters(resetLimit) {
     state.query = searchInput.value.trim().toLowerCase();
     state.category = categorySelect.value;
-    if (resetLimit) {
-      state.limit = PAGE_SIZE;
-    }
+    if (resetLimit) state.limit = PAGE_SIZE;
     filtered = tools.filter(matches);
     render();
   }
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
+    hideSuggestions();
     applyFilters(true);
   });
   searchInput.addEventListener("input", function () {
+    renderSuggestions();
     applyFilters(true);
+  });
+  searchInput.addEventListener("keydown", function (event) {
+    if (event.key === "ArrowDown" && !suggestionsEl.hidden && suggestionsEl.firstElementChild) {
+      event.preventDefault();
+      suggestionsEl.firstElementChild.focus();
+    } else if (event.key === "Escape") {
+      if (!suggestionsEl.hidden) {
+        hideSuggestions();
+      } else {
+        searchInput.value = "";
+        applyFilters(true);
+      }
+    }
+  });
+  searchInput.addEventListener("blur", function () {
+    setTimeout(hideSuggestions, 120);
   });
   categorySelect.addEventListener("change", function () {
     applyFilters(true);
@@ -140,6 +292,8 @@
   clearButton.addEventListener("click", function () {
     searchInput.value = "";
     categorySelect.value = "";
+    state.letter = "";
+    hideSuggestions();
     applyFilters(true);
     searchInput.focus();
   });
@@ -148,9 +302,35 @@
     render();
   });
   document.addEventListener("keydown", function (event) {
-    if (event.key === "/" && document.activeElement !== searchInput && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
+    var active = document.activeElement;
+    var typing = active && (active.tagName === "INPUT" || active.tagName === "TEXTAREA" || active.tagName === "SELECT" || active.isContentEditable);
+    if (event.key === "/" && !typing) {
       event.preventDefault();
       searchInput.focus();
+      return;
+    }
+    if (event.key === "Escape" && !typing) {
+      searchInput.value = "";
+      categorySelect.value = "";
+      state.letter = "";
+      applyFilters(true);
+      return;
+    }
+    if (event.key.toLowerCase() === "t" && !typing && !event.ctrlKey && !event.metaKey && !event.altKey) {
+      applyTheme(currentTheme() === "light" ? "dark" : "light", true);
+      return;
+    }
+    if ((event.key === "ArrowDown" || event.key === "ArrowUp") && !typing) {
+      var links = Array.prototype.slice.call(resultsEl.querySelectorAll(".card-title a"));
+      if (links.length === 0) return;
+      var idx = links.indexOf(active);
+      var next;
+      if (event.key === "ArrowDown") next = idx === -1 ? 0 : Math.min(links.length - 1, idx + 1);
+      else next = idx === -1 ? links.length - 1 : Math.max(0, idx - 1);
+      if (next !== idx || active !== links[next]) {
+        event.preventDefault();
+        links[next].focus();
+      }
     }
   });
 

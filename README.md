@@ -255,8 +255,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Random User Generator](https://randomuser.me/) - API for generating random user data
 - [This Person Does Not Exist](https://thispersondoesnotexist.com/) - AI-generated faces for fake profiles
 - [Fake Address Generator](https://www.fakeaddressgenerator.com/) - Generate realistic fake addresses
-- [Temporary Phone Number](https://receive-smss.com/) - Get temporary phone numbers for verification
-- [Fake Email Generator](https://temp-mail.org/) - Create disposable email addresses
 
     
 ## EMULATOR
@@ -346,7 +344,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Tor Browser](https://www.torproject.org/download/) - Protect yourself against tracking, surveillance, and censorship
 - [Brave Browser](https://brave.com/) - Browse privately. Search privately. And ditch Big Tech
 - [Psiphon](https://psiphon.ca/) - Secure and high-performance open access to the uncensored internet
-- [ProtonVPN](https://protonvpn.com/) - High-speed Swiss VPN that safeguards your privacy
 - [hide.me VPN](https://hide.me/) - Trusted VPN service with privacy features & speed
 - [AdGuard VPN](https://adguard-vpn.com/en/welcome.html) - VPN service for anonymity and privacy protection
 - [I2P](https://geti2p.net/en/download) - The Invisible Internet Project for encrypted private network layer
@@ -364,7 +361,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Trouble Fake](https://start.me/p/QRQb0O/trouble-fake) - Resources for identifying fake information
 - [OSINT Is A State Of Mind](https://medium.com/secjuice/osint-as-a-mindset-7d42ad72113d) - Article on OSINT mindset
 - [sinwindie/OSINT](https://github.com/sinwindie/OSINT) - Collections of tools and methods for OSINT
-- [OSINT Framework](https://osintframework.com/) - Comprehensive OSINT framework
 - [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) - Curated list of OSINT resources
 - [Google Dork Cheatsheet](https://github.com/robyfirnandoyusuf/Google-Dork-Cheatsheet) - Google dorks cheatsheet
 - [OSINT Tools](https://www.osinttechniques.com/osint-tools.html) - Collection of OSINT tools
@@ -378,7 +374,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [OSINT Techniques](https://www.osinttechniques.com/) - Resources for OSINT and Social Media Investigations
 - [MetaOSINT](https://metaosint.github.io/) - Tool to identify relevant OSINT tools and resources
 - [Osint.support](https://osint.support/) - OSINT resources and information
-- [Awesome OSINT](https://github.com/jivoi/awesome-osint) - A curated list of amazingly awesome OSINT resources
 - [OSINT Dojo](https://www.osintdojo.com/) - OSINT training and resources
 - [IntelTechniques](https://inteltechniques.com/) - OSINT tools and training by Michael Bazzell
     
@@ -406,7 +401,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [NETSCOUT Cyber Threat Horizon](https://horizon.netscout.com/) - Provides real-time threat intelligence and analysis.
 - [APTnotes](https://github.com/aptnotes/data) - A collection of APT reports and notes.
 - [AlienVault OTX](https://otx.alienvault.com/) - Open Threat Exchange for sharing threat intelligence.
-- [VirusTotal](https://www.virustotal.com/) - Analyzes suspicious files and URLs.
 
 ## OTHER
 
@@ -433,8 +427,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [OSINT Search Engine](https://cse.google.com/cse/publicurl?cx=006290531980334157382:qcaf4enph7i) - Specialized search engine for OSINT resources.
 - [LinkScope](https://github.com/AccentuSoft/LinkScope_Client) - OSINT tool for link analysis and data gathering.
 - [IOA](https://www.io-archive.org/) - Internet Archive for open source intelligence data.
-- [Maltego](https://www.maltego.com/) - Interactive data mining tool.
-- [Shodan](https://www.shodan.io/) - Search engine for Internet-connected devices.
 - [Spiderfoot](https://www.spiderfoot.net/) - Automated OSINT gathering platform.
 
     
@@ -458,14 +450,12 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Radaris](https://radaris.com/) - Comprehensive people search and background information.
 - [Yasni](http://www.yasni.com/) - Finds people and their online presence.
 - [Spokeo](https://www.spokeo.com/) - People search, white pages, and reverse phone lookup.
-- [Pipl](https://pipl.com/) - Identity resolution and people search engine.
 - [BeenVerified](https://www.beenverified.com/) - Background check and people search services.
 - [Intelius](https://www.intelius.com/) - Background checks and people search.
 - [Instant Checkmate](https://www.instantcheckmate.com/) - Online background check service.
 
 ## USERNAME
 
-- [WhatsMyName Web](https://whatsmyname.app/) - Checks usernames across multiple social networks.
 - [Username Checker](https://analyzeid.com/username/) - Verifies username availability on various platforms.
 - [IDCrawl Username Search](https://www.idcrawl.com/username) - Searches for usernames across social media.
 - [Maigret](https://github.com/soxoj/maigret) - Investigates usernames across many sites.
@@ -479,7 +469,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Username Search Tool](https://www.aware-online.com/en/osint-tools/username-search-tool/) - Searches for usernames across platforms.
 - [Snoop](https://github.com/snooppr/snoop) - Checks usernames on social networks and websites.
 - [Namecheckr](https://www.namecheckr.com/) - Checks username availability across social media platforms.
-- [UserSearch.org](https://usersearch.org/) - Finds people's profiles by username or email.
 - [Instant Username Search](https://instantusername.com/) - Checks username availability across multiple platforms.
     
 ## EMAIL
@@ -506,7 +495,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [email2phonenumber](https://github.com/martinvigo/email2phonenumber) - Finds phone numbers associated with emails.
 - [buster](https://github.com/sham00n/buster) - Email search and verification tool.
 - [Anymailfinder.com](https://anymailfinder.com/) - Finds and verifies professional email addresses.
-- [SimpleLogin](https://simplelogin.io/) - Create aliases for your email address.
 
 ## PHONE
 
@@ -548,10 +536,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Instagram, Reddit & Snapchat](https://one-plus.github.io/Instagram) - Tools for investigating Instagram, Reddit, and Snapchat profiles.
 - [Google to search profiles on Dribbble](https://recruitin.net/dribbble.php) - Custom Google search for Dribbble profiles.
 - [Google to search profiles on Xing](https://recruitin.net/xing.php) - Custom Google search for Xing profiles.
-- [Sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username.
 - [Twint](https://github.com/twintproject/twint) - Twitter Intelligence Tool.
 - [Instaloader](https://github.com/instaloader/instaloader) - Download pictures (or videos) along with their captions and other metadata from Instagram.
-- [Maltego](https://www.maltego.com/) - Interactive data mining tool that renders directed graphs for link analysis.
 - [Social Blade](https://socialblade.com/) - Track user statistics for different platforms.
     
 ## FACEBOOK
@@ -648,6 +634,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Google Finder](https://tools.epieos.com/google-account.php) - Searches for Google account information.
 - [Google Social Search](https://www.social-searcher.com/google-social-search/) - Finds social media profiles through Google.
 - [GHunt](https://github.com/mxrch/GHunt) - Investigates Google accounts and gathers information.
+- [Google Hacking Database](https://www.exploit-db.com/google-hacking-database) - Searchable collection of Google dork queries for finding exposed files, devices and data.
 
     
 ## DISCORD
@@ -718,6 +705,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 - [TIKTOK Search Engine](https://cse.google.com/cse?cx=011444696387487602669:aqf7d9w73om) - Custom search engine for TikTok content.
 - [Urlebird](https://urlebird.com/) - Anonymous TikTok viewer for browsing public profiles, videos and hashtags without an account.
+- [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en) - Free trend discovery hub with popular hashtags, songs, creators and videos by region.
 
 ## STEAM
 
@@ -725,6 +713,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Steam ID Finder](https://steamidfinder.com/lookup/) - Finds Steam IDs and profiles.
 - [steamdb.info/calculator](https://steamdb.info/calculator/) - Calculates the value of a Steam account.
 - [SteamID.uk](https://steamid.uk/) - Look up Steam profiles, ID history and name changes.
+- [SteamHistory](https://steamhistory.net/) - Look up Steam account name history, aliases and profile changes.
 
 ## CLUBHOUSE
 
@@ -797,7 +786,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [carrot2](https://search.carrot2.org/#/search/web) - Clustering search engine.
 - [Qwant](https://www.qwant.com/) - Privacy-focused search engine based in France.
 - [Startpage](https://startpage.com/) - Privacy-enhancing search engine using Google results.
-- [Mailing List Search](https://cse.google.com/cse/publicurl?cx=013991603413798772546:sipriovnbxq) - Searches mailing list archives.
 - [swisscows](https://swisscows.com/) - Family-friendly and privacy-focused search engine.
 - [Crossref](https://search.crossref.org/) - Searches scholarly publications.
 - [Brave](https://search.brave.com/) - Privacy-focused search engine by Brave.
@@ -870,14 +858,12 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## IMAGE / VIDEO / AUDIO / MEDIA
 
 - [Google Images](https://images.google.com/) - Search for images on Google.
-- [Yandex Images](https://yandex.com/images/) - Search for images on Yandex.
 - [Bing Images](https://www.bing.com/images) - Search for images on Bing.
 - [See it, search it](https://www.bing.com/visualsearch) - Visual search tool by Bing.
 - [Images Search Engine](https://cse.google.com/cse?cx=281566d4e61dcc05d) - Custom search engine for images.
 - [miniPaint](https://viliusle.github.io/miniPaint/) - Online image editor.
 - [PimEyes](https://pimeyes.com/en/) - Facial recognition search engine.
 - [Lenso.ai](https://lenso.ai/) - AI-powered reverse image search across faces, places and objects.
-- [TinEye](https://tineye.com/) - Reverse image search engine.
 - [Findclone](https://findclone.ru/) - Facial recognition search in VKontakte.
 - [same.energy](https://same.energy/) - Visual search for similar images.
 - [Baidu](https://image.baidu.com/) - Search for images on Baidu.
@@ -923,7 +909,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [ADS-B Exchange](https://globe.adsbexchange.com/) - Global flight tracking using ADS-B data.
 - [Icarus.flights](https://icarus.flights/) - Flight tracking and data visualization.
 - [FlightAware](https://flightaware.com/) - Real-time flight tracking and status.
-- [Flightradar24](https://www.flightradar24.com/) - Live flight tracker with map.
 - [Live Air Traffic Control](https://www.liveatc.net/) - Listen to live air traffic control audio.
 - [Planespotters.net](https://www.planespotters.net/) - Aircraft spotting and photography community.
 - [Skyscanner](https://www.skyscanner.com/) - Flight search engine for finding flights and fares.
@@ -933,7 +918,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
     
 ## MARITIME
 
-- [Marine Traffic](https://www.marinetraffic.com/) - Real-time ship tracking and maritime information.
 - [VesselFinder](https://www.vesselfinder.com/) - Vessel tracking and maritime information.
 - [OSINT on the Ocean](https://wondersmithrae.medium.com/osint-on-the-ocean-maritime-intelligence-gathering-techniques-2ee39e554fe1) - Guide on maritime intelligence gathering techniques.
 - [Global Fishing Watch](https://globalfishingwatch.org/map/) - Open map showing fishing vessel activity, encounters and dark vessel events worldwide.
@@ -974,6 +958,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Opensanctions.org](https://opensanctions.org/) - Datasets on global sanctions.
 - [FiveThirtyEight](https://fivethirtyeight.com/?s=) - Datasets used in FiveThirtyEight articles.
 - [Kaggle](https://www.kaggle.com/search?q=) - Datasets for data science and machine learning.
+- [Hugging Face Datasets](https://huggingface.co/datasets) - Large repository of open datasets for machine learning, language, vision and research.
 
 ## SOURCE CODES
 
@@ -1068,12 +1053,10 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [VirusTotal](https://www.virustotal.com/gui/) - Analyzes files and URLs for viruses.
 - [Maltiverse](https://maltiverse.com/search) - Platform for malware threat intelligence.
 - [Malware News Search](https://cse.google.com/cse?cx=003248445720253387346:turlh5vi4xc) - Custom search engine for malware news.
-- [AlienVault Open Threat Exchange](https://otx.alienvault.com/) - Community-driven threat intelligence.
 - [Jotti’s malware scan](https://virusscan.jotti.org/) - Online malware scanner.
 - [theZoo](https://github.com/ytisf/theZoo) - Repository of live malware for research.
 - [Vx-underground.org](https://vx-underground.org/) - Collection of malware samples.
 - [VX Heaven](https://vx-underground.org/archive/VxHeaven/index.html) - Malware archive.
-- [aptnotes/data](https://github.com/aptnotes/data) - Collection of APT reports.
 - [exploit-database-papers](https://github.com/offensive-security/exploitdb-papers) - Collection of exploit-related papers.
 - [exploitdb-bin-sploits](https://github.com/offensive-security/exploitdb-bin-sploits) - Binary exploits repository.
 
@@ -1240,11 +1223,9 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Onions - Darknetlive](https://darknetlive.com/onions/) - List of onion sites.
 - [Darknet Market List](https://darknetlive.com/markets/) - List of darknet markets.
 - [Darkweb Forums](https://darknetlive.com/forums/) - List of darknet forums.
-- [Tool | path](https://learnmeabitcoin.com/tools/path/) - Bitcoin transaction path analysis tool.
 
 ## DATA DUMP
 
-- [Have I been pwned](https://haveibeenpwned.com/) - Checks if your email has been in a data breach.
 - [Personal Data Leak Checker](https://cybernews.com/personal-data-leak-check/) - Checks if your personal data has been leaked.
 - [Intelligence X](https://intelx.io/) - Search engine for leaked data and documents.
 - [Scylla.so](https://scylla.so/) - Search engine for leaked data.
@@ -1402,7 +1383,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Katrina Spending Search](https://b2.caspio.com/dp/a4321000cb4905373d1946e5b33f) - Search for Katrina-related spending.
 - [AR College University 2017 Salaries](https://b2.caspio.com/dp.asp?AppKey=883210005c5e51279b424364aab2) - Salaries at Arkansas colleges and universities.
 - [The Weapons ID Database](http://www.smallarmssurvey.org/weapons-and-markets/tools/weapons-id-database.html) - Small Arms Survey weapons ID database.
-- [Policecrime.bgsu.edu](https://policecrime.bgsu.edu/) - The Henry A. Wallace Police Crime Database.
 
 
     
@@ -1417,7 +1397,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [SeeThroughNY :: Pensions](https://www.seethroughny.net/pensions) - NY public pension data.
 - [Scotussearch.com](https://www.scotussearch.com/) - Search engine for U.S. Supreme Court cases.
 - [Nonprofit Explorer](https://projects.propublica.org/nonprofits/) - Database of nonprofit financials.
-- [Coronavirus Bailouts](https://projects.propublica.org/coronavirus/bailouts/) - Searchable database of coronavirus bailout funds.
 - [Nursing Home Inspect](https://projects.propublica.org/nursing-homes/) - Inspection reports for nursing homes.
 - [GI Files](https://search.wikileaks.org/gifiles/) - WikiLeaks' Global Intelligence Files.
 - [LittleSis](https://littlesis.org/) - Network of corporate and government relationships.

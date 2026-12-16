@@ -315,3 +315,150 @@ a:focus-visible {
   html { scroll-behavior: auto; }
   .card, .search-panel button { transition: none; }
 }
+
+
+/* ---------- v2 additions: theme toggle, suggestions, A-Z jump, shortcuts ---------- */
+.search-input-wrap { position: relative; }
+
+.suggestions {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  max-height: 300px;
+  overflow-y: auto;
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  padding: 6px;
+}
+
+.suggestion {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.92rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.suggestion:hover, .suggestion:focus-visible { background: var(--accent-soft, rgba(56, 189, 248, 0.14)); outline: none; }
+.suggestion:focus-visible { box-shadow: 0 0 0 2px var(--focus); }
+.suggestion-name { font-weight: 600; }
+.suggestion-cat { font-size: 0.74rem; color: var(--muted); white-space: nowrap; }
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  margin: 0 4px 12px;
+}
+
+.meta-row .result-count { margin: 0; }
+
+.shortcuts { margin: 0; font-size: 0.78rem; color: var(--muted); }
+.shortcuts kbd {
+  display: inline-block;
+  margin: 0 2px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.07);
+  font-family: ui-monospace, Consolas, Menlo, monospace;
+  font-size: 0.72rem;
+  color: var(--text);
+}
+
+.alpha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 14px;
+}
+
+.alpha-btn {
+  min-width: 32px;
+  height: 30px;
+  padding: 0 7px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.alpha-btn:hover:not(:disabled) { background: var(--accent-soft, rgba(56, 189, 248, 0.14)); border-color: rgba(125, 211, 252, 0.5); }
+.alpha-btn[aria-pressed="true"] { background: var(--accent-strong); color: #06122b; border-color: transparent; }
+.alpha-btn:disabled { opacity: 0.3; cursor: default; }
+.alpha-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.hero-links button {
+  color: var(--text);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font: inherit;
+  font-size: 0.88rem;
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.hero-links button:hover { background: rgba(125, 211, 252, 0.16); border-color: rgba(125, 211, 252, 0.5); }
+.hero-links button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* ---------- light theme ---------- */
+html[data-theme="light"] {
+  --bg: #f2f5fc;
+  --panel: rgba(255, 255, 255, 0.92);
+  --panel-solid: #ffffff;
+  --border: rgba(15, 23, 42, 0.14);
+  --text: #0b1220;
+  --muted: #46577a;
+  --accent: #0369a1;
+  --accent-strong: #0284c7;
+  --accent-soft: rgba(2, 132, 199, 0.12);
+  --focus: #b45309;
+}
+
+html[data-theme="light"] body {
+  background-color: #f2f5fc;
+  background-image: linear-gradient(rgba(242, 245, 252, 0.94), rgba(242, 245, 252, 0.97)), url("img/background.jpg");
+}
+
+html[data-theme="light"] .search-panel { background: rgba(255, 255, 255, 0.94); box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12); }
+html[data-theme="light"] .search-panel input,
+html[data-theme="light"] .search-panel select { background: #ffffff; color: #0b1220; }
+html[data-theme="light"] .search-panel input::placeholder { color: #6b7a99; }
+html[data-theme="light"] .stats { background: rgba(2, 132, 199, 0.1); color: #0c4a6e; }
+html[data-theme="light"] .card-title a { color: #0b1220; }
+html[data-theme="light"] .card-title a:hover { color: var(--accent); }
+html[data-theme="light"] .card-desc { color: #334155; }
+html[data-theme="light"] .badge { background: rgba(2, 132, 199, 0.1); border-color: rgba(2, 132, 199, 0.28); color: #075985; }
+html[data-theme="light"] .card { box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06); }
+html[data-theme="light"] .search-panel button { color: #ffffff; }
+html[data-theme="light"] .search-panel button.ghost { color: #0b1220; background: #ffffff; }
+html[data-theme="light"] .alpha-btn[aria-pressed="true"] { color: #ffffff; }
+html[data-theme="light"] .shortcuts kbd { background: rgba(15, 23, 42, 0.06); }
+html[data-theme="light"] .suggestions { box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18); }
+
+@media (max-width: 640px) {
+  .meta-row { flex-direction: column; align-items: flex-start; }
+  .shortcuts { display: none; }
+}
