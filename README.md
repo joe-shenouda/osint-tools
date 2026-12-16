@@ -1440,3 +1440,14 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 
 ![](https://user-images.githubusercontent.com/24913656/242868456-df08a82d-b732-4cd7-b5ba-b1a87badfce9.png)
+
+## Roadmap
+
+- [ ] Keep pruning dead links through the weekly link-check workflow and link-report issues.
+- [ ] Grow thin categories (Snapchat, Clubhouse, Informant) with verified current tools.
+- [ ] Keep improving the searchable catalogue (accessibility, keyboard navigation, sorting).
+- [ ] Encourage community suggestions via Discussions and issues.
+
+## Contributors
+
+Contributions and corrections from the OSINT community are welcome. Open an issue, start a Discussion, or submit a pull request with verified tools and one-line descriptions; remember to rebuild the catalogue with python site/build_catalogue.py.
