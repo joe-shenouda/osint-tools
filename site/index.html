@@ -1,15 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="en">
   <head>
-    <title>OSINT Tools</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="scripts.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OSINT Tools Catalogue - Joe Shenouda</title>
+    <meta name="description" content="Searchable catalogue of free OSINT tools, websites and resources for researchers, investigators and cybersecurity professionals." />
+    <link rel="icon" type="image/png" href="img/search.png" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <form action="" class="search-bar">
-      <input type="text" id="keyword" placeholder="Search What you Want!">
-      <button type="submit" onclick="searchTools()"><img src="img/search.png"></button>
-    </form>
-    <div id="results"></div>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">OSINT Tools for Everyone</p>
+        <h1>Search the OSINT catalogue</h1>
+        <p class="lede">
+          A searchable index of OSINT tools, websites and resources for cybersecurity professionals,
+          researchers and enthusiasts. Filter by keyword or category, then open a tool in a new tab.
+        </p>
+        <p class="stats" id="stats" aria-live="polite">Loading catalogue...</p>
+        <p class="hero-links">
+          <a href="https://github.com/joe-shenouda/osint-tools">View on GitHub</a>
+          <a href="https://github.com/joe-shenouda/osint-tools/blob/main/README.md">Browse README</a>
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <form class="search-panel" id="search-form" role="search" aria-label="Search OSINT tools">
+        <div class="search-field">
+          <label class="sr-only" for="search">Search tools</label>
+          <input
+            type="search"
+            id="search"
+            placeholder="Search tools, descriptions, categories or domains..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </div>
+        <div class="filter-field">
+          <label class="sr-only" for="category">Category</label>
+          <select id="category" aria-label="Category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+        <button type="submit" id="search-button">Search</button>
+        <button type="button" id="clear" class="ghost">Clear</button>
+      </form>
+
+      <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+
+      <section id="results" class="results" aria-label="Search results"></section>
+
+      <div class="more-wrap">
+        <button type="button" id="load-more" hidden>Load more</button>
+      </div>
+
+      <noscript>
+        <p class="noscript">JavaScript is required to search the catalogue. You can still browse the full list in the <a href="https://github.com/joe-shenouda/osint-tools/blob/main/README.md">README</a>.</p>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Maintained by <a href="https://www.shenouda.nl">Joe Shenouda</a>. Original fork from
+          <a href="https://github.com/astrosp/osint-tools">Astrosp's OSINT Tools</a>.
+          Catalogue generated from <a href="https://github.com/joe-shenouda/osint-tools">README.md</a>.
+        </p>
+      </div>
+    </footer>
+
+    <script src="tools-data.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>

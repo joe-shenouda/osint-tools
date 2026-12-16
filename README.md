@@ -2,17 +2,20 @@
 
 ![OSINT Banner](https://user-images.githubusercontent.com/24913656/242844072-9d76c50d-b656-44de-a1ff-9cdcd7a3fbd0.png)
 
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2015%2C%202026-brightgreen.svg)](https://github.com/joe-shenouda)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2016%2C%202026-brightgreen.svg)](https://github.com/joe-shenouda)
 [![Maintained by](https://img.shields.io/badge/Maintained%20by-Joe%20Shenouda-blue.svg)](https://github.com/joe-shenouda)
 [![Forked from](https://img.shields.io/badge/Forked%20from-Astrosp-orange.svg)](https://github.com/astrosp/osint-tools)
 
 > A meticulously curated and regularly updated collection of OSINT tools, websites, and resources for cybersecurity professionals, researchers, and enthusiasts.
+
+> 🔎 **Search all tools in your browser:** [joe-shenouda.github.io/osint-tools](https://joe-shenouda.github.io/osint-tools/)
 
 ## 🚀 Features
 
 - Comprehensive toolset for penetration testing, reverse searching, and red team operations
 - Extensive resources for information gathering and bug bounties
 - Regularly verified and updated to ensure all links are functional
+- Searchable browser catalogue of every tool in this list
 - Contributions and corrections integrated from the Astrosp fork
 
 ## Index
@@ -105,7 +108,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [dudle](https://dudle.inf.tu-dresden.de/anonymous/) - Create Poll
 - [Airborn.io](https://www.airborn.io/) - Create encrypted documents
 - [ZOOM URL Generator](https://skyzh.github.io/zoom-url-generator/) - Create Zoom meeting url
-- [Tor2web](https://www.tor2web.org/) - Tor is a software project that lets you anonymously browse the Internet. Tor2web is a project to let Internet users access Tor Onion Services without using Tor Browser
 - [archive.is](https://archive.is/) - Archive.today is a time capsule for web pages! It takes a 'snapshot' of a webpage that will always be online even if the original page disappears
 - [Wayback Machine](https://web.archive.org/) - Internet archive of everything
 - [waybackpy](https://pypi.org/project/waybackpy/) - Python package that interfaces with the Internet Archive's Wayback Machine APIs. Archive pages and retrieve archived pages easily.
@@ -122,10 +124,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [SQL Editor](https://www.mycompiler.io/new/sql) - sql editor
 - [SQLite Viewer](https://inloop.github.io/sqlite-viewer/) - drop sqlite file and view content, sqlite viewer
 - [OCR Text Extractor](https://osint.sh/ocr/) - OCR text extractor from png, jpeg, webp and pdf
-- [Wetranscriber](https://www.wetranscriber.com/) - A free, simple and efficient transcription platform for individuals or teams
 - [Tophonetics.com](https://tophonetics.com/) - This online converter of English text to IPA phonetic transcription will translate your English text into its phonetic transcription using the International Phonetic Alphabet.
 - [Google Translate](https://translate.google.com/) - Google Translator
-- [Multi Translate](https://translate.mix.pink/)
 - [Yandex.Translate](https://translate.yandex.com/) - translator from yandex
 - [Bing Microsoft Translator](https://www.bing.com/translator) - translator from microsoft
 - [Reverso](https://www.reverso.net/text_translation.aspx?lang=EN) - Enjoy cutting-edge AI-powered translation from Reverso in 15+ languages including Arabic, Chinese, Italian, Portuguese, Dutch, Hebrew, Turkish, and Polish
@@ -135,8 +135,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Online Sequencer](https://onlinesequencer.net/) - is an online music sequencer. Make tunes in your browser and share them with friends
 - [FetchRSS](https://fetchrss.com/) - generate RSS out of anything
 - [Sci-hub](https://sci-hub.st/) - the first pirate website in the world to provide mass and public access to tens of millions of research papers
-- [Libgen.fun](https://libgen.fun/) - Free Book site to download
-- [Z-lib.org](https://zlibrary24tuxziyiyfr7zd46ytefdqbqd2axkmxm4o5374ptpc52fad.onion.pet/) - The world's largest ebook library 
 - [PDF Drive](https://www.pdfdrive.com/) - PDF Drive is your search engine for PDF files.
 - [arXiv.org](https://arxiv.org/) - arXiv is a free distribution service and an open-access archive for 2,142,712 scholarly articles in the fields of physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering and systems science, and economics
 - [bioRxiv.org](https://www.biorxiv.org/) - The preprint server for biology
@@ -153,9 +151,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [MEGA](https://mega.io/) - Secure Cloud Storage and Communication Privacy by Design Get 20GB of storage for free.
 - [Upload | Disroot](https://upload.disroot.org/about) - Lufi - Encrypted temporary file upload service
 - [Chibisafe.moe](https://chibisafe.moe/) - Blazing fast file uploader. For real A modern and self-hosted file upload service that can handle anything you throw at it
-- [Bunker.is](https://bunker.is/) - Secure and anonymous file hosting service with end-to-end encryption
 - [Upload files to IPFS from Browser](https://anarkrypto.github.io/upload-files-to-ipfs-from-browser-panel/public/) - decentralize file shearing
-- [BlackHole](https://blackhole.run/) - BlackHole is a file transfer application built on top of blockchain for the new internet. You can share any super security file with ease and be sure the data is yours forever. You can use BlackHole for free, with no storage or bandwidth limit, but for files bigger than 512 MB
 - [Wormhole](https://wormhole.app/) - Simple, private file sharing with end-to-end encryption and auto-expiring links
 - [Filebin](https://filebin.net/) - Convenient file sharing service with no registration required
 - [WeTransfer](https://wetransfer.com/) - Simple file-sharing platform for sending large files
@@ -199,10 +195,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [DISA Code Template Generator](https://duncanford.github.io/disa-code-generator) - To purpose of this generator is to quickly create the content for all the separate five files you need to create a template DISA integration. Almost everything can be keyed from a single name: the name of the plugin
 - [Canary Tokens](https://canarytokens.org/generate) - You'll be familiar with web bugs, the transparent images which track when someone opens an email. They work by embedding a unique URL in a page's image tag, and monitoring incoming GET requests. Canarytokens helps track activity and actions on your network.
 - [explainshell.com](https://explainshell.com/) - write down a command-line to see the help text that matches each argument
-- [ShowTheDocs](http://showthedocs.com/) - showthedocs is a documentation browser that finds the relevant docs for your code. It works by parsing the code and connecting parts of it to their explanation in the docs
 - [osint-cli-tool-skeleton](https://pypi.org/project/osint-cli-tool-skeleton/) - OSINT cli tool skeleton
 - [Wifispc.com](https://wifispc.com/) - Free map of Wi-Fi passwords anywhere you go!
-- [Wiman](https://www.wiman.me/) - Seamless connections to millions mobile Free WiFi hotspots.
 - [Tool | path](https://learnmeabitcoin.com/tools/path/) - Search Bitcoin transactions, blocks, and addresses.
 - [VirusTotal](https://www.virustotal.com/) - Analyze suspicious files, domains, IPs and URLs to detect malware and other breaches
 - [Shodan](https://www.shodan.io/) - Search engine for Internet-connected devices
@@ -220,7 +214,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [MailDrop](https://maildrop.cc/) - Save your inbox from spam. Use Maildrop when you don't want to give out your real address No signup required - Maildrop is free for anyone to use when you need a quick, disposable email address.
 - [Send text free](https://globfone.com/send-text/) - Send text online without worrying about phone bills. Free SMS to hundreds of GSM operators worldwide
 - [Free Fax](https://faxzero.com/) - Send faxes for free to anywhere in the U.S. and Canada Or, Send an International Fax
-- [Receive SMS Online for FREE](https://freesmsverification.com/) - Free SMS Verification Receive SMS Online Verify your SMS received from any place in the World. The messages will show up on the webpage.
 - [Smstome.com](https://smstome.com/) - Virtual Temporary and Disposable Phone Numbers
 - [Amazon SNS](https://aws.amazon.com/sns/) - Amazon Simple Notification Service (SNS) sends notifications two ways, A2A and A2P. A2A provides high-throughput, push-based, many-to-many messaging between distributed systems, microservices, and event-driven serverless applications. These applications include Amazon Simple Queue Service (SQS), Amazon Kinesis Data Firehose, AWS Lambda, and other HTTPS endpoints. A2P functionality lets you send messages to your customers with SMS texts, push notifications, and email. 
 - [Twilio](https://www.twilio.com/) - API for SMS services
@@ -240,9 +233,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [IMEI Number Generator](https://dyrk.org/tools/imei/) - fake IMEI number generator
 - [US SSN / Driver License / State ID / Passport / Tax ID Generator](https://www.elfqrin.com/usssndriverlicenseidgen.php) - US SSN / Driver License (DL) / State ID / Passport / Tax ID Generator
 - [Washington State Driver's License Generator](https://mmarvick.github.io/wa-drivers-license/) - Washington State Driver's License Generator
-- [Fake Drivers License Generator](https://fakeinfo.net/drivers-license-generator) - Get a false authorized Driver's License to fool your college friends and gain popularity using the Fake Driver License Generator. Use this tool for legal purposes only until you get an original one
-- [This Rental Does Not Exist](https://thisrentaldoesnotexist.com/) - Rental Does not Exist
-- [Random Face Generator](https://fakeinfo.net/random-face-generator) - Want to make your profile more attractive to boost your account reach? Then try our Random Face Generator Tool. It lets you select your favorite image among the variety of options 
 - [Credit Card Generator](https://www.fakenamegenerator.com/credit-card-validator.php) - Fake credit card number generator 
 - [PIC/CIC Code Database](https://www.allredtech.com/) -  A PIC or CIC code is a 4-digit prefix that identifies a long distance carrier in North America or the Caribbean to a LEC. The LEC uses the code to properly route the call. 
 - [SIN Generator](https://www.fakenamegenerator.com/social-insurance-number.php) - Canadian Social Insurance Number (SIN)
@@ -258,10 +248,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Encoding and Decoding Driver's License Numbers](https://stevemorse.org/dl/dl.html) - Encoding and Decoding Driver's License Numbers in One Step 
 - [Dating Profile Generator](https://www.dating-profile-generator.org.uk/) - The aim of Dating Profile Generator is to help you fill that all-important free text field on online dating sites. Give us a feel for the kind of person that you are, and we'll write a description of you in the tone we think you'd take if you bothered to write it yourself
 - [Fake Identity ID Random Name Generator](https://www.elfqrin.com/fakeid.php) - Generate a random character with a fake name for games, novels, or alter ego avatars of yourself. Create a new virtual disposable identity instantly. Note that characters are not totally random: they are statistically adjusted, so that you can generate a credible population of realistic virtual people.
-- [Fake Company Name Generator](https://fakeinfo.net/company-name-generator) - Random Company Name Generator tool is designed to gratify the entrepreneur's needs. Generate catchy brand names within seconds for your new startups using our tool.
-- [Twitter Profile Generator](https://fakeinfo.net/fake-twitter-profile-generator) - If you want to have an attractive profile to gain more followers, then use our Fake Twitter Profile Generator tool. It lets you create a fake Twitter profile with a false number of followers and posts. 
-- [Fake Tiktok Profile Generator](https://fakeinfo.net/fake-tiktok-profile-generator) - Who doesn't love to have a huge number of followers and posts on the popular social media platform TikTok? Everybody loves to. One may create a fake TikTok profile with a higher follower count using our Fake Tiktok Profile Generator tool. 
-- [Fake Youtube Channel Generator](https://fakeinfo.net/fake-youtube-channel-generator) - Did you ever wish to become a YouTuber with a large number of subscribers? Well, dreams do come true. By using the Fake Youtube Channel Generator tool, you may create a fake youtube channel with an attractive channel name and several subscribers. 
 - [Resume Builder](https://vinaysomawat.github.io/Resume-Builder/) - simple resume builder
 - [Fake Generator Tools](https://fauxid.com/tools) - Here are a list of tools that can help you create fake identities, fake emails, fake credit cards, fake driver's license, and a fake company.
 - [Random User Generator](https://randomuser.me/) - API for generating random user data
@@ -282,9 +268,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [LDPlayer](https://www.ldplayer.net/) - Your Best Partner for Mobile Games
 - [Android Studio](https://developer.android.com/studio) - Official Android emulator for developers
 - [GameLoop](https://www.gameloop.com/) - Android emulator optimized for gaming
-- [Andy](https://www.andyroid.net/) - Android emulator for PC and Mac
 - [ARChon](https://archon-runtime.github.io/) - Run Android apps in Chrome browser
-- [Remix OS Player](https://www.jide.com/remixos-player) - Android emulator based on Android-x86
 - [Xamarin Android Player](https://visualstudio.microsoft.com/xamarin/) - Android emulator for app development in Visual Studio
 - [Anbox](https://anbox.io/) - Run Android applications on any GNU/Linux operating system
     
@@ -307,7 +291,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## DOWNLOADER
     
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - Command-line program to download videos from YouTube.com and other video sites 
-- [Media-downloader.net](https://media-downloader.net/) - Online media downloader for various platforms
 - [Imgur Album Downloader](https://dschep.github.io/imgur-album-downloader/#/) - A Pure client-side webapp to download entire or parts of Imgur albums
 - [Export Comments](https://exportcomments.com/) - Easily exports all comments from your social media posts to Excel file
 - [Image Extractor](https://extract.pics/) - Extract Images From any public website by using a virtual browser 
@@ -329,7 +312,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Consumer Reports Security Planner](https://securityplanner.consumerreports.org/) - Keep Your Data Secure With a Personalized Plan
 - [Security in a Box](https://securityinabox.org/en/) - Digital security tools and tactics
 - [PRISM Break](https://prism-break.org/en/) - Opt out of global data surveillance programs like PRISM, XKeyscore and Tempora
-- [Security First - Umbrella](https://secfirst.org/umbrella/) - Umbrella is the only security handbook you'll ever need in a free, open source app
 - [Matweb.info](https://matweb.info/) - Remove Metadata The file you see is just the tip of the iceberg
 - [Metacleaner.com](https://metacleaner.com/) - MetaCleaner helps you stay anonymous Clean your files MetaData online
 - [Image Scrubber](https://everestpipkin.github.io/image-scrubber/) - This is a tool for anonymizing photographs taken at protests
@@ -385,7 +367,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Google Dork Cheatsheet](https://github.com/robyfirnandoyusuf/Google-Dork-Cheatsheet) - Google dorks cheatsheet
 - [OSINT Tools](https://www.osinttechniques.com/osint-tools.html) - Collection of OSINT tools
 - [Week in OSINT](https://sector035.nl/articles/category:week-in-osint) - Weekly OSINT news and resources
-- [Osint.team](https://osint.team/) - OSINT community platform
 - [QueryTool](https://github.com/oryon-osint/querytool) - OSINT framework based on Google Spreadsheets
 - [Boolean Strings | Tools](https://booleanstrings.com/tools/) - 150+ Top Sourcing / #OSINT Tools
 - [osintme.com](https://www.osintme.com/) - OSINT blog and resources
@@ -408,10 +389,10 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Windy](https://www.windy.com/) - Interactive weather forecast map.
 - [Earth Nullschool](https://earth.nullschool.net/) - Global weather conditions visualization.
 - [Ventusky](https://www.ventusky.com/) - Weather maps and forecasts.
+- [Zoom Earth](https://zoom.earth/) - Live satellite imagery, weather maps and hurricane tracking.
     
 ## THREAT INTEL
 
-- [Threatbutt](https://threatbutt.com/map/) - A humorous take on real-time threat maps.
 - [Cyberthreat Real-Time Map](https://cybermap.kaspersky.com/) - Displays live cyber threat activities globally.
 - [Live Cyber Attack Threat Map](https://threatmap.checkpoint.com/) - Shows real-time cyber attacks worldwide.
 - [Digital Attack Map](https://www.digitalattackmap.com/) - Visualizes DDoS attacks happening around the world.
@@ -419,7 +400,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Pulsedive](https://pulsedive.com/) - Offers an open threat intelligence platform.
 - [Cisco Talos Intelligence](https://talosintelligence.com/) - Delivers security research and threat intelligence.
 - [Fortinet Threat Map](https://threatmap.fortiguard.com/) - Displays real-time cyber attacks globally.
-- [ThreatMiner](https://www.threatminer.org/) - A threat intelligence research platform.
 - [IntelOwl](https://github.com/intelowlproject/IntelOwl) - Open-source tool for threat intelligence gathering.
 - [NETSCOUT Cyber Threat Horizon](https://horizon.netscout.com/) - Provides real-time threat intelligence and analysis.
 - [APTnotes](https://github.com/aptnotes/data) - A collection of APT reports and notes.
@@ -445,7 +425,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [InfoTracer](https://infotracer.com/) - Offers people search and background checks.
 - [MetaDefender](https://metadefender.opswat.com/) - Scans files and URLs for threats.
 - [Username Search](https://usersearch.org/) - Searches for usernames across multiple platforms.
-- [SpyTox](https://www.spytox.com/) - Provides comprehensive people search and information lookup.
 - [Effect Group](https://effectgroup.io/) - Offers advanced OSINT tools and services.
 - [osrframework](https://pypi.org/project/osrframework/) - A framework for open source intelligence tools.
 - [Google Custom Search](https://cse.google.com/cse?cx=017648920863780530960:lddgpbzqgoi) - Custom search engine for specific queries.
@@ -464,7 +443,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [TruePeopleSearch](https://www.truepeoplesearch.com/) - Free people search and background checks.
 - [PeopleFinder](https://www.peoplefinder.com/) - Provides people search and background information.
 - [FastPeopleSearch](https://www.fastpeoplesearch.com/) - Free people search and contact information.
-- [People Search](https://itools.com/tool/wink-people-search) - Searches for people across different platforms.
 - [192](https://www.192.com/) - UK-based people search and directory services.
 - [Infobel](https://www.infobel.com/) - Global directory for people and businesses.
 - [People Search Tool](https://www.aware-online.com/en/osint-tools/people-search-tool/) - Comprehensive people search tool.
@@ -493,8 +471,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Socialscan](https://github.com/iojw/socialscan) - Checks email addresses and usernames for usage.
 - [Socid-extractor](https://github.com/soxoj/socid-extractor) - Extracts social media profile IDs.
 - [Social-analyzer](https://github.com/qeeqbox/social-analyzer) - Analyzes and checks social media accounts.
-- [KnowEm](https://knowem.com/) - Checks username availability across networks.
-- [CheckUsernames](https://checkusernames.com/) - Checks availability of usernames on social networks.
 - [Namechk](https://namechk.com/) - Checks usernames across multiple websites.
 - [Lullar Com](https://lullar-com-3.appspot.com/) - Searches for people by username.
 - [OSINT Toolkit](https://one-plus.github.io/EmailUsername) - Tools for email and username investigation.
@@ -547,7 +523,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [SYNC.me](https://sync.me/) - Provides caller ID and spam blocker services.
 - [OpenCelliD](https://opencellid.org/) - Crowdsourced global cell tower database.
 - [CellTower Locator](http://www.cell2gps.com/) - Locates GSM cell towers.
-- [Find GSM base stations cell id coordinates](https://cellidfinder.com/) - Finds coordinates for GSM base stations.
 - [Moriarty-Project](https://github.com/AzizKpln/Moriarty-Project) - Tool for investigating phone numbers.
 - [Phone Scoop](https://www.phonescoop.com/phones/) - Provides detailed information about mobile phones.
 - [GSM Arena](https://www.gsmarena.com/) - Specifications and reviews for mobile phones.
@@ -581,7 +556,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 - [Facebook Search Engine](https://cse.google.com/cse?cx=95ae46262a5f2958e) - Custom search engine for Facebook profiles and posts.
 - [Facebook Photo Search Engine](https://cse.google.com/cse/publicurl?cx=013991603413798772546:jyvyp2ppxma) - Searches for photos on Facebook.
-- [Facebook Scraped Data search](http://4wbwa6vcpvcr3vvf4qkhppgy56urmjcj2vagu2iqgp3z656xcmfdbiqd.onion.pet/) - Searches for scraped Facebook data.
 - [Facebook Search](https://www.social-searcher.com/facebook-search/) - Searches Facebook posts, photos, and profiles.
 - [Facebook Search](https://sowdust.github.io/fb-search/) - Advanced search tool for Facebook.
 - [Facebook Video Downloader](https://fbdown.github.io/) - Downloads Facebook videos.
@@ -605,22 +579,18 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Tweet Archive Search](https://cse.google.com/cse/publicurl?cx=005797772976587943970:kffjgylvzwu) - Searches archived tweets.
 - [Twitter Advanced Search](https://twitter.com/search-advanced) - Twitter's own advanced search interface.
 - [Twitter / Profiles Directory](https://twitter.com/i/directory/) - Directory of Twitter profiles.
-- [TweetBeaver](https://tweetbeaver.com/) - Extracts data from Twitter for analysis.
 - [Twitter search tool](https://www.aware-online.com/en/osint-tools/twitter-search-tool/) - Comprehensive tool for searching Twitter.
 - [Google to search profiles on Twitter](https://recruitin.net/twitter.php) - Custom Google search for Twitter profiles.
-- [The one million tweet map](https://onemilliontweetmap.com/) - Visualizes real-time tweets on a map.
 - [Tweet Binder](https://www.tweetbinder.com/) - Analyzes hashtags and mentions on Twitter.
 - [Twitter Search](https://one-plus.github.io/Twitter) - Tools for investigating Twitter profiles and tweets.
 - [Twitter Monitoring](https://one-plus.github.io/TwitterMonitor) - Monitors Twitter activity in real-time.
 - [Thread Reader](https://threadreaderapp.com/) - Unrolls Twitter threads into readable formats.
 - [Getdewey.co](https://getdewey.co/) - Analyzes and visualizes Twitter data.
 - [geosocial footprint](http://geosocialfootprint.com/) - Analyzes geolocation data from tweets.
-- [tweetmap](https://www.omnisci.com/demos/tweetmap) - Interactive map of Twitter activity.
 - [Twitter Analytics](https://foller.me/) - Provides detailed analytics for Twitter profiles.
 - [Tweet Topic Explorer](http://tweettopicexplorer.neoformix.com/) - Visualizes topics in tweets.
 - [TruthNest](https://app.truthnest.com/) - Analyzes Twitter profiles and their influence.
 - [getdaytrends](https://getdaytrends.com/) - Displays trending Twitter topics by location.
-- [Twitter Trending Hashtags and Topics](https://www.trendsmap.com/) - Tracks trending hashtags on a map.
 - [Socialbearing](https://socialbearing.com/) - Analyzes Twitter accounts, tweets, and hashtags.
 - [Twiangulate: analyzing the connections between friends and followers](http://twiangulate.com/search/) - Analyzes connections between Twitter users.
 - [Twittertrails.com](http://twittertrails.com/) - Investigates the spread of rumors on Twitter.
@@ -635,7 +605,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [YouTube Metadata Bulk](https://mattw.io/youtube-metadata/bulk) - Extracts metadata from multiple YouTube videos.
 - [Hadzy.com](https://hadzy.com/) - Analyzes YouTube channel and video performance.
 - [Youtube channel ID](https://commentpicker.com/youtube-channel-id.php) - Finds the channel ID of a YouTube channel.
-- [Extract Meta Data YouTube](https://citizenevidence.amnestyusa.org/) - Extracts metadata from YouTube videos.
 - [Youtube Geo Search Tool](https://youtube.github.io/geo-search-tool/search.html) - Searches for geotagged YouTube videos.
 - [Youtube Channel Search](https://asif633.github.io/youtube-channel-search/) - Searches for YouTube channels.
 - [Yout](https://yout.com/) - Converts and downloads YouTube videos.
@@ -648,10 +617,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## REDDIT
 
 - [Reveddit.com](https://www.reveddit.com/) - Views removed and deleted Reddit posts.
-- [Karma Decay](http://karmadecay.com/) - Finds reposted images on Reddit.
 - [redditsfinder](https://pypi.org/project/redditsfinder/) - Finds relevant subreddits for given keywords.
-- [SocialGrep](https://www.socialgrep.com/search) - Searches Reddit posts and comments.
-- [Redective](https://www.redective.com/) - Investigates Reddit profiles and activity.
 - [Reddit_Persona](https://github.com/n2itn/reddit_persona) - Analyzes Reddit user behavior.
 - [Reddit Downloader](https://redditdownloader.github.io/) - Downloads Reddit posts and comments.
 - [Reddit Search Engine](https://cse.google.com/cse?cx=0728740ab68a619ba) - Custom search engine for Reddit content.
@@ -679,9 +645,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 - [Google Finder](https://tools.epieos.com/google-account.php) - Searches for Google account information.
 - [Google Social Search](https://www.social-searcher.com/google-social-search/) - Finds social media profiles through Google.
-- [Google+ & LinkedIn](https://one-plus.github.io/G+Link) - Tools for searching Google+ and LinkedIn profiles.
 - [GHunt](https://github.com/mxrch/GHunt) - Investigates Google accounts and gathers information.
-- [Google+ Photo Custom Search](https://cse.google.com/cse/publicurl?cx=006205189065513216365:uo99tr1fxjq) - Custom search for Google+ photos.
 
     
 ## DISCORD
@@ -702,9 +666,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## TWITCH
 
 - [TwitchTracker](https://twitchtracker.com/) - Tracks Twitch channel statistics and analytics.
-- [Twitch Payout Search](https://sizeof.cat/project/twitch-payout-search/) - Searches for Twitch payout information.
 - [Search for a Twitch channel](https://sullygnome.com/channelsearch) - Searches for Twitch channels by name.
-- [Searchstream.live](https://searchstream.live/) - Finds and tracks Twitch streams and streamers.
 - [Username Availability](https://cactus.tools/twitch/username) - Checks availability of Twitch usernames.
 - [Check channel badges](https://cactus.tools/twitch/badges) - Checks badges associated with Twitch channels.
 - [Check Twitch follow length](https://cactus.tools/twitch/followage) - Checks how long a user has been following a Twitch channel.
@@ -738,8 +700,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Telegram Search. Search for posts](https://tgstat.com/search) - Searches for posts on Telegram.
 - [Lyzem Blog](https://lyzem.com/) - Blog focusing on Telegram news and updates.
 - [Telegram Channels List](https://tlgrm.eu/channels) - Directory of Telegram channels.
-- [Readergram.com](https://readergram.com/) - Search engine for Telegram channels and posts.
-- [Ixgram](https://www.telegramgroup1.com/) - Directory of Telegram groups.
 - [Find Telegram Channels/Bots/Groups](https://xtea.io/ts_en.html) - Searches for Telegram channels, bots, and groups.
 - [Telegram Group: Find Telegram Channels, Bots & Groups](https://www.telegram-group.com/en/) - Directory of Telegram channels, bots, and groups.
 - [TelegramDB.org](https://telegramdb.org/) - Database of Telegram channels and groups.
@@ -755,14 +715,14 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## TIKTOK
 
 - [TIKTOK Search Engine](https://cse.google.com/cse?cx=011444696387487602669:aqf7d9w73om) - Custom search engine for TikTok content.
-- [TikTok User Search](https://vidnice.com/search/) - Search for TikTok users and their videos.
-- [TikTok downloader](https://tiktokd.com/) - Downloads TikTok videos.
+- [Urlebird](https://urlebird.com/) - Anonymous TikTok viewer for browsing public profiles, videos and hashtags without an account.
 
 ## STEAM
 
 - [Steam Community :: Search](https://steamcommunity.com/search/users/) - Search for users on Steam Community.
 - [Steam ID Finder](https://steamidfinder.com/lookup/) - Finds Steam IDs and profiles.
 - [steamdb.info/calculator](https://steamdb.info/calculator/) - Calculates the value of a Steam account.
+- [SteamID.uk](https://steamid.uk/) - Look up Steam profiles, ID history and name changes.
 
 ## CLUBHOUSE
 
@@ -782,7 +742,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## ANALYTICS
 
 - [SEO Resources Search Engine](https://cse.google.com/cse/publicurl?cx=005797772976587943970:i7q6z1kjm1w) - Custom search engine for SEO resources.
-- [Hashatit](https://www.hashatit.com/) - Search and analyze hashtags across social media platforms.
 - [Social Trends](https://www.social-searcher.com/social-trends/) - Tracks trending topics across social media.
 - [Anonymous Ad Preview Tool](https://ads.google.com/anon/AdPreview) - Preview Google ads in various locations and languages.
 - [Semrush](https://www.semrush.com/) - Comprehensive tool for SEO, PPC, and content marketing.
@@ -796,6 +755,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [WordPress Content Snatcher](https://cse.google.com/cse/publicurl?cx=011081986282915606282:w8bndhohpi0) - Custom search engine for WordPress content.
 - [WordPress Custom Search](https://cse.google.com/cse?cx=011081986282915606282:w8bndhohpi0) - Searches WordPress sites for content.
 - [OSINT Blogs Search Engine](https://cse.google.com/cse?cx=fd4729049350a76d0) - Custom search engine for OSINT blogs.
+- [Krebs on Security](https://krebsonsecurity.com/) - Investigative security news and analysis by Brian Krebs.
+- [SANS Internet Storm Center](https://isc.sans.edu/) - Daily threat diary, handlers diary and internet attack statistics.
 
     
 ## NEWS
@@ -831,7 +792,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Yandex](https://yandex.com/) - Russian search engine.
 - [MetaGer: Privacy Protected Search](https://metager3.de/) - Privacy-focused search engine.
 - [Duck Duck Go](https://duckduckgo.com/) - Search engine that emphasizes privacy.
-- [Search Engines Index](https://www.searchenginesindex.com/) - Index of various search engines.
 - [carrot2](https://search.carrot2.org/#/search/web) - Clustering search engine.
 - [Qwant](https://www.qwant.com/) - Privacy-focused search engine based in France.
 - [Startpage](https://startpage.com/) - Privacy-enhancing search engine using Google results.
@@ -846,35 +806,26 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Dogpile](https://www.dogpile.com/) - Metasearch engine.
 - [Zoo Search](https://www.metacrawler.com/) - Metasearch engine for various types of content.
 - [App Store and iTunes search engine](https://fnd.io/) - Searches Apple's App Store and iTunes.
-- [Ask](https://www.search.ask.com/) - Search engine formerly known as Ask Jeeves.
 - [ZorexEye](http://zorexeye.com/) - Search engine for OSINT purposes.
 - [Flippity](https://www.flippity.com/) - Creates flashcards and other learning resources.
 - [keys.openpgp.org](https://keys.openpgp.org/) - Searches for OpenPGP keys.
 - [MIT PGP Key Server](https://pgp.mit.edu/) - Searches for PGP keys.
-- [Ipse.io](https://www.ipse.io/) - Search engine for the InterPlanetary File System (IPFS).
 - [Ipfs-search.com](https://ipfs-search.com/#/search) - Search engine for IPFS.
-- [Debate.cards](http://debate.cards/) - Search engine for debate resources.
 - [Argumentsearch.com](http://argumentsearch.com/) - Searches for debate arguments and resources.
-- [Meganzsearch.com](https://www.meganzsearch.com/) - Searches Mega.nz links.
-- [Engine.presearch.org](https://engine.presearch.org/) - Decentralized search engine.
 - [Blockscan.com](https://blockscan.com/) - Searches blockchain-related data.
 - [Publc.com](https://publc.com/) - Social search engine that rewards contributors.
-- [GoPit Search Engine - Home](https://www.gopit.com/socialsearch/index.php?type=Social) - Searches social media platforms.
 - [CachedViews.com](https://cachedviews.com/) - Searches cached versions of web pages.
 - [MAC Address Lookup](https://maclookup.app/) - Looks up MAC address information.
 - [sploitus](https://sploitus.com/) - Search engine for exploits and vulnerabilities.
 - [Vulmon](https://vulmon.com/) - Vulnerability search engine.
 - [Vulnerability & Exploit Database](https://www.rapid7.com/db/) - Searches vulnerabilities and exploits.
 - [Google Hacking Database](https://www.exploit-db.com/google-hacking-database) - Repository of Google dorks.
-- [Recon](http://recon222tttn4ob7ujdhbn3s4gjre7netvzybuvbq2bcqwltkiqinhad.onion.pet/) - Search engine for recon purposes on the dark web.
 - [Google & Bing](https://one-plus.github.io/GoogleBing) - Tools for enhanced searches on Google and Bing.
 - [Bookmarks](https://one-plus.github.io/Bookmarks) - Search engine for bookmarks.
 - [Boardreader - Forum Search](https://boardreader.com/) - Searches forums and discussion boards.
-- [Libgen.rs](http://libgen.rs/) - Library Genesis for scientific articles.
 - [Stacksearch](https://stacksear.ch/) - Searches Stack Overflow and other Stack Exchange sites.
 - [SearchTempest](https://www.searchtempest.com/) - Searches Craigslist and other classified ads.
 - [2lingual](https://2lingual.com/) - Bilingual search engine for Google.
-- [SEQE - Search Engines Query Engine](https://seqe.me/) - Metasearch engine querying multiple search engines.
 - [Milled](https://milled.com/search) - Searches for email newsletters.
 - [btdig](https://btdig.com/) - Torrent search engine.
 - [Osint Open Source Projects](https://awesomeopensource.com/projects/osint) - Directory of open-source OSINT projects.
@@ -891,7 +842,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [URL Shorteners Search](https://shorteners.grayhatwarfare.com/) - Searches URLs shortened by popular URL shorteners.
 - [Search Atlas](https://searchatlas.org/) - Visualizes and compares search results from different regions.
 - [Google to search profiles on Stack Overflow](https://recruitin.net/stackoverflow.php) - Custom Google search for Stack Overflow profiles.
-- [Binparcel.com](https://binparcel.com/) - Searches for parcel tracking information.
 
     
 ## GOOGLE CSE
@@ -927,12 +877,9 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Lenso.ai](https://lenso.ai/) - AI-powered reverse image search across faces, places and objects.
 - [TinEye](https://tineye.com/) - Reverse image search engine.
 - [Findclone](https://findclone.ru/) - Facial recognition search in VKontakte.
-- [Image Raider](https://infringement.report/api/raider-reverse-image-search/) - Reverse image search for finding image copies online.
 - [same.energy](https://same.energy/) - Visual search for similar images.
 - [Baidu](https://image.baidu.com/) - Search for images on Baidu.
-- [Peteyvid.com](https://www.peteyvid.com/) - Video search engine.
 - [Free Music Search](http://musgle.com/) - Search for free music tracks.
-- [Yahoo Image Search](https://images.search.yahoo.com/images) - Search for images on Yahoo.
 - [Photo Album Finder](https://cse.google.com/cse/publicurl?cx=013991603413798772546:bldnx392j6u) - Custom search engine for photo albums.
 - [Search for Music Using Your Voice](https://www.midomi.com/) - Search for music by singing or humming.
 - [MyHeritage Photo Enhancer](https://www.myheritage.com/photo-enhancer) - Enhance old photos with AI.
@@ -960,7 +907,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Plate Recognizer](https://platerecognizer.com/) - License plate recognition software.
 - [License Plates of the World](http://www.worldlicenseplates.com/) - Database of license plates from around the world.
 - [VIN decoder](http://www.vindecoderz.com/) - Decodes vehicle identification numbers (VIN).
-- [Poctra.com](https://poctra.com/) - Searches for stolen vehicles by VIN.
 - [FAXVIN](https://www.faxvin.com/) - VIN lookup and vehicle history reports.
 - [AutoCheck](https://www.autocheck.com/) - Provides vehicle history reports.
 - [VIN Lookup](https://thatsthem.com/vin-lookup) - Searches for information by VIN.
@@ -972,7 +918,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 ## FLIGHT TRACKER
 
-- [FlightAirMap](https://www.flightairmap.com/) - Displays real-time flight data on a map.
 - [ADS-B Exchange](https://globe.adsbexchange.com/) - Global flight tracking using ADS-B data.
 - [Icarus.flights](https://icarus.flights/) - Flight tracking and data visualization.
 - [FlightAware](https://flightaware.com/) - Real-time flight tracking and status.
@@ -988,8 +933,9 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 - [Marine Traffic](https://www.marinetraffic.com/) - Real-time ship tracking and maritime information.
 - [VesselFinder](https://www.vesselfinder.com/) - Vessel tracking and maritime information.
-- [FlightAirMap](https://www.flightairmap.com/) - Displays real-time flight data on a map, including maritime tracking.
 - [OSINT on the Ocean](https://wondersmithrae.medium.com/osint-on-the-ocean-maritime-intelligence-gathering-techniques-2ee39e554fe1) - Guide on maritime intelligence gathering techniques.
+- [Global Fishing Watch](https://globalfishingwatch.org/map/) - Open map showing fishing vessel activity, encounters and dark vessel events worldwide.
+- [MyShipTracking](https://www.myshiptracking.com/) - Real-time vessel tracking map with ship positions, port calls and route history.
 
 ## OPEN DIRECTORY
 
@@ -1006,11 +952,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Document Search](https://one-plus.github.io/DocumentSearch) - Tool for document searching.
 - [FONETASK](http://fonetask.com/) - Document and file search engine.
 - [Web archive search tool](https://www.aware-online.com/osint-tools/web-archive-search-tool/) - Searches web archives.
-- [Pdfsearch.io](https://www.pdfsearch.io/) - Search engine for PDF files.
 - [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) - Collection of public datasets.
 - [Drivesearch.kwebpia.net](http://drivesearch.kwebpia.net/) - Search engine for files in Google Drive.
-- [Filepursuit.com](https://filepursuit.com/) - Search engine for open directories and files.
-- [Open Directory Search](http://eyeofjustice.com/od/) - Tool to search open directories.
 - [Mamont’s open FTP Index](https://www.mmnt.net/) - Index of open FTP sites.
 - [LENDX](http://lendx.org/) - Directory search engine.
 - [Direct Download Almost Anything](https://ewasion.github.io/opendirectory-finder/) - Finds direct download links from open directories.
@@ -1039,7 +982,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Google to search profiles on GitHub](https://recruitin.net/github.php) - Custom Google search for GitHub profiles.
 - [Grep.app](https://grep.app/) - Searches code from various repositories.
 - [NerdyData](https://www.nerdydata.com/) - Searches code on the web.
-- [Paste Search](https://psbdmp.ws/) - Searches paste sites for code and text.
 - [GitHub Code Search](https://github.com/search) - Searches code on GitHub.
 - [Bitbucket Repo Search](https://bitbucket.org/repo/all/) - Searches repositories on Bitbucket.
 - [Shhgit](https://github.com/eth0izzle/shhgit) - Finds secrets in GitHub repositories.
@@ -1110,7 +1052,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Reverse MX Record](https://osint.sh/reversemx/) - Reverse lookup for MX records.
 - [IP GEO Location Lookup](https://osint.sh/ip/) - Geolocation lookup for IP addresses.
 - [IANA — Root Zone Database](https://www.iana.org/domains/root/db) - Root zone database by IANA.
-- [Punkspider](https://punkspider.org/) - Web application vulnerability search engine.
 - [metabigor](https://github.com/j3ssie/metabigor) - OSINT tool for passive reconnaissance.
 
     
@@ -1127,7 +1068,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Malware News Search](https://cse.google.com/cse?cx=003248445720253387346:turlh5vi4xc) - Custom search engine for malware news.
 - [AlienVault Open Threat Exchange](https://otx.alienvault.com/) - Community-driven threat intelligence.
 - [Jotti’s malware scan](https://virusscan.jotti.org/) - Online malware scanner.
-- [IObit Cloud](https://cloud.iobit.com/index.php) - Cloud-based malware analysis.
 - [theZoo](https://github.com/ytisf/theZoo) - Repository of live malware for research.
 - [Vx-underground.org](https://vx-underground.org/) - Collection of malware samples.
 - [VX Heaven](https://vx-underground.org/archive/VxHeaven/index.html) - Malware archive.
@@ -1146,15 +1086,11 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Webcams Abroad live images](https://www.webcamsabroad.com/) - Directory of webcams worldwide.
 - [WEBCAM LIVE](https://www.whatsupcams.com/en/) - Live webcam streaming.
 - [city-webcams.com](https://city-webcams.com/) - Directory of city webcams.
-- [Live World Webcam](http://liveworldwebcam.net/) - Live streaming webcams from around the world.
 - [Live Cams | Iplivecams](https://www.iplivecams.com/live-cams/) - Live webcams from various locations.
 - [Webcamtaxi](https://www.webcamtaxi.com/en/) - Live webcam streams.
 - [Explorecams.com](https://explorecams.com/) - Explore webcams from around the world.
-- [Nest Cam Directory](https://www.nestcamdirectory.com/) - Directory of Nest Cams.
 - [Opentopia](http://www.opentopia.com/) - Live public webcams.
 - [WorldCam](https://worldcam.eu/) - Directory of world webcams.
-- [Hawaii Traffic Cameras](http://goakamai.org/home) - Live traffic cams in Hawaii.
-- [Honolulu Traffic Cams](http://www2.honolulu.gov/honolulumyway/?trafficcam) - Traffic cams in Honolulu.
 - [Toronto area Live Traffic Cams](https://gtaupdate.com/traffic/) - Live traffic cams in the Toronto area.
 - [Lake County Fire Cameras](https://www.arcgis.com/apps/webappviewer/index.html?id=0f7aa08cc4b74fc6a0c4308d4eace6b3) - Fire cameras in Lake County.
 - [VDOT Traffic Cams](https://www.arcgis.com/apps/dashboards/a0d3fb34cda44f5b8b10be1b245f24a3) - Virginia Department of Transportation traffic cameras.
@@ -1182,19 +1118,20 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## RESOLVERS
 
 - [Skype Resolver](http://www.skypeipresolver.net/index.php) - Resolves Skype usernames to IP addresses.
-- [PSN Resolver](https://playstationresolver.xyz/) - Resolves PlayStation Network usernames to IP addresses.
 - [Cloudflare Resolver](http://www.skypeipresolver.net/cloudflare.php) - Resolves Cloudflare protected IP addresses.
 - [Discord Resolver](https://www.leaked.site/index.php?resolver/discord.0/) - Resolves Discord usernames to IP addresses.
+- [BrowserLeaks DNS](https://browserleaks.com/dns) - Shows which DNS servers your browser is using and checks for DNS leaks.
+- [dnscheck.tools](https://dnscheck.tools/) - Checks DNS resolvers and verifies DNS configuration from your browser.
 
 ## REAL ESTATE
 
 - [PrimeLocation](https://www.primelocation.com/) - UK property search and listings.
 - [Realtor](https://www.realtor.com/) - US real estate listings and resources.
+- [Redfin](https://www.redfin.com/) - US real estate listings, property history and agent data.
 - [rehold](https://rehold.com/) - US property information and history.
 - [Zillow](https://www.zillow.com/) - Real estate and rental listings.
 - [Zillow Canada](https://www.zillow.com/z/canada/canada-homes/) - Canadian real estate listings.
 - [Zoopla](https://www.zoopla.co.uk/) - UK property search and listings.
-- [homemetry](https://homemetry.com/) - Property data and owner information.
 - [Explore Canada’s Real Estate Market](https://www.remax.ca/find-real-estate) - Canadian real estate listings and resources.
 - [Onondaga County Home Sales](https://b2.caspio.com/dp.asp?AppKey=18321000d7j6h9j6c1i4e8f0i5a9) - Home sales data for Onondaga County.
 
@@ -1205,7 +1142,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Search for a Federal Corporation](https://www.ic.gc.ca/app/scr/cc/CorporationsCanada/fdrlCrpSrch.html?locale=en_CA) - Federal corporation search tool.
 - [FederalCorporation](https://federalcorporation.ca/) - Search for federal corporations in Canada.
 - [Corporate Affairs Registry Database](https://www.pxw2.snb.ca/card_online/cardsearch.aspx) - New Brunswick's Corporate Affairs Registry.
-- [MRAS Business Registry Search](https://beta.canadasbusinessregistries.ca/search) - Multi-jurisdictional registry access service.
 - [Alberta Business Search](https://albertacorporations.com/) - Search for Alberta corporations.
 - [LeoList](https://www.leolist.cc/) - Canadian classifieds and business directory.
 - [Toronto Star](https://misc.thestar.com/interactivegraphic/2019/07-july/25-housing-complaints-database/index.html) - Toronto housing complaints database.
@@ -1271,9 +1207,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [GeoINT Search](https://cse.google.com/cse?cx=015328649639895072395:sbv3zyxzmji#gsc.tab=0) - Custom search engine for geospatial intelligence.
 - [Earth Engine Dataset](https://developers.google.com/earth-engine/datasets/) - Datasets available for Google Earth Engine.
 - [Inspire-geoportal.eu](http://www.inspire-geoportal.eu/) - European geospatial data portal.
-- [FAO Map Catalog](https://data.apps.fao.org/map/catalog/srv/eng/catalog.search#/home) - FAO's geospatial data catalog.
 - [ISRIC Data Hub](https://data.isric.org/geonetwork/srv/eng/catalog.search#/home) - Soil data and information system.
-- [geocreepy](http://www.geocreepy.com/) - Geolocation information gathering tool.
 - [US Crisis Monitor](https://acleddata.com/special-projects/us-crisis-monitor/) - Data on political violence and demonstrations in the U.S.
 - [Toronto Live](https://apps.esri.ca/torontolive/) - Live map of Toronto.
 - [Residential Fire Fatalities in Indiana](https://www.arcgis.com/apps/dashboards/4d1289ab105145a1b1f80c1ad3cf19fb) - Dashboard for tracking fire fatalities in Indiana.
@@ -1285,11 +1219,9 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Cryptocurrency Alerting](https://cryptocurrencyalerting.com/) - Alerts for cryptocurrency prices and transactions.
 - [Bitcoin Explorer](https://blockchair.com/bitcoin) - Bitcoin blockchain explorer.
 - [Ethereum Block Explorer](https://etherscan.io/) - Ethereum blockchain explorer.
-- [Flowscan.org](https://flowscan.org/) - Explorer for the Flow blockchain.
 - [Bitcoin Forums Search Engine](https://cse.google.com/cse?cx=f49f9d5e679b15787) - Custom search engine for Bitcoin forums.
 - [Blockchain Explorer](https://www.blockchain.com/explorer) - Blockchain explorer for various cryptocurrencies.
 - [Blockcypher](https://live.blockcypher.com/) - Blockchain explorer and API.
-- [Addresschecker.eu](http://addresschecker.eu/) - Checks the reputation of Bitcoin addresses.
 - [Coinwink.com](https://coinwink.com/) - Cryptocurrency price alerts and portfolio tracking.
 - [Cryptocurrency search tool](https://www.aware-online.com/en/osint-tools/cryptocurrency-search-tool/) - Search tool for cryptocurrencies.
 - [OSINT cryptocurrencies](https://www.aware-online.com/en/osint-tools/cryptocurrency-tools/) - OSINT tools for cryptocurrency investigation.
@@ -1299,30 +1231,23 @@ Tools for Image/Audio/Video/Doc reconnaissance
 
 - [Dark Tracer](https://darktracer.io/) - Monitors darknet activities.
 - [ransomwatch 👀 🦅](https://ransomwatch.telemetry.ltd/#/INDEX) - Monitors ransomware group activities.
-- [Ransomware Darknet websites](https://sizeof.cat/post/ransomware-darknet-websites/) - List of ransomware websites on the darknet.
 - [Ahmia — Search Tor Hidden Services](https://ahmia.fi/) - Search engine for Tor hidden services.
 - [Onion search engine](https://onionsearchengine.com/) - Search engine for onion sites.
 - [onionsearch](https://pypi.org/project/onionsearch/) - Python package for searching onion sites.
-- [Tor2Web: Tor Hidden Services Gateway](https://tor2web.onionsearchengine.com/) - Gateway for accessing Tor sites from the web.
-- [Ransomware Group Sites](http://ransomwr3tsydeii4q43vazm7wofla5ujdajquitomtd47cxjtfgwyyd.onion.pet/) - List of ransomware group sites.
 - [Blockpath.com](https://blockpath.com/) - Blockchain analysis tool.
 - [Onions - Darknetlive](https://darknetlive.com/onions/) - List of onion sites.
 - [Darknet Market List](https://darknetlive.com/markets/) - List of darknet markets.
 - [Darkweb Forums](https://darknetlive.com/forums/) - List of darknet forums.
-- [Raklet](http://iwr4usy33opfclmbyemzbmnwwnmmqpqltezpac7fyqqkdv3mabtm6kqd.onion.pet/) - Darknet service directory.
 - [Tool | path](https://learnmeabitcoin.com/tools/path/) - Bitcoin transaction path analysis tool.
 
 ## DATA DUMP
 
 - [Have I been pwned](https://haveibeenpwned.com/) - Checks if your email has been in a data breach.
-- [DeepSearch](http://xjypo5vzgmo7jca6b322dnqbsdnp3amd24ybx26x5nxbusccjkm4pwid.onion.pet/) - Deep web search engine.
 - [Personal Data Leak Checker](https://cybernews.com/personal-data-leak-check/) - Checks if your personal data has been leaked.
 - [Intelligence X](https://intelx.io/) - Search engine for leaked data and documents.
-- [DDoSecrets](https://ddosecrets.com/wiki/Special:AllPages) - Database of leaked data.
 - [Scylla.so](https://scylla.so/) - Search engine for leaked data.
 - [Leakedpassword.com](https://leakedpassword.com/) - Checks if a password has been leaked.
 - [DeHashed](https://dehashed.com/) - Search engine for hacked databases.
-- [Snusbase](https://www.snusbase.com/) - Search engine for breached data.
 - [Leaked.site](https://www.leaked.site/) - Database of leaked information.
 - [Ashley Madison hacked email checker](https://ashley.cynic.al/) - Checks if an email was part of the Ashley Madison leak.
 - [Sony Archives](https://wikileaks.org/sony/emails/) - Archive of the Sony email leaks.
@@ -1332,9 +1257,7 @@ Tools for Image/Audio/Video/Doc reconnaissance
 ## EXTREMIST / FAR-RIGHT
 
 - [Unicorn Riot: Discord Leaks](https://discordleaks.unicornriot.ninja/discord/) - Leaked Discord chat logs from extremist groups.
-- [Data | DDoSecrets Search](https://search.ddosecrets.com/data/) - Search leaked data related to extremist activities.
 - [Parler Capitol Videos](https://projects.propublica.org/parler-capitol-videos/) - Videos from the Capitol riot posted on Parler.
-- [Project Whispers](https://whispers.ddosecrets.com/) - Archive of leaked extremist communications.
 - [4chansearch.org](https://4chansearch.org/) - Search engine for 4chan posts.
 - [archived.moe](https://archived.moe/) - Archive and search engine for 4chan.
 - [Extremist Profiles](https://www.splcenter.org/fighting-hate/extremist-files/individual) - Profiles of individual extremists.
@@ -1358,7 +1281,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Greylist Trace](https://greylisttrace.com/) - Tool for tracking greylisted entities.
 - [Tradint Research Tool](https://tradint.io/) - Financial research tool.
 - [analytics-engine](https://github.com/mashiox/analytics-engine) - Financial analytics engine.
-- [Ppp.adatascienti.st](https://ppp.adatascienti.st/) - Database of PPP loan recipients.
 - [Search Our PPP Loan Database](https://ppp.directory/search) - Searchable database of PPP loan data.
 - [TMX](https://www.m-x.ca/en/trading/data/quotes?symbol=) - Montreal Exchange trading data.
 - [TMX TSX](https://www.tsx.com/listings/listing-with-us/listed-company-directory) - Directory of listed companies on the TSX.
@@ -1371,7 +1293,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [AllPeople](https://allpeople.com/) - Directory of company profiles and contacts.
 - [Corporation Wiki](https://www.corporationwiki.com/) - Database of corporate relationships.
 - [PA PPP Database](https://public.flourish.studio/visualisation/3105919/) - Pennsylvania PPP loan recipients.
-- [Michigan PPP loans](https://c0eib122.caspio.com/dp/74321000d4c16abc2baf480b8934) - Michigan PPP loan recipients.
 - [Companies House](https://www.gov.uk/government/organisations/companies-house) - UK company registration and data.
 - [Global Brownbook](https://www.brownbook.net/) - Global business directory.
 - [list-org](https://www.list-org.com/) - Russian business directory.
@@ -1400,7 +1321,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Arizona LE Database - ABC15](https://datawrapper.dwcdn.net/kkg90/6/) - Database of Arizona law enforcement.
 - [Police Complaint Lookup](http://complaints.cuapb.org/) - Lookup police complaints.
 - [Boston Police Internal Affairs Cases, 2010-2020](https://apps.bostonglobe.com/graphics/2020/law-enforcement/index.html?initialWidth=1029&childId=police-embed&parentTitle=Database%3A%20Search%2010%20years%27%20worth%20of%20Boston%20Police%20Department%20disciplinary%20action&parentUrl=https%3A%2F%2Fwww.bostonglobe.com%2F2020%2F11%2F24%2Fmetro%2Fheres-searchable-database-boston-police-department-internal-investigations-disciplinary-actions-more%2F) - Internal affairs cases for Boston Police.
-- [Police Decertifications Search and Report](https://c0acu882.caspio.com/dp/07da6000e467ebc2a444430c9c1d) - Decertified police officers.
 - [San Francisco CopWatch Database](https://airtable.com/embed/shreS9yA6eWiJAmHZ/tbl0A1AfPBOaPNBhH?backgroundColor=blue) - Database of San Francisco police officers.
 - [NJ Police and Fire FY 2011 Pension contribution](https://b2.caspio.com/dp.asp?AppKey=c43d100007eedbb0f0e740188660) - New Jersey police and fire pension contributions.
 - [EFF Atlas of Surveillance](https://atlasofsurveillance.org/) - Map of surveillance technologies used by law enforcement.
@@ -1421,7 +1341,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Police Protest Videos](https://projects.propublica.org/protest-police-videos/) - Videos of police violence at protests.
 - [GeorgeFloyd Protest police brutality videos](https://docs.google.com/spreadsheets/u/1/d/1YmZeSxpz52qT-10tkCjWOwOGkQqle7Wd1P7ZM1wMW0E/htmlview?pru=AAABcql6DI8*mIHYeMnoj9XWUp3Svb_KZA#) - Database of police brutality during George Floyd protests.
 - [Police Body-Worn Camera Footage Access Map](https://www.rcfp.org/resources/bodycams/) - Access to police body camera footage.
-- [Policebrutalitydatabase.org](https://www.policebrutalitydatabase.org/) - Database of police brutality incidents.
 - [Civilian Office of Police Accountability](https://www.chicagocopa.org/data-cases/case-portal/) - Chicago's police accountability database.
 - [How many untested rape kits does your city police department or county sheriff’s office have?](https://datawrapper.dwcdn.net/uOdaT/4/) - Database of untested rape kits.
 - [Gun Dealer Inspections | The Trace](https://projects.thetrace.org/inspections/) - Database of gun dealer inspections.
@@ -1458,11 +1377,9 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Texas Public Records Search](https://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State/Texas_Public_Records/) - Texas public records search.
 - [Arrest Bookings Search and Report](https://b2.caspio.com/dp/a1a3100009b7083c53a9405f8c6b) - Search for arrest bookings.
 - [Credibly Accused](https://projects.propublica.org/credibly-accused/) - Database of credibly accused clergy.
-- [Sortedbybirthdate](https://sortedbybirthdate.com/) - Public records sorted by birthdate.
 - [NJParcels.com](http://njparcels.com/property/) - New Jersey property records.
 - [Social Security Death Master File](https://ssdmf.info/) - Social Security death records.
 - [SortedByName.com](https://sortedbyname.com/) - Public records sorted by name.
-- [Sortedbybirthdate.com](https://sortedbybirthdate.com/) - Public records sorted by birthdate.
 - [Social Security Death Index](https://stevemorse.org/ssdi/ssdi.html) - Social Security death index.
 - [FamilySearch’s United States Record Collections](https://stevemorse.org/fhl/websitesunitedstates.html) - FamilySearch U.S. record collections.
 - [Chicago Cook County Genealogy](https://stevemorse.org/vital/cook.html) - Cook County genealogy records.
@@ -1478,11 +1395,8 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [High schools that received NRA grants 2010-2016](https://b4.caspio.com/dp/55073000c492127ebd8d4a03a06a) - High schools receiving NRA grants.
 - [Corrections Books Approval Search](https://b2.caspio.com/dp/0a921000cae47f9702f44d2bb94b) - Search for approved correctional books.
 - [Wisconsin Fox River Veterans’ Grave Registration Database](https://c3cqk813.caspio.com/dp/b201500011643c5f4c7f4bfba7d1) - Veterans' grave registration in Wisconsin.
-- [OH marijuana docs](https://c0eru132.caspio.com/dp/95d310003d6c2e38182a48ef9bb2) - Ohio marijuana documents.
-- [AL Local Surety Association Directory](https://c0gaf106.caspio.com/dp/2d4e1000c7506b7686a540d3b10f) - Directory of local surety associations in AL.
 - [Ohio obituaries, death & marriage Search](https://c0abe732.caspio.com/dp/679e5000cbc8c6a587bb42efa9ef) - Ohio obituaries, death, and marriage records.
 - [SECO Verification of Course Attendance 2018](https://c0esh132.caspio.com/dp/9040200005c29c35a74342e2b357) - SECO course attendance verification.
-- [IUS The Horizon Search and Report](https://c0acy802.caspio.com/dp/cf3b6000f61f1e0724984cb28f5c) - Indiana University Southeast Horizon newspaper search.
 - [Katrina Spending Search](https://b2.caspio.com/dp/a4321000cb4905373d1946e5b33f) - Search for Katrina-related spending.
 - [AR College University 2017 Salaries](https://b2.caspio.com/dp.asp?AppKey=883210005c5e51279b424364aab2) - Salaries at Arkansas colleges and universities.
 - [The Weapons ID Database](http://www.smallarmssurvey.org/weapons-and-markets/tools/weapons-id-database.html) - Small Arms Survey weapons ID database.
@@ -1508,7 +1422,6 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [Lexington KY Employee Salaries 2021](https://c0ect130.caspio.com/dp/c852100055664d756c6e441aa963) - Salaries of Lexington, KY employees.
 - [Greater Sacramento Area Public Salaries](https://b2.caspio.com/dp/c48210000605c38aa22f4080a1be) - Public salaries in the Greater Sacramento Area.
 - [Illinois Public Salaries](https://c0ctb111.caspio.com/dp/1a7210001e4dbabdb7204962bc03) - Public salaries in Illinois.
-- [Milwaukee Wisconsin City Employee Salaries 2019](https://c0ebl104.caspio.com/dp/eab010008ed5ca97d7404269bf89) - Milwaukee city employee salaries for 2019.
 - [Texas Local Superintendent Salaries Search and Report](https://b3.caspio.com/dp/5a5b1000b41b35162a3844b4b7ec) - Search for Texas local superintendent salaries.
 - [Baytown TX Employee Directory](https://c0ctb134.caspio.com/dp/c5f5200097e7aef4edb54e09bd5e) - Directory of Baytown, TX employees.
 - [MA Middlesex County City employee salary 2019](https://c0eib112.caspio.com/dp/6ee01000497ba7e2d63b46229a99) - Middlesex County city employee salaries for 2019.
@@ -1528,12 +1441,10 @@ Tools for Image/Audio/Video/Doc reconnaissance
 - [York County VA 2017 Public Salaries](https://b2.caspio.com/dp/0a921000b12e238357df42e7affc) - Public salaries in York County, VA for 2017.
 - [OH Court Costs](https://b2.caspio.com/dp/95d31000da9841d5980644c98761) - Search for Ohio court costs.
 - [German Gov Employee Database (Unknown)](https://c0acz339.caspio.com/dp/E171600054612b9f79fb4ddf8f2b) - Database of German government employees.
-- [Brazillian Address CEP Search and Report](https://c2abn462.caspio.com/dp/6c2d80006c6adb825b3b45079cb8) - Search for Brazilian addresses by CEP.
 - [HEALTHCARE EDUCATION PROVIDERS](https://c3dug085.caspio.com/dp/1fec4000740ace75fdb94ec5bca5) - Database of healthcare education providers.
 - [Cal Poly Email Search](https://c0acw966.caspio.com/dp/5dbe60009c7190a3b0bb407eaea0) - Email search for Cal Poly.
 - [Dutchess and Ulster bridge safety ratings 2015](https://b2.caspio.com/dp.asp?AppKey=996f1000109b0cd3b24b408daf60) - Safety ratings for bridges in Dutchess and Ulster.
 - [Lou Barletta 2017 Donors](https://b2.caspio.com/dp/0a9210001cdd2eaac90941488478) - Donor information for Lou Barletta in 2017.
-- [Worcester MA Employee Gross Pay](https://c0acu481.caspio.com/dp/e0536000108787410ed749fdb240) - Gross pay for Worcester, MA employees.
 
 ## ONLYFANS
 
