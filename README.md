@@ -1,5 +1,7 @@
 # 🌐 OSINT Tools for Everyone
 
+[![CI](https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml) [![Live catalogue](https://img.shields.io/badge/Live%20catalogue-online-2ea44f?style=flat-square)](https://joe-shenouda.github.io/osint-tools/)
+
 ![OSINT Banner](https://user-images.githubusercontent.com/24913656/242844072-9d76c50d-b656-44de-a1ff-9cdcd7a3fbd0.png)
 
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2016%2C%202026-brightgreen.svg)](https://github.com/joe-shenouda)
