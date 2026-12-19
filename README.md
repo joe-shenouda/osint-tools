@@ -1,22 +1,17 @@
-# 🌐 OSINT Tools for Everyone
+<h1 align="center">OSINT Tools for Everyone</h1>
 
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/joe-shenouda/osint-tools/badge)](https://securityscorecards.dev/viewer/?uri=github.com/joe-shenouda/osint-tools)
+<p align="center">A curated, verified collection of OSINT tools, websites and resources for cybersecurity professionals, researchers and investigators.</p>
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <a href="https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml"><img src="https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml/badge.svg?branch=main" alt="Deploy catalogue"></a>
+  <a href="https://joe-shenouda.github.io/osint-tools/"><img src="https://img.shields.io/badge/Live%20catalogue-online-2ea44f" alt="Live catalogue"></a>
+  <a href="https://joe-shenouda.github.io/osint-tools/"><img src="https://img.shields.io/badge/tools-1991-blue" alt="1,991 tools"></a>
+</p>
 
-[![CI](https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml) [![Live catalogue](https://img.shields.io/badge/Live%20catalogue-online-2ea44f?style=flat-square)](https://joe-shenouda.github.io/osint-tools/) [![Tools](https://img.shields.io/badge/tools-1991-blue.svg)](https://joe-shenouda.github.io/osint-tools/)
+<p align="center">🔎 <b>Search all 1,991 tools in your browser:</b> <a href="https://joe-shenouda.github.io/osint-tools/">joe-shenouda.github.io/osint-tools</a> — filter by domain, section or keyword.</p>
 
-![OSINT Banner](https://user-images.githubusercontent.com/24913656/242844072-9d76c50d-b656-44de-a1ff-9cdcd7a3fbd0.png)
-
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2019%2C%202026-brightgreen.svg)](https://github.com/joe-shenouda)
-[![Maintained by](https://img.shields.io/badge/Maintained%20by-Joe%20Shenouda-blue.svg)](https://github.com/joe-shenouda)
-[![Forked from](https://img.shields.io/badge/Forked%20from-Astrosp%20Awesome%20OSINT-orange.svg)](https://github.com/Astrosp/Awesome-OSINT-List)
-
-> A meticulously curated and regularly updated collection of OSINT tools, websites, and resources for cybersecurity professionals, researchers, and enthusiasts.
-
-> 🔎 **Search all 1,991 tools in your browser:** [joe-shenouda.github.io/osint-tools](https://joe-shenouda.github.io/osint-tools/)
-
-**1,991 tools · 121 sections · 13 master domains** — the complete [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) catalogue, merged with verified fork-only additions, deduplicated, and checked weekly for dead links.
+**1,991 tools · 121 sections · 13 master domains** — the complete [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) catalogue, merged with verified fork-only additions and live picks from upstream pull requests, deduplicated and link-checked weekly.
 
 ## Features
 
