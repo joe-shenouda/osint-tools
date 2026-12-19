@@ -31,7 +31,8 @@ SKIP_SECTIONS = {
 
 HEADING_RE = re.compile(r"^(#{1,4})\s+(.*?)\s*$")
 MASTER_RE = re.compile(r"^#{4}\s+(\d+)\.\s+(.*?)\s*$")
-INDEX_LINK_RE = re.compile(r"^\s*-\s+\[([^\]]+)\]\(#([^)]+)\)\s*$")
+SUMMARY_RE = re.compile(r"<summary>.*?<b>\s*(\d+)\.\s*(.*?)\s*</b>", re.I)
+INDEX_LINK_RE = re.compile(r"^\s*-\s+\[((?:\[[^\]]*\]|[^\]])+)\]\(#([^)]+)\)")
 ENTRY_RE = re.compile(r"^\s*[-*+]\s+\[([^\]]+)\]\((https?://[^)\s]+)\)\s*(?:[-–—:]\s*)?(.*)$")
 
 SPECIAL_NAMES = {
@@ -107,7 +108,12 @@ def clean_description(desc):
 
 
 def parse_masters(lines):
-    """Parse the ## Index section into (masters, anchor->master) maps."""
+    """Parse the ## Index section into (masters, anchor->master) maps.
+
+    Supports both the classic layout (#### N. Title followed by nested links)
+    and the compact collapsible layout (HTML details/summary blocks with
+    "<summary>... <b>N. Title</b> ...</summary>" followed by section links).
+    """
     masters = {}
     anchor_master = {}
     in_index = False
@@ -120,14 +126,12 @@ def parse_masters(lines):
                 in_index = normalize_heading(title) == "index"
                 current = None
                 continue
-            if not in_index:
-                continue
-            m = MASTER_RE.match(line)
-            if m:
-                current = {"name": m.group(2).strip(), "order": int(m.group(1))}
-                masters[current["order"]] = current
-                continue
         if not in_index:
+            continue
+        m = MASTER_RE.match(line) or SUMMARY_RE.search(line)
+        if m:
+            current = {"name": m.group(2).strip(), "order": int(m.group(1))}
+            masters[current["order"]] = current
             continue
         lk = INDEX_LINK_RE.match(line)
         if lk and current is not None:
@@ -195,34 +199,42 @@ def parse_readme(text, warn=True):
     sections = []
     seen_sections = set()
 
-    def add_section(title, master, entries):
+    def add_section(title, master, entries, anchor_title=None, top_title=None):
         if not entries:
             return
         name = display_category(title)
         if name in seen_sections:
             name = (master + " — " + name) if master and master != "Other" else name + " (2)"
         seen_sections.add(name)
-        sections.append({"name": name, "master": master, "tools": list(entries)})
+        anchor_title = anchor_title or title
+        sections.append({
+            "name": name,
+            "master": master,
+            "anchor": github_slug(anchor_title),
+            "top": github_slug(top_title or anchor_title),
+            "tools": list(entries),
+        })
 
-    def walk(node, ancestors):
+    def walk(node, ancestors, top_title=None):
         master = master_for(node, ancestors)
+        top = top_title or node.title
         children = node.children
         if not children:
-            add_section(node.title, master, node.entries)
+            add_section(node.title, master, node.entries, node.title, top)
             return
         # Direct entries on a parent heading (e.g. ## Social Media + ### OnlyFans).
         if node.entries:
-            add_section(node.title, master, node.entries)
+            add_section(node.title, master, node.entries, node.title, top)
         # Collapse a lone subsection (no children of its own) into the H2 name.
         if node.level == 2 and not node.entries and len(children) == 1 and not children[0].children:
             child = children[0]
-            add_section(node.title, master_for(child, ancestors + [node]), child.entries)
+            add_section(node.title, master_for(child, ancestors + [node]), child.entries, node.title, top)
             return
         for child in children:
-            walk(child, ancestors + [node])
+            walk(child, ancestors + [node], top)
 
     for root in roots:
-        walk(root, [])
+        walk(root, [], None)
 
     masters_payload = [{"name": m["name"], "order": m["order"], "count": 0} for m in ordered_masters]
     master_index = {m["name"]: m for m in masters_payload}
@@ -250,7 +262,13 @@ def parse_readme(text, warn=True):
                 print("WARNING section without master domain:", sec["name"])
         master_index[master]["count"] += len(tools)
         total += len(tools)
-        categories.append({"name": sec["name"], "master": master, "tools": tools})
+        categories.append({
+            "name": sec["name"],
+            "master": master,
+            "anchor": sec["anchor"],
+            "top": sec["top"],
+            "tools": tools,
+        })
 
     masters_payload = [m for m in masters_payload if m["count"] > 0]
     payload = {

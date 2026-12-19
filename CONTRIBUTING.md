@@ -20,7 +20,7 @@ Add your entry under the most relevant section of `README.md` using this format:
 - Keep descriptions factual, neutral, and short.
 - Avoid promotional hype ("the best tool ever", "super fast").
 - Put the tool in the correct master domain: the 13 numbered groups in the `## Index` section map every `##` / `###` / `####` heading to a domain.
-- If adding a new sub-category, ensure it has at least 3 relevant tools and add it to the Index.
+- If adding a new sub-category, ensure it has at least 3 relevant tools; the Index is generated automatically from the README headings by `python site/build_index.py`.
 
 ## Moved or broken links
 
@@ -32,7 +32,7 @@ Add your entry under the most relevant section of `README.md` using this format:
 
 1. **Fork and branch:** create a branch on your fork (e.g. `git checkout -b add-tool-name`).
 2. **Update `README.md`:** add or update the tool in the appropriate section.
-3. **Rebuild the catalogue:** run `python site/build_catalogue.py` so `site/tools-data.js` matches the README.
+3. **Refresh the Index and catalogue:** run `python site/build_index.py` and `python site/build_catalogue.py` so the Index counts and `site/tools-data.js` match the README.
 4. **Verify the link:** confirm it loads cleanly. Optionally run `python scripts/check_links.py`.
 5. **Open a PR:** use a concise title (e.g. `Add ToolName to Reconnaissance` or `Fix moved domain for ToolName`).
 

@@ -29,149 +29,219 @@
 ## Index
 
 
-#### 1. Artificial Intelligence (AI)
-- [AI Overview](#ai)
-  - [AI Assistants & Chat Platforms](#ai-assistants--chat-platforms)
-  - [AI Search Engines](#ai-search-engines)
-  - [AI Research & Academic Tools](#ai-research--academic-tools)
-  - [AI for OSINT & Threat Intelligence](#ai-for-osint--threat-intelligence)
-  - [AI Image & Video Generation](#ai-image--video-generation)
-  - [AI Productivity Tools](#ai-productivity-tools)
-  - [AI Detection & Verification](#ai-detection--verification)
-  - [AI Model Repositories & Tools](#ai-model-repository--tools)
-  - [AI Utilities](#ai-utilities)
-  - [LLM Security & AI Security](#llm-security--ai-security)
 
-#### 2. Breaches, Leaks & Threat Intelligence
-- [Breaches & Leaks](#breaches-and-leaks)
-- [Threat Intel](#threat-intel)
-- [Malware](#malware)
-- [Data Dump](#data-dump)
-- [Basic OSINT](#basic-osint)
+<!-- INDEX:START -->
+**13 domains · 121 sections · 1,991 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
 
-#### 3. Reconnaissance & Network Scanning
-- [Recon](#recon)
-- [Domain / IP / DNS](#domain--ip--dns)
-- [Search Engines](#search-engines)
-- [Whois](#whois)
-- [IoT & Connected Devices](#iot)
-- [Source Codes & Secrets](#source-codes)
-- [Google CSE](#google-cse)
-- [Google](#google)
-- [Dorking](#dork)
-- [Resolvers](#resolvers)
+<table align="center">
+<tr><td align="center"><a href="#ai"><img src="https://img.shields.io/badge/1%20%C2%B7%20Artificial%20Intelligence%20%28AI%29-112%20tools-7c3aed?style=flat-square" alt="1. Artificial Intelligence (AI) — 112 tools"></a></td><td align="center"><a href="#breaches-and-leaks"><img src="https://img.shields.io/badge/2%20%C2%B7%20Breaches%2C%20Leaks%20%26%20Threat%20Intelligence-111%20tools-b91c1c?style=flat-square" alt="2. Breaches, Leaks &amp; Threat Intelligence — 111 tools"></a></td></tr>
+<tr><td align="center"><a href="#recon"><img src="https://img.shields.io/badge/3%20%C2%B7%20Reconnaissance%20%26%20Network%20Scanning-292%20tools-1d4ed8?style=flat-square" alt="3. Reconnaissance &amp; Network Scanning — 292 tools"></a></td><td align="center"><a href="#identity-resolution"><img src="https://img.shields.io/badge/4%20%C2%B7%20People%20%26%20Identity%20Resolution-164%20tools-0f766e?style=flat-square" alt="4. People &amp; Identity Resolution — 164 tools"></a></td></tr>
+<tr><td align="center"><a href="#social-media"><img src="https://img.shields.io/badge/5%20%C2%B7%20Social%20Media%20%26%20Messaging-269%20tools-db2777?style=flat-square" alt="5. Social Media &amp; Messaging — 269 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://img.shields.io/badge/6%20%C2%B7%20Media%2C%20Imagery%20%26%20Verification-95%20tools-ea580c?style=flat-square" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
+<tr><td align="center"><a href="#vehicle--transportation"><img src="https://img.shields.io/badge/7%20%C2%B7%20Geolocation%2C%20Tracking%20%26%20Transportation-120%20tools-059669?style=flat-square" alt="7. Geolocation, Tracking &amp; Transportation — 120 tools"></a></td><td align="center"><a href="#cryptocurrency"><img src="https://img.shields.io/badge/8%20%C2%B7%20Corporate%2C%20Finance%20%26%20Cryptocurrency-126%20tools-b45309?style=flat-square" alt="8. Corporate, Finance &amp; Cryptocurrency — 126 tools"></a></td></tr>
+<tr><td align="center"><a href="#public-records"><img src="https://img.shields.io/badge/9%20%C2%B7%20Government%2C%20Law%20%26%20Public%20Records-154%20tools-4338ca?style=flat-square" alt="9. Government, Law &amp; Public Records — 154 tools"></a></td><td align="center"><a href="#darknet"><img src="https://img.shields.io/badge/10%20%C2%B7%20Conflict%2C%20Extremism%20%26%20Darknet-58%20tools-334155?style=flat-square" alt="10. Conflict, Extremism &amp; Darknet — 58 tools"></a></td></tr>
+<tr><td align="center"><a href="#bug-bounty--security-research"><img src="https://img.shields.io/badge/11%20%C2%B7%20Bug%20Bounty%20%26%20Offensive%20Security-87%20tools-4d7c0f?style=flat-square" alt="11. Bug Bounty &amp; Offensive Security — 87 tools"></a></td><td align="center"><a href="#toolset"><img src="https://img.shields.io/badge/12%20%C2%B7%20Tools%2C%20Utilities%20%26%20Privacy-242%20tools-0e7490?style=flat-square" alt="12. Tools, Utilities &amp; Privacy — 242 tools"></a></td></tr>
+<tr><td align="center"><a href="#free-media--software-directories"><img src="https://img.shields.io/badge/13%20%C2%B7%20Knowledge%2C%20Media%20%26%20Archives-161%20tools-92400e?style=flat-square" alt="13. Knowledge, Media &amp; Archives — 161 tools"></a></td></tr>
+</table>
 
-#### 4. People & Identity Resolution
-- [Username](#username)
-- [Email](#email)
-- [Phone](#phone)
-- [People](#people)
-- [Identity Resolution](#identity-resolution)
-- [Unified Search](#unified-search)
+<details>
+<summary>🧠 <b>1. Artificial Intelligence (AI)</b> — 112 tools · 17 sections</summary>
 
-#### 5. Social Media & Messaging
-- [Social Media](#social-media)
-  - [Facebook](#facebook)
-  - [Twitter / X](#twitter)
-  - [Instagram](#instagram)
-  - [LinkedIn](#linkedin)
-  - [Reddit](#reddit)
-  - [YouTube](#youtube)
-  - [TikTok](#tiktok)
-  - [Telegram](#telegram)
-  - [Discord](#discord)
-  - [Twitch](#twitch)
-  - [Snapchat](#snapchat)
-  - [Steam](#steam)
-  - [Clubhouse](#clubhouse)
-  - [OnlyFans](#onlyfans)
-- [Messaging Apps & Communication](#messaging-apps--communication)
-  - [WhatsApp](#whatsapp)
-  - [Signal](#signal)
-  - [WeChat](#wechat)
-  - [Viber](#viber)
-  - [LINE](#line)
-  - [KakaoTalk](#kakaotalk)
-  - [Other Messaging Platforms](#other-messaging-platforms)
-- [Secure Communication](#secure-communication)
+- [AI Assistants & Chat Platforms](#ai-assistants--chat-platforms) — 8 tools
+- [AI Search Engines](#ai-search-engines) — 9 tools
+- [AI Research & Academic Tools](#ai-research--academic-tools) — 11 tools
+- [AI for OSINT & Threat Intelligence](#ai-for-osint--threat-intelligence) — 11 tools
+- [AI Image & Video Generation](#ai-image--video-generation) — 7 tools
+- [AI Productivity Tools](#ai-productivity-tools) — 10 tools
+- [AI Detection & Verification](#ai-detection--verification) — 13 tools
+- [AI Model Repository & Tools](#ai-model-repository--tools) — 1 tool
+- [AI Utilities](#ai-utilities) — 3 tools
+- [LLM Vulnerability Testing](#llm-vulnerability-testing) — 8 tools
+- [AI Red Teaming & Adversarial Testing](#ai-red-teaming--adversarial-testing) — 8 tools
+- [AI Model Security & Privacy](#ai-model-security--privacy) — 5 tools
+- [AI/ML Model Analysis](#aiml-model-analysis) — 4 tools
+- [AI Security Platforms & Tools](#ai-security-platforms--tools) — 5 tools
+- [Jailbreak & Prompt Injection Resources](#jailbreak--prompt-injection-resources) — 2 tools
+- [AI/ML Dataset Security](#aiml-dataset-security) — 4 tools
+- [Research & Education](#research--education) — 3 tools
 
-#### 6. Media, Imagery & Verification
-- [Images and Audio](#images-and-audio)
-  - [Image Verification & Analysis](#image)
-  - [Audio & Music](#music)
-- [Video OSINT & Verification](#video-osint--verification)
-- [Metadata & File Analysis](#metadata--file-analysis)
+</details>
 
-#### 7. Geolocation, Tracking & Transportation
-- [Geo & Satellite](#geo)
-- [Maps](#maps)
-- [Flight Tracker](#flight-tracker)
-- [Maritime & Vessels](#maritime)
-- [License Plate / VIN / Vehicle](#license-plate--vin--vehicle)
-- [Vehicle / Transportation](#vehicle--transportation)
+<details>
+<summary>🛡️ <b>2. Breaches, Leaks & Threat Intelligence</b> — 111 tools · 5 sections</summary>
 
-#### 8. Corporate, Finance & Cryptocurrency
-- [Business](#business)
-- [Corporation (Canada)](#can-corporation)
-- [Finance](#finance)
-- [Cryptocurrency](#cryptocurrency)
-- [Blockchain / Crypto Investigation](#blockchain--crypto-investigation)
+- [Breaches and Leaks](#breaches-and-leaks) — 30 tools
+- [Basic OSINT](#basic-osint) — 13 tools
+- [Threat Intel](#threat-intel) — 43 tools
+- [Malware](#malware) — 16 tools
+- [Data Dump](#data-dump) — 9 tools
 
-#### 9. Government, Law & Public Records
-- [Public Records](#public-records)
-- [Government](#government)
-- [Police / LE / Fed](#police--le--fed)
-- [Resident Database](#resident-database)
-- [Real Estate](#real-estate)
-- [Informant](#informant)
+</details>
 
-#### 10. Conflict, Extremism & Darknet
-- [War / Military Conflict](#war--military-conflict)
-- [Extremist / Far-Right](#extremist--far-right)
-- [Darknet](#darknet)
+<details>
+<summary>📡 <b>3. Reconnaissance & Network Scanning</b> — 292 tools · 10 sections</summary>
 
-#### 11. Bug Bounty & Offensive Security
-- [Bug Bounty / Security Research](#bug-bounty--security-research)
-  - [Bug Bounty Platforms](#bug-bounty-platforms)
-  - [Web Security Testing](#web-security-testing)
-  - [Attack Surface Discovery](#attack-surface-discovery)
-  - [Reconnaissance & Enumeration](#reconnaissance--enumeration)
-  - [Vulnerability Scanning](#vulnerability-scanning)
-  - [Content Discovery & Fuzzing](#content-discovery--fuzzing)
-  - [API Security Testing](#api-security-testing)
-  - [Exploitation Frameworks](#exploitation-frameworks)
-  - [Mobile Security](#mobile-security)
-  - [Reporting & Collaboration](#reporting--collaboration)
-  - [Bug Bounty Resources](#bug-bounty-resources)
-- [OSINT Frameworks & Browser Tools](#osint-frameworks--browser-tools)
-  - [OSINT Frameworks](#osint-frameworks)
-  - [Browser Extensions](#browser-extensions)
-  - [Privacy Browsers](#privacy-browsers)
+- [Recon](#recon) — 33 tools
+- [Google](#google) — 5 tools
+- [Dorking](#dork) — 7 tools
+- [Search Engines](#search-engines) — 54 tools
+- [Google CSE](#google-cse) — 17 tools
+- [Source Codes](#source-codes) — 22 tools
+- [Whois](#whois) — 9 tools
+- [Domain / IP / DNS](#domain--ip--dns) — 113 tools
+- [IoT](#iot) — 26 tools
+- [Resolvers](#resolvers) — 6 tools
 
-#### 12. Tools, Utilities & Privacy
-- [Toolset](#toolset)
-- [Productivity](#productivity)
-- [Privacy / Security](#privacy--security)
-- [Throwaway Contact](#throwaway-contact)
-- [ID Generator](#id-generator)
-- [Downloader](#downloader)
-- [File Upload](#file-upload)
-- [Hash Recovery](#hash-recovery)
-- [Emulator](#emulator)
-- [Analytics](#analytics)
-- [Bot](#bot)
+</details>
 
-#### 13. Knowledge, Media & Archives
-- [OSINT Training / Learning](#osint-training--learning)
-- [Academic & Research Databases](#academic--research-databases)
-- [Dataset](#dataset)
-- [Open Directory](#open-directory)
-- [News](#news)
-- [Blog](#blog)
-- [Resources](#resources)
-- [Free Media & Software Directories](#free-media--software-directories)
-- [Radio](#radio)
-- [Weather](#weather)
+<details>
+<summary>👤 <b>4. People & Identity Resolution</b> — 164 tools · 6 sections</summary>
+
+- [Identity Resolution](#identity-resolution) — 5 tools
+- [Unified Search](#unified-search) — 15 tools
+- [People](#people) — 28 tools
+- [Username](#username) — 27 tools
+- [Email](#email) — 54 tools
+- [Phone](#phone) — 35 tools
+
+</details>
+
+<details>
+<summary>💬 <b>5. Social Media & Messaging</b> — 269 tools · 23 sections</summary>
+
+- [Secure Communication](#secure-communication) — 22 tools
+- [Social Media](#social-media) — 23 tools
+- [OnlyFans](#onlyfans) — 3 tools
+- [Facebook](#facebook) — 17 tools
+- [Twitter](#twitter) — 44 tools
+- [YouTube](#youtube) — 23 tools
+- [Reddit](#reddit) — 14 tools
+- [LinkedIn](#linkedin) — 9 tools
+- [Discord](#discord) — 14 tools
+- [Twitch](#twitch) — 9 tools
+- [Instagram](#instagram) — 21 tools
+- [Telegram](#telegram) — 20 tools
+- [Snapchat](#snapchat) — 5 tools
+- [TikTok](#tiktok) — 24 tools
+- [Steam](#steam) — 5 tools
+- [Clubhouse](#clubhouse) — 2 tools
+- [WhatsApp](#whatsapp) — 4 tools
+- [Signal](#signal) — 1 tool
+- [WeChat](#wechat) — 2 tools
+- [Viber](#viber) — 2 tools
+- [Line](#line) — 2 tools
+- [KakaoTalk](#kakaotalk) — 2 tools
+- [Other Messaging Platforms](#other-messaging-platforms) — 1 tool
+
+</details>
+
+<details>
+<summary>🖼️ <b>6. Media, Imagery & Verification</b> — 95 tools · 4 sections</summary>
+
+- [Image](#image) — 46 tools
+- [Music](#music) — 8 tools
+- [Video OSINT & Verification](#video-osint--verification) — 17 tools
+- [Metadata & File Analysis](#metadata--file-analysis) — 24 tools
+
+</details>
+
+<details>
+<summary>🗺️ <b>7. Geolocation, Tracking & Transportation</b> — 120 tools · 6 sections</summary>
+
+- [License Plate / VIN / Vehicle](#license-plate--vin--vehicle) — 15 tools
+- [Flight Tracker](#flight-tracker) — 15 tools
+- [Maritime](#maritime) — 8 tools
+- [Maps](#maps) — 48 tools
+- [Geo](#geo) — 27 tools
+- [Vehicle / Transportation](#vehicle--transportation) — 7 tools
+
+</details>
+
+<details>
+<summary>💼 <b>8. Corporate, Finance & Cryptocurrency</b> — 126 tools · 5 sections</summary>
+
+- [[CAN] Corporation](#can-corporation) — 17 tools
+- [Cryptocurrency](#cryptocurrency) — 14 tools
+- [Finance](#finance) — 13 tools
+- [Business](#business) — 54 tools
+- [Blockchain / Crypto Investigation](#blockchain--crypto-investigation) — 28 tools
+
+</details>
+
+<details>
+<summary>🏛️ <b>9. Government, Law & Public Records</b> — 154 tools · 6 sections</summary>
+
+- [Real Estate](#real-estate) — 9 tools
+- [Police / LE / Fed](#police--le--fed) — 40 tools
+- [Informant](#informant) — 2 tools
+- [Resident Database](#resident-database) — 5 tools
+- [Public Records](#public-records) — 42 tools
+- [Government](#government) — 56 tools
+
+</details>
+
+<details>
+<summary>⚔️ <b>10. Conflict, Extremism & Darknet</b> — 58 tools · 3 sections</summary>
+
+- [Darknet](#darknet) — 17 tools
+- [Extremist / Far-Right](#extremist--far-right) — 19 tools
+- [War / Military Conflict](#war--military-conflict) — 22 tools
+
+</details>
+
+<details>
+<summary>🎯 <b>11. Bug Bounty & Offensive Security</b> — 87 tools · 15 sections</summary>
+
+- [OSINT Frameworks & Browser Tools](#osint-frameworks--browser-tools) — 1 tool
+- [OSINT Frameworks](#osint-frameworks) — 6 tools
+- [Browser Extensions](#browser-extensions) — 6 tools
+- [Privacy Browsers](#privacy-browsers) — 3 tools
+- [Bug Bounty Platforms](#bug-bounty-platforms) — 8 tools
+- [Web Security Testing](#web-security-testing) — 11 tools
+- [Attack Surface Discovery](#attack-surface-discovery) — 3 tools
+- [Reconnaissance & Enumeration](#reconnaissance--enumeration) — 8 tools
+- [Vulnerability Scanning](#vulnerability-scanning) — 13 tools
+- [Content Discovery & Fuzzing](#content-discovery--fuzzing) — 4 tools
+- [API Security Testing](#api-security-testing) — 4 tools
+- [Exploitation Frameworks](#exploitation-frameworks) — 4 tools
+- [Mobile Security](#mobile-security) — 6 tools
+- [Reporting & Collaboration](#reporting--collaboration) — 4 tools
+- [Bug Bounty Resources](#bug-bounty-resources) — 6 tools
+
+</details>
+
+<details>
+<summary>🧰 <b>12. Tools, Utilities & Privacy</b> — 242 tools · 11 sections</summary>
+
+- [Productivity](#productivity) — 61 tools
+- [File Upload](#file-upload) — 10 tools
+- [Toolset](#toolset) — 45 tools
+- [Throwaway Contact](#throwaway-contact) — 20 tools
+- [ID Generator](#id-generator) — 35 tools
+- [Emulator](#emulator) — 12 tools
+- [Hash Recovery](#hash-recovery) — 12 tools
+- [Downloader](#downloader) — 15 tools
+- [Privacy / Security](#privacy--security) — 19 tools
+- [Bot](#bot) — 6 tools
+- [Analytics](#analytics) — 7 tools
+
+</details>
+
+<details>
+<summary>📚 <b>13. Knowledge, Media & Archives</b> — 161 tools · 10 sections</summary>
+
+- [Resources](#resources) — 43 tools
+- [Weather](#weather) — 5 tools
+- [Blog](#blog) — 7 tools
+- [News](#news) — 23 tools
+- [Open Directory](#open-directory) — 17 tools
+- [Dataset](#dataset) — 12 tools
+- [Radio](#radio) — 14 tools
+- [Academic & Research Databases](#academic--research-databases) — 19 tools
+- [OSINT Training / Learning](#osint-training--learning) — 14 tools
+- [Free Media & Software Directories](#free-media--software-directories) — 7 tools
+
+</details>
+<!-- INDEX:END -->
 
 ## Contributing
 
