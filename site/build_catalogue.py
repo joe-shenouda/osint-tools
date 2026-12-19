@@ -32,7 +32,7 @@ SKIP_SECTIONS = {
 HEADING_RE = re.compile(r"^(#{1,4})\s+(.*?)\s*$")
 MASTER_RE = re.compile(r"^#{4}\s+(\d+)\.\s+(.*?)\s*$")
 SUMMARY_RE = re.compile(r"<summary>.*?<b>\s*(\d+)\.\s*(.*?)\s*</b>", re.I)
-INDEX_LINK_RE = re.compile(r"^\s*-\s+\[((?:\[[^\]]*\]|[^\]])+)\]\(#([^)]+)\)")
+INDEX_LINK_RE = re.compile(r"^\s*-\s+\[(.+?)\]\(#([^)]+)\)")
 ENTRY_RE = re.compile(r"^\s*[-*+]\s+\[([^\]]+)\]\((https?://[^)\s]+)\)\s*(?:[-–—:]\s*)?(.*)$")
 
 SPECIAL_NAMES = {
