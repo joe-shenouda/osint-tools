@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OSINT Tools Catalogue - Joe Shenouda</title>
-    <meta name="description" content="Searchable catalogue of free OSINT tools, websites and resources for researchers, investigators and cybersecurity professionals." />
+    <meta name="description" content="Searchable catalogue of 1,991 OSINT tools and resources across 13 domains and 121 sections for researchers, investigators and cybersecurity professionals." />
     <link rel="canonical" href="https://joe-shenouda.github.io/osint-tools/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="OSINT Tools Catalogue" />
-    <meta property="og:description" content="Searchable catalogue of 1,100+ OSINT tools and resources across 72 categories." />
+    <meta property="og:description" content="Searchable catalogue of 1,991 OSINT tools and resources across 13 domains and 121 sections." />
     <meta property="og:url" content="https://joe-shenouda.github.io/osint-tools/" />
     <meta property="og:image" content="https://raw.githubusercontent.com/joe-shenouda/osint-tools/main/social-preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="style.css" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https:; worker-src 'self' blob:; media-src 'self' blob: https:; font-src 'self' data:; object-src 'none'; base-uri 'self'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OSINT Tools Catalogue", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "url": "https://joe-shenouda.github.io/osint-tools/", "description": "Searchable catalogue of 1,100+ OSINT tools and resources across 72 categories.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Joe Shenouda", "url": "https://joe-shenouda.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OSINT Tools Catalogue", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "url": "https://joe-shenouda.github.io/osint-tools/", "description": "Searchable catalogue of 1,991 OSINT tools and resources across 13 domains and 121 sections.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Joe Shenouda", "url": "https://joe-shenouda.github.io/"}}</script>
 </head>
   <body>
     <header class="hero">
@@ -27,7 +27,7 @@
         <h1>Search the OSINT catalogue</h1>
         <p class="lede">
           A searchable index of OSINT tools, websites and resources for cybersecurity professionals,
-          researchers and enthusiasts. Filter by keyword or category, then open a tool in a new tab.
+          researchers and enthusiasts. Filter by domain, section or keyword, then open a tool in a new tab.
         </p>
         <p class="stats" id="stats" aria-live="polite">Loading catalogue...</p>
         <p class="hero-links">
@@ -56,6 +56,12 @@
             />
             <div id="suggestions" class="suggestions" role="listbox" aria-label="Search suggestions" hidden></div>
           </div>
+        </div>
+        <div class="filter-field">
+          <label class="sr-only" for="domain">Domain</label>
+          <select id="domain" aria-label="Domain">
+            <option value="">All domains</option>
+          </select>
         </div>
         <div class="filter-field">
           <label class="sr-only" for="category">Category</label>
@@ -89,8 +95,8 @@
       <div class="wrap">
         <p>
           <a href="https://joe-shenouda.github.io/">Portfolio</a> &middot;
-          Maintained by <a href="https://www.shenouda.nl">Joe Shenouda</a>. Original fork from
-          <a href="https://github.com/astrosp/osint-tools">Astrosp's OSINT Tools</a>.
+          Maintained by <a href="https://www.shenouda.nl">Joe Shenouda</a>. Original list:
+          <a href="https://github.com/Astrosp/Awesome-OSINT-List">Astrosp/Awesome-OSINT-List</a>.
           Catalogue generated from <a href="https://github.com/joe-shenouda/osint-tools">README.md</a>.
         </p>
       </div>

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var data = window.OSINT_CATALOGUE || { total: 0, categories: [] };
+  var data = window.OSINT_CATALOGUE || { total: 0, masters: [], categories: [] };
   var tools = [];
   data.categories.forEach(function (cat) {
     (cat.tools || []).forEach(function (tool) {
@@ -11,14 +11,35 @@
         desc: tool.desc || "",
         host: tool.host || "",
         category: cat.name,
-        haystack: [tool.name, tool.desc, tool.host, tool.url, cat.name].join(" ").toLowerCase()
+        master: cat.master || "",
+        haystack: [tool.name, tool.desc, tool.host, tool.url, cat.name, cat.master || ""].join(" ").toLowerCase()
       });
     });
+  });
+
+  // Master domains (the 13 numbered groups of the README Index).
+  var masters = [];
+  (data.masters || []).forEach(function (m) {
+    if (m && m.name) masters.push({ name: m.name, count: m.count || 0 });
+  });
+  if (masters.length === 0) {
+    var seenMasters = {};
+    data.categories.forEach(function (cat) {
+      if (cat.master && !seenMasters[cat.master]) {
+        seenMasters[cat.master] = true;
+        masters.push({ name: cat.master, count: 0 });
+      }
+    });
+  }
+  var masterCounts = {};
+  data.categories.forEach(function (cat) {
+    masterCounts[cat.master] = (masterCounts[cat.master] || 0) + cat.tools.length;
   });
 
   var form = document.getElementById("search-form");
   var searchInput = document.getElementById("search");
   var suggestionsEl = document.getElementById("suggestions");
+  var domainSelect = document.getElementById("domain");
   var categorySelect = document.getElementById("category");
   var clearButton = document.getElementById("clear");
   var resultsEl = document.getElementById("results");
@@ -29,10 +50,10 @@
   var themeButton = document.getElementById("theme-toggle");
 
   var PAGE_SIZE = 60;
-  var state = { query: "", category: "", letter: "", limit: PAGE_SIZE };
+  var state = { query: "", domain: "", category: "", letter: "", limit: PAGE_SIZE };
   var filtered = tools;
 
-  statsEl.textContent = tools.length + " tools across " + data.categories.length + " categories";
+  statsEl.textContent = tools.length + " tools across " + data.categories.length + " sections in " + masters.length + " domains";
 
   // ---------- theme toggle ----------
   function currentTheme() {
@@ -55,13 +76,33 @@
     });
   }
 
-  // ---------- category select ----------
-  data.categories.forEach(function (cat) {
+  // ---------- domain and category selects ----------
+  masters.forEach(function (m) {
     var option = document.createElement("option");
-    option.value = cat.name;
-    option.textContent = cat.name + " (" + cat.tools.length + ")";
-    categorySelect.appendChild(option);
+    option.value = m.name;
+    option.textContent = m.name + " (" + (masterCounts[m.name] || m.count || 0) + ")";
+    domainSelect.appendChild(option);
   });
+
+  function fillCategories(domain) {
+    var previous = categorySelect.value;
+    categorySelect.textContent = "";
+    var all = document.createElement("option");
+    all.value = "";
+    all.textContent = "All categories";
+    categorySelect.appendChild(all);
+    var stillExists = false;
+    data.categories.forEach(function (cat) {
+      if (domain && cat.master !== domain) return;
+      var option = document.createElement("option");
+      option.value = cat.name;
+      option.textContent = cat.name + " (" + cat.tools.length + ")";
+      categorySelect.appendChild(option);
+      if (cat.name === previous) stillExists = true;
+    });
+    categorySelect.value = stillExists ? previous : "";
+  }
+  fillCategories("");
 
   // ---------- A-Z jump ----------
   var letterCounts = {};
@@ -175,6 +216,7 @@
 
   // ---------- filtering and rendering ----------
   function matches(tool) {
+    if (state.domain && tool.master !== state.domain) return false;
     if (state.category && tool.category !== state.category) return false;
     if (state.letter) {
       var ch = (tool.name.trim()[0] || "#").toUpperCase();
@@ -211,6 +253,7 @@
     var badge = document.createElement("span");
     badge.className = "badge";
     badge.textContent = tool.category;
+    if (tool.master) badge.title = tool.master;
     meta.appendChild(badge);
     if (tool.host) {
       var host = document.createElement("span");
@@ -236,7 +279,7 @@
       heading.className = "empty-title";
       heading.textContent = "No tools match your search.";
       var hint = document.createElement("p");
-      hint.textContent = "Try a broader keyword, another letter or All categories.";
+      hint.textContent = "Try a broader keyword, another letter, another domain or All categories.";
       empty.appendChild(heading);
       empty.appendChild(hint);
       resultsEl.appendChild(empty);
@@ -255,6 +298,7 @@
 
   function applyFilters(resetLimit) {
     state.query = searchInput.value.trim().toLowerCase();
+    state.domain = domainSelect.value;
     state.category = categorySelect.value;
     if (resetLimit) state.limit = PAGE_SIZE;
     filtered = tools.filter(matches);
@@ -286,11 +330,17 @@
   searchInput.addEventListener("blur", function () {
     setTimeout(hideSuggestions, 120);
   });
+  domainSelect.addEventListener("change", function () {
+    fillCategories(domainSelect.value);
+    applyFilters(true);
+  });
   categorySelect.addEventListener("change", function () {
     applyFilters(true);
   });
   clearButton.addEventListener("click", function () {
     searchInput.value = "";
+    domainSelect.value = "";
+    fillCategories("");
     categorySelect.value = "";
     state.letter = "";
     hideSuggestions();
@@ -311,6 +361,8 @@
     }
     if (event.key === "Escape" && !typing) {
       searchInput.value = "";
+      domainSelect.value = "";
+      fillCategories("");
       categorySelect.value = "";
       state.letter = "";
       applyFilters(true);
