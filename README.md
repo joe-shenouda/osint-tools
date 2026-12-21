@@ -17,6 +17,9 @@
 
 **1,991 tools · 121 sections · 13 master domains** — the complete [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) catalogue, merged with verified fork-only additions and live picks from upstream pull requests, deduplicated and link-checked weekly.
 
+
+Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/).
+
 ## Features
 
 - **1,991 OSINT tools and resources** across 13 master domains and 121 focused sections
