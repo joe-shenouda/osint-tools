@@ -1791,7 +1791,6 @@ custom made google search engine for perticular fields
 - [Listen Notes](https://www.listennotes.com/) - Search the whole Internet's podcasts. Curate your own podcast playlists. Listen on your favorite podcast player apps.
 - [Discover Podcasts Here!](https://podsearch.com/) - PodSearch is the easiest way to discover podcasts on your favorite topics. Listen to short show samples, learn more about the show and hosts.
 - [SongFromLink](https://songfromlink.com/) - Identify background music from TikTok, YouTube Shorts, Instagram Reels, X, and Facebook Reels video links.
-- [Face Detection and Comparison](https://6mzld2.csb.app/) - Browser-based facial comparison and detection tool.
 - [Audacity](https://www.audacityteam.org/) - Open-source audio software for analyzing and editing audio files.
 - [SongFromVideo](https://songfromvideo.com/) - Identify the song in a TikTok, YouTube, Instagram, Facebook or X video from its link or an uploaded audio/video file; returns title, artist and Spotify/Apple Music links.
 
@@ -2395,7 +2394,6 @@ custom made google search engine for perticular fields
 
 - [Personal Data Leak Checker](https://cybernews.com/personal-data-leak-check/) - Find out if your email, phone number or related personal information might have fallen into the wrong hands.
 - [Leakedpassword.com](https://leakedpassword.com/) - Find out if a password hack has exposed your password to the world.
-- [Snusbase](https://www.snusbase.com/) - Enhance the security of your personal accounts, as well as those of your employees and loved ones, by proactively monitoring the exposure of your online identities.
 - [Ashley Madison hacked email checker](https://ashley.cynic.al/) - Was your profile compromised in the Ashley Madison hack.
 - [Sony Archives](https://wikileaks.org/sony/emails/) - You will find this data in there .onion site.
 - [Ghostbin](https://ghostbin.com/) - Paste and share text anonymously.
@@ -2520,7 +2518,6 @@ custom made google search engine for perticular fields
 - [Covidbailouttracker.com](https://covidbailouttracker.com/) - Track COVID bailout funds.
 - [Truth Signal](https://truthsignal.com/) - Free reports on whether a business is legitimate, from public evidence: company register, reviews, domain history, email security and breaches.
 - [Kausate](https://kausate.com/) - Real-time API for official company-register data with global coverage, including reports, UBO, financials, and hashed original filings.
-- [Webin KYB & OFAC Sanctions Screener](https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/kyb-sanctions-screener) - Zero-dependency CLI and API for GLEIF LEI corporate ownership, daily US Treasury OFAC SDN sanctions (20,028 entries), and 1,063 sanctioned crypto wallets.
 - [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers, with financial statements and tax data.
 - [Plainprobe Company Registry Lookup](https://apify.com/plainprobe/company-registry-lookup) - Paid API returning company records from official registers of France, Norway, Finland and Estonia by number, name or LEI.
 - [Domain Tech Stack, Emails & Contacts Enricher](https://apify.com/outstanding_people_bgp/domain-tech-contact-enricher) - Company domain intelligence tool detecting 100+ tech stacks, public business emails, social profiles, DoH MX/SPF/DMARC records, SSL health, and ATS hiring links.
