@@ -34,13 +34,13 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 
 
 <!-- INDEX:START -->
-**13 domains · 121 sections · 1,991 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
+**13 domains · 121 sections · 1,989 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
 
 <table align="center">
-<tr><td align="center"><a href="#ai"><img src="https://img.shields.io/badge/1%20%C2%B7%20Artificial%20Intelligence%20%28AI%29-112%20tools-7c3aed?style=flat-square" alt="1. Artificial Intelligence (AI) — 112 tools"></a></td><td align="center"><a href="#breaches-and-leaks"><img src="https://img.shields.io/badge/2%20%C2%B7%20Breaches%2C%20Leaks%20%26%20Threat%20Intelligence-111%20tools-b91c1c?style=flat-square" alt="2. Breaches, Leaks &amp; Threat Intelligence — 111 tools"></a></td></tr>
+<tr><td align="center"><a href="#ai"><img src="https://img.shields.io/badge/1%20%C2%B7%20Artificial%20Intelligence%20%28AI%29-112%20tools-7c3aed?style=flat-square" alt="1. Artificial Intelligence (AI) — 112 tools"></a></td><td align="center"><a href="#breaches-and-leaks"><img src="https://img.shields.io/badge/2%20%C2%B7%20Breaches%2C%20Leaks%20%26%20Threat%20Intelligence-110%20tools-b91c1c?style=flat-square" alt="2. Breaches, Leaks &amp; Threat Intelligence — 110 tools"></a></td></tr>
 <tr><td align="center"><a href="#recon"><img src="https://img.shields.io/badge/3%20%C2%B7%20Reconnaissance%20%26%20Network%20Scanning-292%20tools-1d4ed8?style=flat-square" alt="3. Reconnaissance &amp; Network Scanning — 292 tools"></a></td><td align="center"><a href="#identity-resolution"><img src="https://img.shields.io/badge/4%20%C2%B7%20People%20%26%20Identity%20Resolution-164%20tools-0f766e?style=flat-square" alt="4. People &amp; Identity Resolution — 164 tools"></a></td></tr>
 <tr><td align="center"><a href="#social-media"><img src="https://img.shields.io/badge/5%20%C2%B7%20Social%20Media%20%26%20Messaging-269%20tools-db2777?style=flat-square" alt="5. Social Media &amp; Messaging — 269 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://img.shields.io/badge/6%20%C2%B7%20Media%2C%20Imagery%20%26%20Verification-95%20tools-ea580c?style=flat-square" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
-<tr><td align="center"><a href="#vehicle--transportation"><img src="https://img.shields.io/badge/7%20%C2%B7%20Geolocation%2C%20Tracking%20%26%20Transportation-120%20tools-059669?style=flat-square" alt="7. Geolocation, Tracking &amp; Transportation — 120 tools"></a></td><td align="center"><a href="#cryptocurrency"><img src="https://img.shields.io/badge/8%20%C2%B7%20Corporate%2C%20Finance%20%26%20Cryptocurrency-126%20tools-b45309?style=flat-square" alt="8. Corporate, Finance &amp; Cryptocurrency — 126 tools"></a></td></tr>
+<tr><td align="center"><a href="#vehicle--transportation"><img src="https://img.shields.io/badge/7%20%C2%B7%20Geolocation%2C%20Tracking%20%26%20Transportation-120%20tools-059669?style=flat-square" alt="7. Geolocation, Tracking &amp; Transportation — 120 tools"></a></td><td align="center"><a href="#cryptocurrency"><img src="https://img.shields.io/badge/8%20%C2%B7%20Corporate%2C%20Finance%20%26%20Cryptocurrency-125%20tools-b45309?style=flat-square" alt="8. Corporate, Finance &amp; Cryptocurrency — 125 tools"></a></td></tr>
 <tr><td align="center"><a href="#public-records"><img src="https://img.shields.io/badge/9%20%C2%B7%20Government%2C%20Law%20%26%20Public%20Records-154%20tools-4338ca?style=flat-square" alt="9. Government, Law &amp; Public Records — 154 tools"></a></td><td align="center"><a href="#darknet"><img src="https://img.shields.io/badge/10%20%C2%B7%20Conflict%2C%20Extremism%20%26%20Darknet-58%20tools-334155?style=flat-square" alt="10. Conflict, Extremism &amp; Darknet — 58 tools"></a></td></tr>
 <tr><td align="center"><a href="#bug-bounty--security-research"><img src="https://img.shields.io/badge/11%20%C2%B7%20Bug%20Bounty%20%26%20Offensive%20Security-87%20tools-4d7c0f?style=flat-square" alt="11. Bug Bounty &amp; Offensive Security — 87 tools"></a></td><td align="center"><a href="#toolset"><img src="https://img.shields.io/badge/12%20%C2%B7%20Tools%2C%20Utilities%20%26%20Privacy-242%20tools-0e7490?style=flat-square" alt="12. Tools, Utilities &amp; Privacy — 242 tools"></a></td></tr>
 <tr><td align="center"><a href="#free-media--software-directories"><img src="https://img.shields.io/badge/13%20%C2%B7%20Knowledge%2C%20Media%20%26%20Archives-161%20tools-92400e?style=flat-square" alt="13. Knowledge, Media &amp; Archives — 161 tools"></a></td></tr>
@@ -70,13 +70,13 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 </details>
 
 <details>
-<summary>🛡️ <b>2. Breaches, Leaks & Threat Intelligence</b> — 111 tools · 5 sections</summary>
+<summary>🛡️ <b>2. Breaches, Leaks & Threat Intelligence</b> — 110 tools · 5 sections</summary>
 
 - [Breaches and Leaks](#breaches-and-leaks) — 30 tools
 - [Basic OSINT](#basic-osint) — 13 tools
 - [Threat Intel](#threat-intel) — 43 tools
 - [Malware](#malware) — 16 tools
-- [Data Dump](#data-dump) — 9 tools
+- [Data Dump](#data-dump) — 8 tools
 
 </details>
 
@@ -160,12 +160,12 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 </details>
 
 <details>
-<summary>💼 <b>8. Corporate, Finance & Cryptocurrency</b> — 126 tools · 5 sections</summary>
+<summary>💼 <b>8. Corporate, Finance & Cryptocurrency</b> — 125 tools · 5 sections</summary>
 
 - [[CAN] Corporation](#can-corporation) — 17 tools
 - [Cryptocurrency](#cryptocurrency) — 14 tools
 - [Finance](#finance) — 13 tools
-- [Business](#business) — 54 tools
+- [Business](#business) — 53 tools
 - [Blockchain / Crypto Investigation](#blockchain--crypto-investigation) — 28 tools
 
 </details>
@@ -1791,6 +1791,7 @@ custom made google search engine for perticular fields
 - [Listen Notes](https://www.listennotes.com/) - Search the whole Internet's podcasts. Curate your own podcast playlists. Listen on your favorite podcast player apps.
 - [Discover Podcasts Here!](https://podsearch.com/) - PodSearch is the easiest way to discover podcasts on your favorite topics. Listen to short show samples, learn more about the show and hosts.
 - [SongFromLink](https://songfromlink.com/) - Identify background music from TikTok, YouTube Shorts, Instagram Reels, X, and Facebook Reels video links.
+- [Face++](https://www.faceplusplus.com/) - Face detection, landmark, comparison and recognition platform with online demos.
 - [Audacity](https://www.audacityteam.org/) - Open-source audio software for analyzing and editing audio files.
 - [SongFromVideo](https://songfromvideo.com/) - Identify the song in a TikTok, YouTube, Instagram, Facebook or X video from its link or an uploaded audio/video file; returns title, artist and Spotify/Apple Music links.
 
@@ -2394,6 +2395,7 @@ custom made google search engine for perticular fields
 
 - [Personal Data Leak Checker](https://cybernews.com/personal-data-leak-check/) - Find out if your email, phone number or related personal information might have fallen into the wrong hands.
 - [Leakedpassword.com](https://leakedpassword.com/) - Find out if a password hack has exposed your password to the world.
+- [Have I Been Pwned](https://haveibeenpwned.com/) - Check whether an email address or password has appeared in known data breaches.
 - [Ashley Madison hacked email checker](https://ashley.cynic.al/) - Was your profile compromised in the Ashley Madison hack.
 - [Sony Archives](https://wikileaks.org/sony/emails/) - You will find this data in there .onion site.
 - [Ghostbin](https://ghostbin.com/) - Paste and share text anonymously.
@@ -2518,6 +2520,7 @@ custom made google search engine for perticular fields
 - [Covidbailouttracker.com](https://covidbailouttracker.com/) - Track COVID bailout funds.
 - [Truth Signal](https://truthsignal.com/) - Free reports on whether a business is legitimate, from public evidence: company register, reviews, domain history, email security and breaches.
 - [Kausate](https://kausate.com/) - Real-time API for official company-register data with global coverage, including reports, UBO, financials, and hashed original filings.
+- [OFAC Sanctions List Search](https://sanctionssearch.ofac.treas.gov/) - Official US Treasury search of the Specially Designated Nationals (SDN) and consolidated sanctions lists.
 - [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers, with financial statements and tax data.
 - [Plainprobe Company Registry Lookup](https://apify.com/plainprobe/company-registry-lookup) - Paid API returning company records from official registers of France, Norway, Finland and Estonia by number, name or LEI.
 - [Domain Tech Stack, Emails & Contacts Enricher](https://apify.com/outstanding_people_bgp/domain-tech-contact-enricher) - Company domain intelligence tool detecting 100+ tech stacks, public business emails, social profiles, DoH MX/SPF/DMARC records, SSL health, and ATS hiring links.
