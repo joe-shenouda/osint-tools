@@ -48,6 +48,15 @@
   var loadMoreBtn = document.getElementById("load-more");
   var alphaNav = document.getElementById("alpha-jump");
   var themeButton = document.getElementById("theme-toggle");
+  var announceEl = document.getElementById("a11y-announce");
+
+  function announce(msg) {
+    if (!announceEl) return;
+    announceEl.textContent = "";
+    setTimeout(function () {
+      announceEl.textContent = msg;
+    }, 10);
+  }
 
   var PAGE_SIZE = 60;
   var state = { query: "", domain: "", category: "", letter: "", limit: PAGE_SIZE };
@@ -63,6 +72,7 @@
     document.documentElement.dataset.theme = theme;
     if (persist) {
       try { localStorage.setItem("osint-theme", theme); } catch (e) { /* storage unavailable */ }
+      announce("Switched to " + theme + " mode");
     }
     if (themeButton) {
       themeButton.textContent = theme === "light" ? "Dark mode" : "Light mode";
@@ -127,6 +137,7 @@
       btn.addEventListener("click", function () {
         state.letter = state.letter === ch ? "" : ch;
         applyFilters(true);
+        announce(state.letter ? "Filtered by letter " + state.letter : "Letter filter cleared");
       });
     }
     alphaNav.appendChild(btn);
@@ -144,10 +155,19 @@
     }
   });
 
+  function setActiveSuggestion(btn) {
+    var opts = suggestionsEl.querySelectorAll('[role="option"]');
+    opts.forEach(function (o) {
+      o.setAttribute("aria-selected", o === btn ? "true" : "false");
+    });
+    searchInput.setAttribute("aria-activedescendant", btn ? btn.id : "");
+  }
+
   function hideSuggestions() {
     suggestionsEl.hidden = true;
     suggestionsEl.textContent = "";
     searchInput.setAttribute("aria-expanded", "false");
+    searchInput.setAttribute("aria-activedescendant", "");
   }
 
   function applySuggestion(name) {
@@ -175,11 +195,13 @@
       hideSuggestions();
       return;
     }
-    matches.forEach(function (item) {
+    matches.forEach(function (item, idx) {
       var btn = document.createElement("button");
       btn.type = "button";
+      btn.id = "suggestion-" + idx;
       btn.className = "suggestion";
       btn.setAttribute("role", "option");
+      btn.setAttribute("aria-selected", "false");
       var name = document.createElement("span");
       name.className = "suggestion-name";
       name.textContent = item.name;
@@ -188,6 +210,9 @@
       cat.textContent = item.category;
       btn.appendChild(name);
       btn.appendChild(cat);
+      btn.addEventListener("focus", function () {
+        setActiveSuggestion(btn);
+      });
       btn.addEventListener("mousedown", function (event) {
         event.preventDefault();
         applySuggestion(item.name);
@@ -199,7 +224,16 @@
         } else if (event.key === "ArrowUp") {
           event.preventDefault();
           if (btn.previousElementSibling) btn.previousElementSibling.focus();
-          else searchInput.focus();
+          else {
+            setActiveSuggestion(null);
+            searchInput.focus();
+          }
+        } else if (event.key === "Home") {
+          event.preventDefault();
+          if (suggestionsEl.firstElementChild) suggestionsEl.firstElementChild.focus();
+        } else if (event.key === "End") {
+          event.preventDefault();
+          if (suggestionsEl.lastElementChild) suggestionsEl.lastElementChild.focus();
         } else if (event.key === "Escape") {
           hideSuggestions();
           searchInput.focus();
@@ -212,6 +246,7 @@
     });
     suggestionsEl.hidden = false;
     searchInput.setAttribute("aria-expanded", "true");
+    searchInput.setAttribute("aria-activedescendant", "");
   }
 
   // ---------- filtering and rendering ----------
@@ -348,8 +383,14 @@
     searchInput.focus();
   });
   loadMoreBtn.addEventListener("click", function () {
+    var previousCount = Math.min(state.limit, filtered.length);
     state.limit += PAGE_SIZE;
     render();
+    var links = resultsEl.querySelectorAll(".card-title a");
+    var target = links[previousCount] || resultsEl;
+    if (target && typeof target.focus === "function") target.focus();
+    var loaded = Math.min(state.limit, filtered.length) - previousCount;
+    if (loaded > 0) announce("Loaded " + loaded + " more tools");
   });
   document.addEventListener("keydown", function (event) {
     var active = document.activeElement;

@@ -10,19 +10,19 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
   <a href="https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml"><img src="https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml/badge.svg?branch=main" alt="Deploy catalogue"></a>
   <a href="https://joe-shenouda.github.io/osint-tools/"><img src="https://img.shields.io/badge/Live%20catalogue-online-2ea44f" alt="Live catalogue"></a>
-  <a href="https://joe-shenouda.github.io/osint-tools/"><img src="https://img.shields.io/badge/tools-1991-blue" alt="1,991 tools"></a>
+  <a href="https://joe-shenouda.github.io/osint-tools/"><img src="https://img.shields.io/badge/tools-2000-blue" alt="2,000 tools"></a>
 </p>
 
-<p align="center">🔎 <b>Search all 1,991 tools in your browser:</b> <a href="https://joe-shenouda.github.io/osint-tools/">joe-shenouda.github.io/osint-tools</a> — filter by domain, section or keyword.</p>
+<p align="center">🔎 <b>Search all 2,000 tools in your browser:</b> <a href="https://joe-shenouda.github.io/osint-tools/">joe-shenouda.github.io/osint-tools</a> — filter by domain, section or keyword.</p>
 
-**1,991 tools · 121 sections · 13 master domains** — the complete [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) catalogue, merged with verified fork-only additions and live picks from upstream pull requests, deduplicated and link-checked weekly.
+**2,000 tools · 121 sections · 13 master domains** — the complete [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) catalogue, merged with verified fork-only additions and live picks from upstream pull requests, deduplicated and link-checked weekly.
 
 
 Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/).
 
 ## Features
 
-- **1,991 OSINT tools and resources** across 13 master domains and 121 focused sections
+- **2,000 OSINT tools and resources** across 13 master domains and 121 focused sections
 - **Complete coverage:** every entry from Astrosp/Awesome-OSINT-List, verified fork-only tools, and live picks from upstream pull requests
 - **Searchable browser catalogue:** filter by domain, section or keyword, jump A–Z, keyboard shortcuts, light/dark theme
 - **Weekly automated link check** with a public dead-link report
@@ -34,14 +34,14 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 
 
 <!-- INDEX:START -->
-**13 domains · 121 sections · 1,991 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
+**13 domains · 121 sections · 2,000 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
 
 <table align="center">
 <tr><td align="center"><a href="#ai"><img src="https://img.shields.io/badge/1%20%C2%B7%20Artificial%20Intelligence%20%28AI%29-112%20tools-7c3aed?style=flat-square" alt="1. Artificial Intelligence (AI) — 112 tools"></a></td><td align="center"><a href="#breaches-and-leaks"><img src="https://img.shields.io/badge/2%20%C2%B7%20Breaches%2C%20Leaks%20%26%20Threat%20Intelligence-111%20tools-b91c1c?style=flat-square" alt="2. Breaches, Leaks &amp; Threat Intelligence — 111 tools"></a></td></tr>
 <tr><td align="center"><a href="#recon"><img src="https://img.shields.io/badge/3%20%C2%B7%20Reconnaissance%20%26%20Network%20Scanning-292%20tools-1d4ed8?style=flat-square" alt="3. Reconnaissance &amp; Network Scanning — 292 tools"></a></td><td align="center"><a href="#identity-resolution"><img src="https://img.shields.io/badge/4%20%C2%B7%20People%20%26%20Identity%20Resolution-164%20tools-0f766e?style=flat-square" alt="4. People &amp; Identity Resolution — 164 tools"></a></td></tr>
-<tr><td align="center"><a href="#social-media"><img src="https://img.shields.io/badge/5%20%C2%B7%20Social%20Media%20%26%20Messaging-269%20tools-db2777?style=flat-square" alt="5. Social Media &amp; Messaging — 269 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://img.shields.io/badge/6%20%C2%B7%20Media%2C%20Imagery%20%26%20Verification-95%20tools-ea580c?style=flat-square" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
+<tr><td align="center"><a href="#social-media"><img src="https://img.shields.io/badge/5%20%C2%B7%20Social%20Media%20%26%20Messaging-275%20tools-db2777?style=flat-square" alt="5. Social Media &amp; Messaging — 275 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://img.shields.io/badge/6%20%C2%B7%20Media%2C%20Imagery%20%26%20Verification-95%20tools-ea580c?style=flat-square" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
 <tr><td align="center"><a href="#vehicle--transportation"><img src="https://img.shields.io/badge/7%20%C2%B7%20Geolocation%2C%20Tracking%20%26%20Transportation-120%20tools-059669?style=flat-square" alt="7. Geolocation, Tracking &amp; Transportation — 120 tools"></a></td><td align="center"><a href="#cryptocurrency"><img src="https://img.shields.io/badge/8%20%C2%B7%20Corporate%2C%20Finance%20%26%20Cryptocurrency-126%20tools-b45309?style=flat-square" alt="8. Corporate, Finance &amp; Cryptocurrency — 126 tools"></a></td></tr>
-<tr><td align="center"><a href="#public-records"><img src="https://img.shields.io/badge/9%20%C2%B7%20Government%2C%20Law%20%26%20Public%20Records-154%20tools-4338ca?style=flat-square" alt="9. Government, Law &amp; Public Records — 154 tools"></a></td><td align="center"><a href="#darknet"><img src="https://img.shields.io/badge/10%20%C2%B7%20Conflict%2C%20Extremism%20%26%20Darknet-58%20tools-334155?style=flat-square" alt="10. Conflict, Extremism &amp; Darknet — 58 tools"></a></td></tr>
+<tr><td align="center"><a href="#public-records"><img src="https://img.shields.io/badge/9%20%C2%B7%20Government%2C%20Law%20%26%20Public%20Records-157%20tools-4338ca?style=flat-square" alt="9. Government, Law &amp; Public Records — 157 tools"></a></td><td align="center"><a href="#darknet"><img src="https://img.shields.io/badge/10%20%C2%B7%20Conflict%2C%20Extremism%20%26%20Darknet-58%20tools-334155?style=flat-square" alt="10. Conflict, Extremism &amp; Darknet — 58 tools"></a></td></tr>
 <tr><td align="center"><a href="#bug-bounty--security-research"><img src="https://img.shields.io/badge/11%20%C2%B7%20Bug%20Bounty%20%26%20Offensive%20Security-87%20tools-4d7c0f?style=flat-square" alt="11. Bug Bounty &amp; Offensive Security — 87 tools"></a></td><td align="center"><a href="#toolset"><img src="https://img.shields.io/badge/12%20%C2%B7%20Tools%2C%20Utilities%20%26%20Privacy-242%20tools-0e7490?style=flat-square" alt="12. Tools, Utilities &amp; Privacy — 242 tools"></a></td></tr>
 <tr><td align="center"><a href="#free-media--software-directories"><img src="https://img.shields.io/badge/13%20%C2%B7%20Knowledge%2C%20Media%20%26%20Archives-161%20tools-92400e?style=flat-square" alt="13. Knowledge, Media &amp; Archives — 161 tools"></a></td></tr>
 </table>
@@ -109,7 +109,7 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 </details>
 
 <details>
-<summary>💬 <b>5. Social Media & Messaging</b> — 269 tools · 23 sections</summary>
+<summary>💬 <b>5. Social Media & Messaging</b> — 275 tools · 23 sections</summary>
 
 - [Secure Communication](#secure-communication) — 22 tools
 - [Social Media](#social-media) — 23 tools
@@ -123,10 +123,10 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 - [Twitch](#twitch) — 9 tools
 - [Instagram](#instagram) — 21 tools
 - [Telegram](#telegram) — 20 tools
-- [Snapchat](#snapchat) — 5 tools
+- [Snapchat](#snapchat) — 8 tools
 - [TikTok](#tiktok) — 24 tools
 - [Steam](#steam) — 5 tools
-- [Clubhouse](#clubhouse) — 2 tools
+- [Clubhouse](#clubhouse) — 5 tools
 - [WhatsApp](#whatsapp) — 4 tools
 - [Signal](#signal) — 1 tool
 - [WeChat](#wechat) — 2 tools
@@ -171,11 +171,11 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 </details>
 
 <details>
-<summary>🏛️ <b>9. Government, Law & Public Records</b> — 154 tools · 6 sections</summary>
+<summary>🏛️ <b>9. Government, Law & Public Records</b> — 157 tools · 6 sections</summary>
 
 - [Real Estate](#real-estate) — 9 tools
 - [Police / LE / Fed](#police--le--fed) — 40 tools
-- [Informant](#informant) — 2 tools
+- [Informant](#informant) — 5 tools
 - [Resident Database](#resident-database) — 5 tools
 - [Public Records](#public-records) — 42 tools
 - [Government](#government) — 56 tools
@@ -1476,6 +1476,9 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [snapmap-archiver](https://pypi.org/project/snapmap-archiver/) - Download all Snapmaps content from a specific location.
 - [Snapchat Story Viewer by LurkAPI](https://lurkapi.com/free-tools/snapchat-story-viewer) - Watch a public Snapchat profile's current story, highlights and Spotlight videos without an account, so you never show up in its viewers. Free, 5 tries a day without signup; runs on the paid LurkAPI API.
 - [SnapDataHub](https://snapdatahub.com/) - Tool for viewing public Snapchat profile stats: subscriber counts, Spotlight performance, engagement and growth data.
+- [SnapIntel](https://github.com/Kr0wZ/SnapIntel) - Python CLI to inspect and download public Snapchat stories, highlights, spotlights, lenses, Bitmojis, and upload-date heatmaps.
+- [snaposint](https://github.com/xposed73/snaposint) - Python OSINT CLI for collecting public Snapchat profile metadata, stories, and spotlights to JSON, CSV, or Markdown.
+- [Snapchat Map Scraper](https://github.com/nemec/snapchat-map-scraper) - Open-source tool for archiving public Snap Map media by geographic coordinates and radius.
 
 <br>
 
@@ -1528,6 +1531,9 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 
 - [Clubhouse Database](https://clubhousedb.com/) - Clubhouse Database - User Search & Analytics.
 - [Rooms of Clubhouse](https://roomsofclubhouse.com/) - Search open and scheduled Rooms in the Clubhouse App.
+- [Osintly Clubhouse Lookup](https://osint.ly/modules/clubhouse) - Public Clubhouse username lookup returning display name, bio, avatar, audience statistics, and linked social accounts.
+- [clubhouse-py](https://github.com/stypr/clubhouse-py) - Open-source Python client and API library for inspecting Clubhouse rooms, profiles, and club metadata.
+- [clubhouse-client](https://github.com/transitive-bullshit/clubhouse) - TypeScript Clubhouse API client and rate-limited social graph crawler with optional Neo4j export.
 
 <br>
 
@@ -2594,6 +2600,9 @@ custom made google search engine for perticular fields
 
 - [WhosaRat.com](https://whosarat.com/) - Largest online database of Police informants and corrupt Police/Agents.
 - [Snitch List](https://web.archive.org/web/20200115091633/http://sniitch.com/all/) - Your public blog diary where you can write about anything and anyone. You are anonymous to the world but yet your blogs matter.(archive of Sniitch) for site [click Here](https://sniitch.com/).
+- [Police Records Access Project](https://clean.calmatters.org/) - Free searchable database of formerly confidential California police misconduct, shooting, and use-of-force records across nearly 700 agencies.
+- [National Police Index](https://national.cpdp.co/) - Public searchable database of U.S. law enforcement employment histories across 24 states to track officer transfers and misconduct records.
+- [DocumentCloud](https://www.documentcloud.org/) - MuckRock's public repository of millions of searchable primary-source court filings, investigative leaks, FOIA releases, and law enforcement records.
 
 <br>
 

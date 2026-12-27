@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OSINT Tools Catalogue - Joe Shenouda</title>
-    <meta name="description" content="Searchable catalogue of 1,991 OSINT tools and resources across 13 domains and 121 sections for researchers, investigators and cybersecurity professionals." />
+    <meta name="description" content="Searchable catalogue of 2,000 OSINT tools and resources across 13 domains and 121 sections for researchers, investigators and cybersecurity professionals." />
     <link rel="canonical" href="https://joe-shenouda.github.io/osint-tools/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="OSINT Tools Catalogue" />
-    <meta property="og:description" content="Searchable catalogue of 1,991 OSINT tools and resources across 13 domains and 121 sections." />
+    <meta property="og:description" content="Searchable catalogue of 2,000 OSINT tools and resources across 13 domains and 121 sections." />
     <meta property="og:url" content="https://joe-shenouda.github.io/osint-tools/" />
     <meta property="og:image" content="https://raw.githubusercontent.com/joe-shenouda/osint-tools/main/social-preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -18,9 +18,10 @@
     <link rel="stylesheet" href="style.css" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https:; worker-src 'self' blob:; media-src 'self' blob: https:; font-src 'self' data:; object-src 'none'; base-uri 'self'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OSINT Tools Catalogue", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "url": "https://joe-shenouda.github.io/osint-tools/", "description": "Searchable catalogue of 1,991 OSINT tools and resources across 13 domains and 121 sections.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Joe Shenouda", "url": "https://joe-shenouda.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OSINT Tools Catalogue", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "url": "https://joe-shenouda.github.io/osint-tools/", "description": "Searchable catalogue of 2,000 OSINT tools and resources across 13 domains and 121 sections.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Joe Shenouda", "url": "https://joe-shenouda.github.io/"}}</script>
 </head>
   <body>
+    <a class="skip-link" href="#results">Skip to results</a>
     <header class="hero">
       <div class="wrap">
         <p class="eyebrow">OSINT Tools for Everyone</p>
@@ -53,6 +54,7 @@
               aria-expanded="false"
               aria-controls="suggestions"
               aria-autocomplete="list"
+              aria-activedescendant=""
             />
             <div id="suggestions" class="suggestions" role="listbox" aria-label="Search suggestions" hidden></div>
           </div>
@@ -77,10 +79,11 @@
         <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
         <p class="shortcuts"><kbd>/</kbd> search <kbd>T</kbd> theme <kbd>Up</kbd><kbd>Down</kbd> results <kbd>Esc</kbd> clear</p>
       </div>
+      <p class="sr-only" id="a11y-announce" role="status" aria-live="polite"></p>
 
       <nav class="alpha" id="alpha-jump" aria-label="Jump to tools by first letter"></nav>
 
-      <section id="results" class="results" aria-label="Search results"></section>
+      <section id="results" class="results" aria-label="Search results" tabindex="-1"></section>
 
       <div class="more-wrap">
         <button type="button" id="load-more" hidden>Load more</button>
