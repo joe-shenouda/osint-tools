@@ -59,6 +59,7 @@ HEADER_REPLACEMENTS = [
     ("https://img.shields.io/badge/Live%20catalogue-online-2ea44f", "header-catalogue.svg"),
 ]
 HEADER_TOOLS_RE = re.compile(r"https://img\.shields\.io/badge/tools-\d+-blue")
+SHIELDS_HOST_RE = re.compile(r"img\.shields\.io")
 
 # Advance width in px of each character at Verdana 11px (measured from
 # verdana.ttf). Digits and any character not listed default to 7px.
@@ -300,7 +301,7 @@ def main():
     if missing:
         print("ERROR: anchors without a matching heading:", missing, file=sys.stderr)
         sys.exit(1)
-    if "img.shields.io" in new_text:
+    if SHIELDS_HOST_RE.search(new_text):
         print("ERROR: README.md still references img.shields.io \u2014 replace it with a self-hosted badge in site/img/",
               file=sys.stderr)
         sys.exit(1)
