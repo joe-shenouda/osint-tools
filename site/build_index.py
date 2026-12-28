@@ -14,7 +14,7 @@ The generated README parts are:
 
 GitHub strips custom CSS from READMEs, so colors come from flat-square SVG
 badges generated here and committed under site/img/ (served from GitHub Pages
-at https://joe-shenouda.github.io/osint-tools/img/). Self-hosting keeps the
+at https://www.shenouda.nl/osint-tools/catalogue/img/). Self-hosting keeps the
 README independent of shields.io, which intermittently times out and leaves
 badges broken; structure comes from HTML tables + <details> (GFM).
 """
@@ -29,7 +29,7 @@ import build_catalogue as bc
 
 README = os.path.join(ROOT, "README.md")
 IMG_DIR = os.path.join(ROOT, "site", "img")
-BADGE_BASE = "https://joe-shenouda.github.io/osint-tools/img/"
+BADGE_BASE = "https://www.shenouda.nl/osint-tools/catalogue/img/"
 START = "<!-- INDEX:START -->"
 END = "<!-- INDEX:END -->"
 
