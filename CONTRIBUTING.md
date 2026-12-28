@@ -6,7 +6,7 @@ Thanks for helping keep **OSINT Tools for Everyone** accurate, active, and compr
 
 - **OSINT relevant:** the tool or resource must directly aid intelligence gathering, reconnaissance, security research, or investigations.
 - **Active and live:** the link must load. No parked domains, spam, or scam sites.
-- **No duplicates:** search `README.md` (or the [online catalogue](https://joe-shenouda.github.io/osint-tools/)) before adding a tool so it is not listed twice.
+- **No duplicates:** search `README.md` (or the [online catalogue](https://www.shenouda.nl/osint-tools/catalogue/)) before adding a tool so it is not listed twice.
 - **No malicious content:** no malware, credential stealers, or illegal services.
 
 ## Entry format
