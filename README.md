@@ -13,7 +13,7 @@
   <a href="https://www.shenouda.nl/osint-tools/catalogue/"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/header-tools.svg" alt="2,000 tools"></a>
 </p>
 
-<p align="center">🔎 <b>Search all 2,000 tools in your browser:</b> <a href="https://www.shenouda.nl/osint-tools/catalogue/">joe-shenouda.github.io/osint-tools</a> — filter by domain, section or keyword.</p>
+<p align="center">🔎 <b>Search all 2,000 tools in your browser:</b> <a href="https://www.shenouda.nl/osint-tools/catalogue/">www.shenouda.nl/osint-tools/catalogue</a> — filter by domain, section or keyword.</p>
 
 **2,000 tools · 121 sections · 13 master domains** — the complete [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) catalogue, merged with verified fork-only additions and live picks from upstream pull requests, deduplicated and link-checked weekly.
 
