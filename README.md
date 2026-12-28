@@ -7,13 +7,13 @@
 <p align="center">A curated, verified collection of OSINT tools, websites and resources for cybersecurity professionals, researchers and investigators.</p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://joe-shenouda.github.io/osint-tools/img/header-license.svg" alt="License: GPL v3"></a>
+  <a href="LICENSE"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/header-license.svg" alt="License: GPL v3"></a>
   <a href="https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml"><img src="https://github.com/joe-shenouda/osint-tools/actions/workflows/pages.yml/badge.svg?branch=main" alt="Deploy catalogue"></a>
-  <a href="https://joe-shenouda.github.io/osint-tools/"><img src="https://joe-shenouda.github.io/osint-tools/img/header-catalogue.svg" alt="Live catalogue"></a>
-  <a href="https://joe-shenouda.github.io/osint-tools/"><img src="https://joe-shenouda.github.io/osint-tools/img/header-tools.svg" alt="2,000 tools"></a>
+  <a href="https://www.shenouda.nl/osint-tools/catalogue/"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/header-catalogue.svg" alt="Live catalogue"></a>
+  <a href="https://www.shenouda.nl/osint-tools/catalogue/"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/header-tools.svg" alt="2,000 tools"></a>
 </p>
 
-<p align="center">🔎 <b>Search all 2,000 tools in your browser:</b> <a href="https://joe-shenouda.github.io/osint-tools/">joe-shenouda.github.io/osint-tools</a> — filter by domain, section or keyword.</p>
+<p align="center">🔎 <b>Search all 2,000 tools in your browser:</b> <a href="https://www.shenouda.nl/osint-tools/catalogue/">joe-shenouda.github.io/osint-tools</a> — filter by domain, section or keyword.</p>
 
 **2,000 tools · 121 sections · 13 master domains** — the complete [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) catalogue, merged with verified fork-only additions and live picks from upstream pull requests, deduplicated and link-checked weekly.
 
@@ -37,13 +37,13 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 **13 domains · 121 sections · 2,000 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
 
 <table align="center">
-<tr><td align="center"><a href="#ai"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-01-112.svg" alt="1. Artificial Intelligence (AI) — 112 tools"></a></td><td align="center"><a href="#breaches-and-leaks"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-02-111.svg" alt="2. Breaches, Leaks &amp; Threat Intelligence — 111 tools"></a></td></tr>
-<tr><td align="center"><a href="#recon"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-03-292.svg" alt="3. Reconnaissance &amp; Network Scanning — 292 tools"></a></td><td align="center"><a href="#identity-resolution"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-04-164.svg" alt="4. People &amp; Identity Resolution — 164 tools"></a></td></tr>
-<tr><td align="center"><a href="#social-media"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-05-275.svg" alt="5. Social Media &amp; Messaging — 275 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-06-95.svg" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
-<tr><td align="center"><a href="#vehicle--transportation"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-07-120.svg" alt="7. Geolocation, Tracking &amp; Transportation — 120 tools"></a></td><td align="center"><a href="#cryptocurrency"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-08-126.svg" alt="8. Corporate, Finance &amp; Cryptocurrency — 126 tools"></a></td></tr>
-<tr><td align="center"><a href="#public-records"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-09-157.svg" alt="9. Government, Law &amp; Public Records — 157 tools"></a></td><td align="center"><a href="#darknet"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-10-58.svg" alt="10. Conflict, Extremism &amp; Darknet — 58 tools"></a></td></tr>
-<tr><td align="center"><a href="#bug-bounty--security-research"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-11-87.svg" alt="11. Bug Bounty &amp; Offensive Security — 87 tools"></a></td><td align="center"><a href="#toolset"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-12-242.svg" alt="12. Tools, Utilities &amp; Privacy — 242 tools"></a></td></tr>
-<tr><td align="center"><a href="#free-media--software-directories"><img src="https://joe-shenouda.github.io/osint-tools/img/domain-13-161.svg" alt="13. Knowledge, Media &amp; Archives — 161 tools"></a></td></tr>
+<tr><td align="center"><a href="#ai"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-01-112.svg" alt="1. Artificial Intelligence (AI) — 112 tools"></a></td><td align="center"><a href="#breaches-and-leaks"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-02-111.svg" alt="2. Breaches, Leaks &amp; Threat Intelligence — 111 tools"></a></td></tr>
+<tr><td align="center"><a href="#recon"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-03-292.svg" alt="3. Reconnaissance &amp; Network Scanning — 292 tools"></a></td><td align="center"><a href="#identity-resolution"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-04-164.svg" alt="4. People &amp; Identity Resolution — 164 tools"></a></td></tr>
+<tr><td align="center"><a href="#social-media"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-05-275.svg" alt="5. Social Media &amp; Messaging — 275 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-06-95.svg" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
+<tr><td align="center"><a href="#vehicle--transportation"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-07-120.svg" alt="7. Geolocation, Tracking &amp; Transportation — 120 tools"></a></td><td align="center"><a href="#cryptocurrency"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-08-126.svg" alt="8. Corporate, Finance &amp; Cryptocurrency — 126 tools"></a></td></tr>
+<tr><td align="center"><a href="#public-records"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-09-157.svg" alt="9. Government, Law &amp; Public Records — 157 tools"></a></td><td align="center"><a href="#darknet"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-10-58.svg" alt="10. Conflict, Extremism &amp; Darknet — 58 tools"></a></td></tr>
+<tr><td align="center"><a href="#bug-bounty--security-research"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-11-87.svg" alt="11. Bug Bounty &amp; Offensive Security — 87 tools"></a></td><td align="center"><a href="#toolset"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-12-242.svg" alt="12. Tools, Utilities &amp; Privacy — 242 tools"></a></td></tr>
+<tr><td align="center"><a href="#free-media--software-directories"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-13-161.svg" alt="13. Knowledge, Media &amp; Archives — 161 tools"></a></td></tr>
 </table>
 
 <details>
