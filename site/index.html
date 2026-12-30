@@ -2,6 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYDFW7EL6L"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DYDFW7EL6L');
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OSINT Tools Catalogue - Joe Shenouda</title>
     <meta name="description" content="Searchable catalogue of 2,000 OSINT tools and resources across 13 domains and 121 sections for researchers, investigators and cybersecurity professionals." />
@@ -16,7 +24,7 @@
     <script>try { var t = localStorage.getItem("osint-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
     <link rel="icon" type="image/png" href="img/search.png" />
     <link rel="stylesheet" href="style.css" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https:; worker-src 'self' blob:; media-src 'self' blob: https:; font-src 'self' data:; object-src 'none'; base-uri 'self'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https: https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; worker-src 'self' blob:; media-src 'self' blob: https:; font-src 'self' data:; object-src 'none'; base-uri 'self'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OSINT Tools Catalogue", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "url": "https://www.shenouda.nl/osint-tools/catalogue/", "description": "Searchable catalogue of 2,000 OSINT tools and resources across 13 domains and 121 sections.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Joe Shenouda", "url": "https://www.shenouda.nl/"}}</script>
 </head>
