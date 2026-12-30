@@ -8,9 +8,11 @@ Exit code is always 0; when dead links are found they are written to the
 --output file (default: dead-links.md). When everything is fine the output
 file is removed so the workflow knows not to open an issue.
 
-HTTP 401/403/429/999 responses are treated as bot-blocked (alive) rather than
-dead, and every failing URL is retried with a second user agent and finally
-with a HEAD request before it is reported.
+HTTP 400/401/403/405/406/408/425/429/999 responses are treated as bot-blocked
+(alive) rather than dead. Definitive 404/410/451 responses are reported as
+dead. Server errors and connection/SSL/timeout failures after retries are
+logged as unverified, not opened as issues, because they are usually transient
+or network-specific.
 """
 import argparse
 import os
@@ -43,7 +45,8 @@ HEADERS_ALT = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
-BLOCKED_CODES = (401, 403, 429, 999)
+BLOCKED_CODES = (400, 401, 403, 405, 406, 408, 425, 429, 999)
+DEAD_CODES = (404, 410, 451)
 
 
 def normalize_heading(title):
@@ -71,6 +74,7 @@ def _request(method, url, headers, timeout):
 
 def check(url, timeout=15):
     last = ""
+    last_code = None
     attempts = [("GET", HEADERS), ("GET", HEADERS_ALT), ("HEAD", HEADERS)]
     for method, headers in attempts:
         try:
@@ -80,9 +84,13 @@ def check(url, timeout=15):
             if code in BLOCKED_CODES:
                 return {"status": code, "state": "blocked"}
             last = str(code)
+            last_code = code
         except Exception as exc:
             last = type(exc).__name__
-    return {"status": last, "state": "dead", "error": last}
+            last_code = None
+    if last_code in DEAD_CODES:
+        return {"status": last, "state": "dead", "error": last}
+    return {"status": last, "state": "unverified", "error": last}
 
 
 def collect_entries(lines):
@@ -135,19 +143,20 @@ def main():
             results[futs[fut]] = fut.result()
     dead = [e for e in entries if results[e["url"]]["state"] == "dead"]
     blocked = [e for e in entries if results[e["url"]]["state"] == "blocked"]
-    print("checked", len(entries), "links | dead:", len(dead), "| bot-blocked:", len(blocked))
+    unverified = [e for e in entries if results[e["url"]]["state"] == "unverified"]
+    print("checked", len(entries), "links | dead:", len(dead), "| bot-blocked:", len(blocked), "| unverified:", len(unverified))
     out = os.path.join(root, args.output)
     if not dead:
         if os.path.exists(out):
             os.remove(out)
         print("No dead links found.")
         return 0
-    rows = ["## Dead or unreachable links", "", "| Category | Tool | URL | Result |", "| --- | --- | --- | --- |"]
+    rows = ["## Dead links", "", "| Category | Tool | URL | Result |", "| --- | --- | --- | --- |"]
     for e in sorted(dead, key=lambda x: (x["category"], x["name"].lower())):
         res = results[e["url"]]
         detail = ("HTTP " + res["status"]) if str(res["status"]).isdigit() and res["status"] != "0" else ("connection error (" + res.get("error", "unknown") + ")")
         rows.append("| " + e["category"] + " | " + e["name"].replace("|", "/") + " | " + e["url"] + " | " + detail + " |")
-    text = "Automated link check: " + str(len(dead)) + " of " + str(len(entries)) + " links failed. Bot-protected links (401/403/429/999) are not listed.\n\n" + "\n".join(rows) + "\n"
+    text = "Automated link check: " + str(len(dead)) + " of " + str(len(entries)) + " links failed. Bot-protected links and transient or unverified connection failures are not listed.\n\n" + "\n".join(rows) + "\n"
     open(out, "w", encoding="utf-8", newline="\n").write(text)
     print("report written to", args.output)
     return 0

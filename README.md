@@ -729,7 +729,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Fake Identity ID Random Name Generator](https://www.elfqrin.com/fakeid.php) - Generate a random character with a fake name for games, novels, or alter ego avatars of yourself. Create a new virtual disposable identity instantly. Note that characters are not totally random: they are statistically adjusted, so that you can generate a credible population of realistic virtual people.
 - [Fake Company Name Generator](https://fakeinfo.net/company-name-generator) - Random Company Name Generator tool is designed to gratify the entrepreneur's needs. Generate catchy brand names within seconds for your new startups using our tool.
 - [Twitter Profile Generator](https://fakeinfo.net/fake-twitter-profile-generator) - If you want to have an attractive profile to gain more followers, then use our Fake Twitter Profile Generator tool. It lets you create a fake Twitter profile with a false number of followers and posts.
-- [Fake Tiktok Profile Generator](https://fakeinfo.net/fake-tiktok-profile-generator) - Who doesn't love to have a huge number of followers and posts on the popular social media platform TikTok? Everybody loves to. One may create a fake TikTok profile with a higher follower count using our Fake Tiktok Profile Generator tool.
+- [Fake Instagram Profile Generator](https://fakeinfo.net/fake-instagram-profile-generator) - Create a realistic Instagram profile mockup with username, verified badge, avatar, bio, counts, highlights and a posts grid; free and no sign-up.
 - [Fake Youtube Channel Generator](https://fakeinfo.net/fake-youtube-channel-generator) - D you ever wish to become a YouTuber with a large number of subscribers? Well, dreams do come true. By using the Fake Youtube Channel Generator tool, you may create a fake youtube channel with an attractive channel name and several subscribers.
 - [Resume Builder](https://vinaysomawat.github.io/Resume-Builder/) - Simple resume builder.
 - [Fake Generator Tools](https://fauxid.com/tools) - Here are a list of tools that can help you create fake identities, fake emails, fake credit cards, fake driver's license, and a fake company.
@@ -1119,7 +1119,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Trumail](https://emailable.com/) - Verifies email deliverability.
 - [Veille](https://www.veille.io/) - API to validate emails, domains, IPs, phone numbers, VAT numbers and IBANs, flagging disposable email providers.
 - [ZeroBounce](https://www.zerobounce.net/) - Email validation API and bulk list cleaning that detects invalid, catch-all, disposable and spam trap addresses.
-- [Mailfacts](https://reverseemaillookuptool.com) - Free reverse email lookup (3 a day, no signup) showing mail provider, known breaches, Gravatar, GitHub accounts and PGP keys with sources.
+- [Free Reverse Email Lookup](https://freereverseemaillookup.com/) - Free reverse email lookup that helps find the person behind an email address.
 - [MailVeri](https://mailveri.com/) - Email verification API and bulk checker that reports valid, invalid, disposable, catch-all and role addresses.
 - [BestIPHider Email Header Analyzer](https://bestiphider.com/email-header-analyzer/) - Parses pasted raw email headers in the browser, listing Received hops with delays and IPs and any SPF, DKIM and DMARC results.
 - [FairValid](https://fairvalid.com/) - Verify email addresses through web, API or MCP; account required with 300 shared free monthly credits and paid usage.
