@@ -34,12 +34,12 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 
 
 <!-- INDEX:START -->
-**13 domains · 121 sections · 2,000 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
+**13 domains · 121 sections · 2,001 tools.** Click a colored domain badge to jump in, or expand a domain to see all its sections.
 
 <table align="center">
 <tr><td align="center"><a href="#ai"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-01-112.svg" alt="1. Artificial Intelligence (AI) — 112 tools"></a></td><td align="center"><a href="#breaches-and-leaks"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-02-111.svg" alt="2. Breaches, Leaks &amp; Threat Intelligence — 111 tools"></a></td></tr>
 <tr><td align="center"><a href="#recon"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-03-292.svg" alt="3. Reconnaissance &amp; Network Scanning — 292 tools"></a></td><td align="center"><a href="#identity-resolution"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-04-164.svg" alt="4. People &amp; Identity Resolution — 164 tools"></a></td></tr>
-<tr><td align="center"><a href="#social-media"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-05-275.svg" alt="5. Social Media &amp; Messaging — 275 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-06-95.svg" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
+<tr><td align="center"><a href="#social-media"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-05-276.svg" alt="5. Social Media &amp; Messaging — 276 tools"></a></td><td align="center"><a href="#images-and-audio"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-06-95.svg" alt="6. Media, Imagery &amp; Verification — 95 tools"></a></td></tr>
 <tr><td align="center"><a href="#vehicle--transportation"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-07-120.svg" alt="7. Geolocation, Tracking &amp; Transportation — 120 tools"></a></td><td align="center"><a href="#cryptocurrency"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-08-126.svg" alt="8. Corporate, Finance &amp; Cryptocurrency — 126 tools"></a></td></tr>
 <tr><td align="center"><a href="#public-records"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-09-157.svg" alt="9. Government, Law &amp; Public Records — 157 tools"></a></td><td align="center"><a href="#darknet"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-10-58.svg" alt="10. Conflict, Extremism &amp; Darknet — 58 tools"></a></td></tr>
 <tr><td align="center"><a href="#bug-bounty--security-research"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-11-87.svg" alt="11. Bug Bounty &amp; Offensive Security — 87 tools"></a></td><td align="center"><a href="#toolset"><img src="https://www.shenouda.nl/osint-tools/catalogue/img/domain-12-242.svg" alt="12. Tools, Utilities &amp; Privacy — 242 tools"></a></td></tr>
@@ -109,11 +109,11 @@ Project page: [www.shenouda.nl/osint-tools](https://www.shenouda.nl/osint-tools/
 </details>
 
 <details>
-<summary>💬 <b>5. Social Media & Messaging</b> — 275 tools · 23 sections</summary>
+<summary>💬 <b>5. Social Media & Messaging</b> — 276 tools · 23 sections</summary>
 
 - [Secure Communication](#secure-communication) — 22 tools
 - [Social Media](#social-media) — 23 tools
-- [OnlyFans](#onlyfans) — 3 tools
+- [OnlyFans](#onlyfans) — 4 tools
 - [Facebook](#facebook) — 17 tools
 - [Twitter](#twitter) — 44 tools
 - [YouTube](#youtube) — 23 tools
@@ -1204,6 +1204,7 @@ It takes a 'snapshot' of a webpage that will always be online even if the origin
 - [Onlysearch.co](https://onlysearch.co/) - OnlyFans profile search engine.
 - [OnlyFinder](https://onlyfinder.com/) - Search for OnlyFans creators.
 - [Search OnlyFans profiles](https://hubite.com/onlyfans-search/) - Search tool for OnlyFans profiles.
+- [The Only Searcher](https://www.theonlysearcher.com/) - Independent OnlyFans creator search engine and directory by keyword, category, and location.
 
 <br>
 
